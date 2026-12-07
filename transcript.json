@@ -1,0 +1,886 @@
+{
+  "id": "dab9d56b-8eb4-4575-a3a0-1c5698cf8d75",
+  "language_model": "assemblyai_default",
+  "acoustic_model": "assemblyai_default",
+  "language_code": "fr",
+  "speech_understanding": null,
+  "translated_texts": null,
+  "status": "completed",
+  "audio_url": "https://cdn.assemblyai.com/upload/a74a33b1cf38e9e4f901f610b36365b81e45a6fc78a0562a36034fd38b58a844/855bb2cc-c713-4460-be9b-7a86ff9eb6f5",
+  "text": "Tu savais qu'au Congo, il existe une spécialité du bac qui s'appelle menuisier-agenceur? Et pourtant, quand on parle d'orientation scolaire, on entend presque toujours parler des séries A, C et D. Et le bac technique et professionnel, c'est tout un autre univers. En 2026, plus de 16 000 candidats ont passé cet examen à travers le pays, répartis dans 88 centres. Et selon les spécialités, les compétences évaluées sont complètement différentes: gestion, statistiques, métiers techniques et bien d'autres. Le problème, c'est qu'on choisit parfois sa série sans même connaître toutes les possibilités qui existent. Alors, avant de décider de ton avenir, prends le temps de découvrir les différentes filières. Tu connaissais la spécialité menuiserie-agenceur?",
+  "words": [
+    {
+      "text": "Tu",
+      "start": 96,
+      "end": 256,
+      "confidence": 0.9995969,
+      "speaker": null
+    },
+    {
+      "text": "savais",
+      "start": 256,
+      "end": 578,
+      "confidence": 0.9999326,
+      "speaker": null
+    },
+    {
+      "text": "qu'au",
+      "start": 578,
+      "end": 658,
+      "confidence": 0.99984235,
+      "speaker": null
+    },
+    {
+      "text": "Congo,",
+      "start": 738,
+      "end": 1060,
+      "confidence": 0.9993532,
+      "speaker": null
+    },
+    {
+      "text": "il",
+      "start": 1317,
+      "end": 1397,
+      "confidence": 0.9999496,
+      "speaker": null
+    },
+    {
+      "text": "existe",
+      "start": 1397,
+      "end": 1782,
+      "confidence": 0.99989104,
+      "speaker": null
+    },
+    {
+      "text": "une",
+      "start": 1782,
+      "end": 1863,
+      "confidence": 0.9995951,
+      "speaker": null
+    },
+    {
+      "text": "spécialité",
+      "start": 1863,
+      "end": 2425,
+      "confidence": 0.99997985,
+      "speaker": null
+    },
+    {
+      "text": "du",
+      "start": 2457,
+      "end": 2586,
+      "confidence": 0.9987264,
+      "speaker": null
+    },
+    {
+      "text": "bac",
+      "start": 2586,
+      "end": 2907,
+      "confidence": 0.97180474,
+      "speaker": null
+    },
+    {
+      "text": "qui",
+      "start": 2907,
+      "end": 3019,
+      "confidence": 0.99915695,
+      "speaker": null
+    },
+    {
+      "text": "s'appelle",
+      "start": 3019,
+      "end": 3533,
+      "confidence": 0.99998945,
+      "speaker": null
+    },
+    {
+      "text": "menuisier-agenceur?",
+      "start": 3581,
+      "end": 4882,
+      "confidence": 0.9793383,
+      "speaker": null
+    },
+    {
+      "text": "Et",
+      "start": 5493,
+      "end": 5637,
+      "confidence": 0.9993315,
+      "speaker": null
+    },
+    {
+      "text": "pourtant,",
+      "start": 5637,
+      "end": 5991,
+      "confidence": 0.99991924,
+      "speaker": null
+    },
+    {
+      "text": "quand",
+      "start": 6200,
+      "end": 6457,
+      "confidence": 0.9997912,
+      "speaker": null
+    },
+    {
+      "text": "on",
+      "start": 6457,
+      "end": 6521,
+      "confidence": 0.9999598,
+      "speaker": null
+    },
+    {
+      "text": "parle",
+      "start": 6521,
+      "end": 6681,
+      "confidence": 0.9999537,
+      "speaker": null
+    },
+    {
+      "text": "d'orientation",
+      "start": 6681,
+      "end": 7244,
+      "confidence": 0.9998221,
+      "speaker": null
+    },
+    {
+      "text": "scolaire,",
+      "start": 7244,
+      "end": 7661,
+      "confidence": 0.9999733,
+      "speaker": null
+    },
+    {
+      "text": "on",
+      "start": 7902,
+      "end": 7982,
+      "confidence": 0.99996364,
+      "speaker": null
+    },
+    {
+      "text": "entend",
+      "start": 7982,
+      "end": 8207,
+      "confidence": 0.9998903,
+      "speaker": null
+    },
+    {
+      "text": "presque",
+      "start": 8207,
+      "end": 8609,
+      "confidence": 0.999855,
+      "speaker": null
+    },
+    {
+      "text": "toujours",
+      "start": 8609,
+      "end": 9010,
+      "confidence": 0.9999448,
+      "speaker": null
+    },
+    {
+      "text": "parler",
+      "start": 9010,
+      "end": 9251,
+      "confidence": 0.9997662,
+      "speaker": null
+    },
+    {
+      "text": "des",
+      "start": 9251,
+      "end": 9412,
+      "confidence": 0.999907,
+      "speaker": null
+    },
+    {
+      "text": "séries",
+      "start": 9412,
+      "end": 9733,
+      "confidence": 0.999065,
+      "speaker": null
+    },
+    {
+      "text": "A,",
+      "start": 9910,
+      "end": 9974,
+      "confidence": 0.99990976,
+      "speaker": null
+    },
+    {
+      "text": "C",
+      "start": 10135,
+      "end": 10569,
+      "confidence": 0.9997254,
+      "speaker": null
+    },
+    {
+      "text": "et",
+      "start": 10633,
+      "end": 10697,
+      "confidence": 0.9993236,
+      "speaker": null
+    },
+    {
+      "text": "D.",
+      "start": 10697,
+      "end": 10826,
+      "confidence": 0.9821052,
+      "speaker": null
+    },
+    {
+      "text": "Et",
+      "start": 12078,
+      "end": 12143,
+      "confidence": 0.80209404,
+      "speaker": null
+    },
+    {
+      "text": "le",
+      "start": 12143,
+      "end": 12303,
+      "confidence": 0.9996594,
+      "speaker": null
+    },
+    {
+      "text": "bac",
+      "start": 12303,
+      "end": 12464,
+      "confidence": 0.92027706,
+      "speaker": null
+    },
+    {
+      "text": "technique",
+      "start": 12464,
+      "end": 12721,
+      "confidence": 0.99728525,
+      "speaker": null
+    },
+    {
+      "text": "et",
+      "start": 12721,
+      "end": 12785,
+      "confidence": 0.99904984,
+      "speaker": null
+    },
+    {
+      "text": "professionnel,",
+      "start": 12849,
+      "end": 13476,
+      "confidence": 0.9991428,
+      "speaker": null
+    },
+    {
+      "text": "c'est",
+      "start": 13669,
+      "end": 13829,
+      "confidence": 0.9999749,
+      "speaker": null
+    },
+    {
+      "text": "tout",
+      "start": 13909,
+      "end": 14038,
+      "confidence": 0.9989004,
+      "speaker": null
+    },
+    {
+      "text": "un",
+      "start": 14166,
+      "end": 14327,
+      "confidence": 0.99998236,
+      "speaker": null
+    },
+    {
+      "text": "autre",
+      "start": 14327,
+      "end": 14488,
+      "confidence": 0.9999769,
+      "speaker": null
+    },
+    {
+      "text": "univers.",
+      "start": 14488,
+      "end": 14680,
+      "confidence": 0.9652516,
+      "speaker": null
+    },
+    {
+      "text": "En",
+      "start": 15371,
+      "end": 15435,
+      "confidence": 0.99994564,
+      "speaker": null
+    },
+    {
+      "text": "2026,",
+      "start": 15435,
+      "end": 16206,
+      "confidence": 0.9998714,
+      "speaker": null
+    },
+    {
+      "text": "plus",
+      "start": 16319,
+      "end": 16479,
+      "confidence": 0.9998512,
+      "speaker": null
+    },
+    {
+      "text": "de",
+      "start": 16479,
+      "end": 16560,
+      "confidence": 0.9999924,
+      "speaker": null
+    },
+    {
+      "text": "16",
+      "start": 16560,
+      "end": 16801,
+      "confidence": 0.90173674,
+      "speaker": null
+    },
+    {
+      "text": "000",
+      "start": 16801,
+      "end": 17170,
+      "confidence": 0.9999434,
+      "speaker": null
+    },
+    {
+      "text": "candidats",
+      "start": 17202,
+      "end": 17636,
+      "confidence": 0.9999888,
+      "speaker": null
+    },
+    {
+      "text": "ont",
+      "start": 17636,
+      "end": 17764,
+      "confidence": 0.999316,
+      "speaker": null
+    },
+    {
+      "text": "passé",
+      "start": 17764,
+      "end": 18005,
+      "confidence": 0.99994135,
+      "speaker": null
+    },
+    {
+      "text": "cet",
+      "start": 18005,
+      "end": 18182,
+      "confidence": 0.99987626,
+      "speaker": null
+    },
+    {
+      "text": "examen",
+      "start": 18182,
+      "end": 18487,
+      "confidence": 0.999946,
+      "speaker": null
+    },
+    {
+      "text": "à",
+      "start": 18584,
+      "end": 18648,
+      "confidence": 0.9995771,
+      "speaker": null
+    },
+    {
+      "text": "travers",
+      "start": 18648,
+      "end": 18969,
+      "confidence": 0.99999523,
+      "speaker": null
+    },
+    {
+      "text": "le",
+      "start": 18969,
+      "end": 19049,
+      "confidence": 0.9997073,
+      "speaker": null
+    },
+    {
+      "text": "pays,",
+      "start": 19049,
+      "end": 19339,
+      "confidence": 0.999822,
+      "speaker": null
+    },
+    {
+      "text": "répartis",
+      "start": 19612,
+      "end": 20013,
+      "confidence": 0.9999342,
+      "speaker": null
+    },
+    {
+      "text": "dans",
+      "start": 20013,
+      "end": 20206,
+      "confidence": 0.9999312,
+      "speaker": null
+    },
+    {
+      "text": "88",
+      "start": 20254,
+      "end": 20816,
+      "confidence": 0.99990857,
+      "speaker": null
+    },
+    {
+      "text": "centres.",
+      "start": 20816,
+      "end": 21170,
+      "confidence": 0.9989639,
+      "speaker": null
+    },
+    {
+      "text": "Et",
+      "start": 21555,
+      "end": 21619,
+      "confidence": 0.99937063,
+      "speaker": null
+    },
+    {
+      "text": "selon",
+      "start": 21619,
+      "end": 21892,
+      "confidence": 0.9986695,
+      "speaker": null
+    },
+    {
+      "text": "les",
+      "start": 21892,
+      "end": 21973,
+      "confidence": 0.99994266,
+      "speaker": null
+    },
+    {
+      "text": "spécialités,",
+      "start": 21973,
+      "end": 22696,
+      "confidence": 0.9999921,
+      "speaker": null
+    },
+    {
+      "text": "les",
+      "start": 22824,
+      "end": 22904,
+      "confidence": 0.9999782,
+      "speaker": null
+    },
+    {
+      "text": "compétences",
+      "start": 22904,
+      "end": 23402,
+      "confidence": 0.9999922,
+      "speaker": null
+    },
+    {
+      "text": "évaluées",
+      "start": 23402,
+      "end": 23707,
+      "confidence": 0.99998593,
+      "speaker": null
+    },
+    {
+      "text": "sont",
+      "start": 23707,
+      "end": 23836,
+      "confidence": 0.9999503,
+      "speaker": null
+    },
+    {
+      "text": "complètement",
+      "start": 24029,
+      "end": 24511,
+      "confidence": 0.99992704,
+      "speaker": null
+    },
+    {
+      "text": "différentes:",
+      "start": 24511,
+      "end": 24960,
+      "confidence": 0.99999034,
+      "speaker": null
+    },
+    {
+      "text": "gestion,",
+      "start": 25314,
+      "end": 25796,
+      "confidence": 0.9996846,
+      "speaker": null
+    },
+    {
+      "text": "statistiques,",
+      "start": 25956,
+      "end": 26727,
+      "confidence": 0.9981189,
+      "speaker": null
+    },
+    {
+      "text": "métiers",
+      "start": 26759,
+      "end": 27081,
+      "confidence": 0.9999532,
+      "speaker": null
+    },
+    {
+      "text": "techniques",
+      "start": 27081,
+      "end": 27579,
+      "confidence": 0.99995637,
+      "speaker": null
+    },
+    {
+      "text": "et",
+      "start": 27579,
+      "end": 27723,
+      "confidence": 0.9821253,
+      "speaker": null
+    },
+    {
+      "text": "bien",
+      "start": 27723,
+      "end": 27964,
+      "confidence": 0.99993134,
+      "speaker": null
+    },
+    {
+      "text": "d'autres.",
+      "start": 27964,
+      "end": 28173,
+      "confidence": 0.9829614,
+      "speaker": null
+    },
+    {
+      "text": "Le",
+      "start": 28527,
+      "end": 28608,
+      "confidence": 0.9987889,
+      "speaker": null
+    },
+    {
+      "text": "problème,",
+      "start": 28608,
+      "end": 29140,
+      "confidence": 0.9996116,
+      "speaker": null
+    },
+    {
+      "text": "c'est",
+      "start": 29253,
+      "end": 29414,
+      "confidence": 0.99993914,
+      "speaker": null
+    },
+    {
+      "text": "qu'on",
+      "start": 29414,
+      "end": 29575,
+      "confidence": 0.99979633,
+      "speaker": null
+    },
+    {
+      "text": "choisit",
+      "start": 29575,
+      "end": 29898,
+      "confidence": 0.99998873,
+      "speaker": null
+    },
+    {
+      "text": "parfois",
+      "start": 29898,
+      "end": 30139,
+      "confidence": 0.9999586,
+      "speaker": null
+    },
+    {
+      "text": "sa",
+      "start": 30139,
+      "end": 30301,
+      "confidence": 0.99991643,
+      "speaker": null
+    },
+    {
+      "text": "série",
+      "start": 30301,
+      "end": 30623,
+      "confidence": 0.9999871,
+      "speaker": null
+    },
+    {
+      "text": "sans",
+      "start": 30623,
+      "end": 30865,
+      "confidence": 0.9973137,
+      "speaker": null
+    },
+    {
+      "text": "même",
+      "start": 30865,
+      "end": 31091,
+      "confidence": 0.99986637,
+      "speaker": null
+    },
+    {
+      "text": "connaître",
+      "start": 31188,
+      "end": 31655,
+      "confidence": 0.99992096,
+      "speaker": null
+    },
+    {
+      "text": "toutes",
+      "start": 31671,
+      "end": 31768,
+      "confidence": 0.9997949,
+      "speaker": null
+    },
+    {
+      "text": "les",
+      "start": 31833,
+      "end": 31994,
+      "confidence": 0.99986434,
+      "speaker": null
+    },
+    {
+      "text": "possibilités",
+      "start": 31994,
+      "end": 32558,
+      "confidence": 0.9999535,
+      "speaker": null
+    },
+    {
+      "text": "qui",
+      "start": 32558,
+      "end": 32736,
+      "confidence": 0.9992889,
+      "speaker": null
+    },
+    {
+      "text": "existent.",
+      "start": 32736,
+      "end": 33155,
+      "confidence": 0.98480874,
+      "speaker": null
+    },
+    {
+      "text": "Alors,",
+      "start": 33542,
+      "end": 33736,
+      "confidence": 0.96982974,
+      "speaker": null
+    },
+    {
+      "text": "avant",
+      "start": 34026,
+      "end": 34252,
+      "confidence": 0.9996216,
+      "speaker": null
+    },
+    {
+      "text": "de",
+      "start": 34252,
+      "end": 34364,
+      "confidence": 0.999728,
+      "speaker": null
+    },
+    {
+      "text": "décider",
+      "start": 34364,
+      "end": 34687,
+      "confidence": 0.99999136,
+      "speaker": null
+    },
+    {
+      "text": "de",
+      "start": 34719,
+      "end": 34816,
+      "confidence": 0.9989832,
+      "speaker": null
+    },
+    {
+      "text": "ton",
+      "start": 34816,
+      "end": 34913,
+      "confidence": 0.99956197,
+      "speaker": null
+    },
+    {
+      "text": "avenir,",
+      "start": 34913,
+      "end": 35348,
+      "confidence": 0.9998149,
+      "speaker": null
+    },
+    {
+      "text": "prends",
+      "start": 35622,
+      "end": 35816,
+      "confidence": 0.999624,
+      "speaker": null
+    },
+    {
+      "text": "le",
+      "start": 35816,
+      "end": 35945,
+      "confidence": 0.9992047,
+      "speaker": null
+    },
+    {
+      "text": "temps",
+      "start": 35945,
+      "end": 36106,
+      "confidence": 0.99982953,
+      "speaker": null
+    },
+    {
+      "text": "de",
+      "start": 36106,
+      "end": 36267,
+      "confidence": 0.99922514,
+      "speaker": null
+    },
+    {
+      "text": "découvrir",
+      "start": 36267,
+      "end": 36670,
+      "confidence": 0.99973077,
+      "speaker": null
+    },
+    {
+      "text": "les",
+      "start": 36670,
+      "end": 36751,
+      "confidence": 0.99889094,
+      "speaker": null
+    },
+    {
+      "text": "différentes",
+      "start": 36751,
+      "end": 37235,
+      "confidence": 0.9994843,
+      "speaker": null
+    },
+    {
+      "text": "filières.",
+      "start": 37235,
+      "end": 37444,
+      "confidence": 0.99066025,
+      "speaker": null
+    },
+    {
+      "text": "Tu",
+      "start": 37960,
+      "end": 38122,
+      "confidence": 0.9785325,
+      "speaker": null
+    },
+    {
+      "text": "connaissais",
+      "start": 38122,
+      "end": 38444,
+      "confidence": 0.99994355,
+      "speaker": null
+    },
+    {
+      "text": "la",
+      "start": 38444,
+      "end": 38525,
+      "confidence": 0.9978555,
+      "speaker": null
+    },
+    {
+      "text": "spécialité",
+      "start": 38525,
+      "end": 39089,
+      "confidence": 0.9998836,
+      "speaker": null
+    },
+    {
+      "text": "menuiserie-agenceur?",
+      "start": 39089,
+      "end": 40025,
+      "confidence": 0.84038067,
+      "speaker": null
+    }
+  ],
+  "utterances": null,
+  "confidence": 0.99311674,
+  "audio_duration": 41,
+  "punctuate": true,
+  "format_text": true,
+  "webhook_url": null,
+  "webhook_status_code": null,
+  "webhook_auth": false,
+  "webhook_auth_header_name": null,
+  "speed_boost": false,
+  "auto_highlights_result": null,
+  "auto_highlights": false,
+  "audio_start_from": null,
+  "audio_end_at": null,
+  "word_boost": [],
+  "boost_param": null,
+  "prompt": null,
+  "keyterms_prompt": [],
+  "filter_profanity": false,
+  "redact_pii": false,
+  "redact_pii_audio": false,
+  "redact_pii_audio_quality": null,
+  "redact_pii_audio_options": null,
+  "redact_pii_policies": null,
+  "redact_pii_sub": null,
+  "redact_static_entities": null,
+  "speaker_labels": false,
+  "speaker_options": null,
+  "content_safety": false,
+  "iab_categories": false,
+  "content_safety_labels": {
+    "status": "unavailable",
+    "results": [],
+    "summary": {}
+  },
+  "iab_categories_result": {
+    "status": "unavailable",
+    "results": [],
+    "summary": {}
+  },
+  "language_detection": false,
+  "language_detection_options": null,
+  "language_detection_results": null,
+  "language_confidence_threshold": null,
+  "language_confidence": null,
+  "custom_spelling": null,
+  "throttled": false,
+  "auto_chapters": false,
+  "summarization": false,
+  "summary_type": null,
+  "summary_model": null,
+  "custom_topics": false,
+  "topics": [],
+  "speech_threshold": null,
+  "speech_model": null,
+  "speech_models": [
+    "universal-3-5-pro",
+    "universal-2"
+  ],
+  "speech_model_used": "universal-3-5-pro",
+  "temperature": null,
+  "remove_audio_tags": "all",
+  "chapters": null,
+  "disfluencies": false,
+  "entity_detection": false,
+  "sentiment_analysis": false,
+  "sentiment_analysis_results": null,
+  "entities": null,
+  "speakers_expected": null,
+  "summary": null,
+  "custom_topics_results": null,
+  "is_deleted": null,
+  "multichannel": null,
+  "project_id": 1914021,
+  "token_id": 1943551
+}

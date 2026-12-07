@@ -1,0 +1,23 @@
+{
+  "name": "ntao_videos",
+  "version": "1.0.0",
+  "description": "TikTok motion design - menuisier-agenceur",
+  "main": "src/index.ts",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts TikTok out/tiktok.mp4",
+    "still": "remotion still src/index.ts TikTok"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@remotion/captions": "^4.0.548",
+    "@remotion/cli": "^4.0.548",
+    "@remotion/google-fonts": "^4.0.548",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.548"
+  }
+}

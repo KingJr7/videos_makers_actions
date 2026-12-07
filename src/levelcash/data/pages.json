@@ -1,0 +1,865 @@
+[
+  {
+    "index": 0,
+    "start": 192,
+    "end": 1059,
+    "words": [
+      {
+        "text": "Un",
+        "start": 192,
+        "end": 256
+      },
+      {
+        "text": "grand",
+        "start": 256,
+        "end": 449
+      },
+      {
+        "text": "sage",
+        "start": 449,
+        "end": 722
+      },
+      {
+        "text": "a",
+        "start": 754,
+        "end": 818
+      },
+      {
+        "text": "dit,",
+        "start": 818,
+        "end": 1059
+      }
+    ],
+    "nextStart": 1541
+  },
+  {
+    "index": 1,
+    "start": 1541,
+    "end": 3082,
+    "words": [
+      {
+        "text": "vivre",
+        "start": 1541,
+        "end": 1733
+      },
+      {
+        "text": "au",
+        "start": 1797,
+        "end": 1862
+      },
+      {
+        "text": "Congo,",
+        "start": 1862,
+        "end": 2183
+      },
+      {
+        "text": "c'est",
+        "start": 2504,
+        "end": 2664
+      },
+      {
+        "text": "comme",
+        "start": 2664,
+        "end": 2889
+      },
+      {
+        "text": "faire",
+        "start": 2905,
+        "end": 3082
+      }
+    ],
+    "nextStart": 3082
+  },
+  {
+    "index": 2,
+    "start": 3082,
+    "end": 3916,
+    "words": [
+      {
+        "text": "un",
+        "start": 3082,
+        "end": 3098
+      },
+      {
+        "text": "stage",
+        "start": 3098,
+        "end": 3403
+      },
+      {
+        "text": "en",
+        "start": 3403,
+        "end": 3563
+      },
+      {
+        "text": "enfer.",
+        "start": 3563,
+        "end": 3916
+      }
+    ],
+    "nextStart": 4366
+  },
+  {
+    "index": 3,
+    "start": 4366,
+    "end": 5265,
+    "words": [
+      {
+        "text": "Et",
+        "start": 4366,
+        "end": 4382
+      },
+      {
+        "text": "maintenant,",
+        "start": 4382,
+        "end": 4719
+      },
+      {
+        "text": "je",
+        "start": 4783,
+        "end": 4864
+      },
+      {
+        "text": "me",
+        "start": 4864,
+        "end": 4992
+      },
+      {
+        "text": "rends",
+        "start": 4992,
+        "end": 5153
+      },
+      {
+        "text": "compte",
+        "start": 5153,
+        "end": 5265
+      }
+    ],
+    "nextStart": 5313
+  },
+  {
+    "index": 4,
+    "start": 5313,
+    "end": 5843,
+    "words": [
+      {
+        "text": "qu'il",
+        "start": 5313,
+        "end": 5490
+      },
+      {
+        "text": "avait",
+        "start": 5490,
+        "end": 5634
+      },
+      {
+        "text": "raison.",
+        "start": 5634,
+        "end": 5843
+      }
+    ],
+    "nextStart": 7336
+  },
+  {
+    "index": 5,
+    "start": 7336,
+    "end": 8716,
+    "words": [
+      {
+        "text": "Entre",
+        "start": 7336,
+        "end": 7512
+      },
+      {
+        "text": "le",
+        "start": 7641,
+        "end": 7737
+      },
+      {
+        "text": "manque",
+        "start": 7737,
+        "end": 7962
+      },
+      {
+        "text": "de",
+        "start": 7962,
+        "end": 8042
+      },
+      {
+        "text": "courant,",
+        "start": 8042,
+        "end": 8443
+      },
+      {
+        "text": "le",
+        "start": 8604,
+        "end": 8716
+      }
+    ],
+    "nextStart": 8716
+  },
+  {
+    "index": 6,
+    "start": 8716,
+    "end": 10017,
+    "words": [
+      {
+        "text": "manque",
+        "start": 8716,
+        "end": 9005
+      },
+      {
+        "text": "de",
+        "start": 9005,
+        "end": 9086
+      },
+      {
+        "text": "carburant",
+        "start": 9086,
+        "end": 9664
+      },
+      {
+        "text": "et",
+        "start": 9664,
+        "end": 9728
+      },
+      {
+        "text": "le",
+        "start": 9728,
+        "end": 9760
+      },
+      {
+        "text": "manque",
+        "start": 9760,
+        "end": 10017
+      }
+    ],
+    "nextStart": 10049
+  },
+  {
+    "index": 7,
+    "start": 10049,
+    "end": 10338,
+    "words": [
+      {
+        "text": "d'argent,",
+        "start": 10049,
+        "end": 10338
+      }
+    ],
+    "nextStart": 10851
+  },
+  {
+    "index": 8,
+    "start": 10851,
+    "end": 12457,
+    "words": [
+      {
+        "text": "j'ai",
+        "start": 10851,
+        "end": 11092
+      },
+      {
+        "text": "tellement",
+        "start": 11092,
+        "end": 11494
+      },
+      {
+        "text": "d'inspirations",
+        "start": 11494,
+        "end": 12072
+      },
+      {
+        "text": "de",
+        "start": 12072,
+        "end": 12136
+      },
+      {
+        "text": "plaintes",
+        "start": 12136,
+        "end": 12457
+      }
+    ],
+    "nextStart": 12457
+  },
+  {
+    "index": 9,
+    "start": 12457,
+    "end": 13613,
+    "words": [
+      {
+        "text": "que",
+        "start": 12457,
+        "end": 12537
+      },
+      {
+        "text": "je",
+        "start": 12537,
+        "end": 12617
+      },
+      {
+        "text": "pourrais",
+        "start": 12617,
+        "end": 12810
+      },
+      {
+        "text": "écrire",
+        "start": 12810,
+        "end": 13115
+      },
+      {
+        "text": "un",
+        "start": 13115,
+        "end": 13179
+      },
+      {
+        "text": "livre.",
+        "start": 13211,
+        "end": 13613
+      }
+    ],
+    "nextStart": 14383
+  },
+  {
+    "index": 10,
+    "start": 14383,
+    "end": 15780,
+    "words": [
+      {
+        "text": "Mais",
+        "start": 14383,
+        "end": 14544
+      },
+      {
+        "text": "vu",
+        "start": 14704,
+        "end": 14865
+      },
+      {
+        "text": "qu'il",
+        "start": 14865,
+        "end": 15009
+      },
+      {
+        "text": "faut",
+        "start": 15025,
+        "end": 15186
+      },
+      {
+        "text": "toujours",
+        "start": 15266,
+        "end": 15651
+      },
+      {
+        "text": "voir",
+        "start": 15651,
+        "end": 15780
+      }
+    ],
+    "nextStart": 15780
+  },
+  {
+    "index": 11,
+    "start": 15780,
+    "end": 17530,
+    "words": [
+      {
+        "text": "les",
+        "start": 15780,
+        "end": 15908
+      },
+      {
+        "text": "bons",
+        "start": 15908,
+        "end": 16069
+      },
+      {
+        "text": "côtés,",
+        "start": 16069,
+        "end": 16422
+      },
+      {
+        "text": "laissez-moi",
+        "start": 16631,
+        "end": 17000
+      },
+      {
+        "text": "vous",
+        "start": 17032,
+        "end": 17112
+      },
+      {
+        "text": "partager",
+        "start": 17112,
+        "end": 17530
+      }
+    ],
+    "nextStart": 17530
+  },
+  {
+    "index": 12,
+    "start": 17530,
+    "end": 18557,
+    "words": [
+      {
+        "text": "le",
+        "start": 17530,
+        "end": 17754
+      },
+      {
+        "text": "bon",
+        "start": 17754,
+        "end": 17915
+      },
+      {
+        "text": "côté",
+        "start": 17915,
+        "end": 18236
+      },
+      {
+        "text": "que",
+        "start": 18236,
+        "end": 18348
+      },
+      {
+        "text": "je",
+        "start": 18348,
+        "end": 18396
+      },
+      {
+        "text": "viens",
+        "start": 18396,
+        "end": 18557
+      }
+    ],
+    "nextStart": 18557
+  },
+  {
+    "index": 13,
+    "start": 18557,
+    "end": 19006,
+    "words": [
+      {
+        "text": "de",
+        "start": 18557,
+        "end": 18637
+      },
+      {
+        "text": "découvrir.",
+        "start": 18637,
+        "end": 19006
+      }
+    ],
+    "nextStart": 19440
+  },
+  {
+    "index": 14,
+    "start": 19440,
+    "end": 21061,
+    "words": [
+      {
+        "text": "Tellement",
+        "start": 19440,
+        "end": 19841
+      },
+      {
+        "text": "c'est",
+        "start": 19841,
+        "end": 20002
+      },
+      {
+        "text": "chaud",
+        "start": 20082,
+        "end": 20323
+      },
+      {
+        "text": "au",
+        "start": 20419,
+        "end": 20483
+      },
+      {
+        "text": "pays,",
+        "start": 20483,
+        "end": 20772
+      },
+      {
+        "text": "ils",
+        "start": 20901,
+        "end": 21061
+      }
+    ],
+    "nextStart": 21061
+  },
+  {
+    "index": 15,
+    "start": 21061,
+    "end": 22329,
+    "words": [
+      {
+        "text": "ont",
+        "start": 21061,
+        "end": 21126
+      },
+      {
+        "text": "lancé",
+        "start": 21126,
+        "end": 21382
+      },
+      {
+        "text": "une",
+        "start": 21382,
+        "end": 21463
+      },
+      {
+        "text": "application",
+        "start": 21463,
+        "end": 22089
+      },
+      {
+        "text": "qui",
+        "start": 22089,
+        "end": 22169
+      },
+      {
+        "text": "nous",
+        "start": 22169,
+        "end": 22329
+      }
+    ],
+    "nextStart": 22329
+  },
+  {
+    "index": 16,
+    "start": 22329,
+    "end": 23662,
+    "words": [
+      {
+        "text": "permet",
+        "start": 22329,
+        "end": 22570
+      },
+      {
+        "text": "de",
+        "start": 22570,
+        "end": 22651
+      },
+      {
+        "text": "gagner",
+        "start": 22731,
+        "end": 22972
+      },
+      {
+        "text": "de",
+        "start": 22972,
+        "end": 23020
+      },
+      {
+        "text": "l'argent",
+        "start": 23052,
+        "end": 23453
+      },
+      {
+        "text": "depuis",
+        "start": 23453,
+        "end": 23662
+      }
+    ],
+    "nextStart": 23662
+  },
+  {
+    "index": 17,
+    "start": 23662,
+    "end": 25364,
+    "words": [
+      {
+        "text": "notre",
+        "start": 23662,
+        "end": 23935
+      },
+      {
+        "text": "téléphone",
+        "start": 23935,
+        "end": 24497
+      },
+      {
+        "text": "tout",
+        "start": 24497,
+        "end": 24657
+      },
+      {
+        "text": "juste",
+        "start": 24657,
+        "end": 24914
+      },
+      {
+        "text": "en",
+        "start": 24914,
+        "end": 24978
+      },
+      {
+        "text": "répondant",
+        "start": 24978,
+        "end": 25364
+      }
+    ],
+    "nextStart": 25396
+  },
+  {
+    "index": 18,
+    "start": 25396,
+    "end": 25829,
+    "words": [
+      {
+        "text": "à",
+        "start": 25396,
+        "end": 25412
+      },
+      {
+        "text": "des",
+        "start": 25412,
+        "end": 25540
+      },
+      {
+        "text": "questions.",
+        "start": 25540,
+        "end": 25829
+      }
+    ],
+    "nextStart": 26359
+  },
+  {
+    "index": 19,
+    "start": 26359,
+    "end": 26985,
+    "words": [
+      {
+        "text": "Et",
+        "start": 26359,
+        "end": 26423
+      },
+      {
+        "text": "là,",
+        "start": 26423,
+        "end": 26551
+      },
+      {
+        "text": "je",
+        "start": 26664,
+        "end": 26744
+      },
+      {
+        "text": "viens",
+        "start": 26744,
+        "end": 26824
+      },
+      {
+        "text": "de",
+        "start": 26824,
+        "end": 26873
+      },
+      {
+        "text": "me",
+        "start": 26905,
+        "end": 26985
+      }
+    ],
+    "nextStart": 26985
+  },
+  {
+    "index": 20,
+    "start": 26985,
+    "end": 28510,
+    "words": [
+      {
+        "text": "faire",
+        "start": 26985,
+        "end": 27129
+      },
+      {
+        "text": "5000",
+        "start": 27226,
+        "end": 27659
+      },
+      {
+        "text": "francs",
+        "start": 27659,
+        "end": 27804
+      },
+      {
+        "text": "aujourd'hui",
+        "start": 27804,
+        "end": 28237
+      },
+      {
+        "text": "et",
+        "start": 28365,
+        "end": 28398
+      },
+      {
+        "text": "je",
+        "start": 28462,
+        "end": 28510
+      }
+    ],
+    "nextStart": 28510
+  },
+  {
+    "index": 21,
+    "start": 28510,
+    "end": 29698,
+    "words": [
+      {
+        "text": "peux",
+        "start": 28510,
+        "end": 28671
+      },
+      {
+        "text": "retirer",
+        "start": 28671,
+        "end": 29072
+      },
+      {
+        "text": "pour",
+        "start": 29072,
+        "end": 29168
+      },
+      {
+        "text": "payer",
+        "start": 29232,
+        "end": 29409
+      },
+      {
+        "text": "un",
+        "start": 29409,
+        "end": 29441
+      },
+      {
+        "text": "power",
+        "start": 29441,
+        "end": 29698
+      }
+    ],
+    "nextStart": 29762
+  },
+  {
+    "index": 22,
+    "start": 29762,
+    "end": 30019,
+    "words": [
+      {
+        "text": "bank.",
+        "start": 29762,
+        "end": 30019
+      }
+    ],
+    "nextStart": 30277
+  },
+  {
+    "index": 23,
+    "start": 30277,
+    "end": 31224,
+    "words": [
+      {
+        "text": "Si",
+        "start": 30277,
+        "end": 30359
+      },
+      {
+        "text": "vous",
+        "start": 30359,
+        "end": 30522
+      },
+      {
+        "text": "voulez",
+        "start": 30522,
+        "end": 30636
+      },
+      {
+        "text": "aussi",
+        "start": 30636,
+        "end": 30930
+      },
+      {
+        "text": "vous",
+        "start": 30930,
+        "end": 31012
+      },
+      {
+        "text": "payer",
+        "start": 31093,
+        "end": 31224
+      }
+    ],
+    "nextStart": 31273
+  },
+  {
+    "index": 24,
+    "start": 31273,
+    "end": 32399,
+    "words": [
+      {
+        "text": "un",
+        "start": 31273,
+        "end": 31306
+      },
+      {
+        "text": "power",
+        "start": 31306,
+        "end": 31567
+      },
+      {
+        "text": "bank",
+        "start": 31632,
+        "end": 31893
+      },
+      {
+        "text": "pour",
+        "start": 31909,
+        "end": 32056
+      },
+      {
+        "text": "contrer",
+        "start": 32073,
+        "end": 32317
+      },
+      {
+        "text": "les",
+        "start": 32317,
+        "end": 32399
+      }
+    ],
+    "nextStart": 32399
+  },
+  {
+    "index": 25,
+    "start": 32399,
+    "end": 34406,
+    "words": [
+      {
+        "text": "coupures,",
+        "start": 32399,
+        "end": 32839
+      },
+      {
+        "text": "écrivez",
+        "start": 32986,
+        "end": 33345
+      },
+      {
+        "text": "power",
+        "start": 33345,
+        "end": 33688
+      },
+      {
+        "text": "en",
+        "start": 33884,
+        "end": 33949
+      },
+      {
+        "text": "commentaire.",
+        "start": 34031,
+        "end": 34406
+      }
+    ],
+    "nextStart": 35000
+  }
+]
