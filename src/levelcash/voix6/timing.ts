@@ -1,0 +1,55 @@
+import type { LcCue } from "../timing";
+
+export const LC6_FPS = 30;
+export const LC6_DURATION = 1086;
+
+export const LC6_T = {
+  hook: { from: 0, to: 180 },
+  daily: { from: 180, to: 340 },
+  brand: { from: 340, to: 425 },
+  opinions: { from: 425, to: 570 },
+  affiliate: { from: 570, to: 725 },
+  earnings: { from: 725, to: 822 },
+  cta: { from: 822, to: 975 },
+  final: { from: 975, to: 1086 },
+};
+
+export const LC6_SFX: LcCue[] = [
+  { at: 0.12, src: "sfx/swoosh.mp3", volume: 0.16 },
+  { at: 0.55, src: "sfx/pop.mp3", volume: 0.13 },
+  { at: 2.2, src: "sfx/pop.mp3", volume: 0.15 },
+  { at: 3.6, src: "sfx/pop.mp3", volume: 0.13 },
+  { at: 4.8, src: "sfx/pop.mp3", volume: 0.14 },
+  { at: 5.95, src: "sfx/swoosh_transition.mp3", volume: 0.16 },
+  { at: 6.35, src: "sfx/pop.mp3", volume: 0.13 },
+  { at: 8.05, src: "sfx/pop.mp3", volume: 0.12 },
+  { at: 9.5, src: "sfx/pop.mp3", volume: 0.16 },
+  { at: 11.2, src: "sfx/swoosh_transition.mp3", volume: 0.16 },
+  { at: 11.55, src: "sfx/pop.mp3", volume: 0.14 },
+  { at: 13.3, src: "sfx/pop.mp3", volume: 0.13 },
+  { at: 14.1, src: "sfx/swoosh_transition.mp3", volume: 0.16 },
+  { at: 14.45, src: "sfx/pop.mp3", volume: 0.14 },
+  { at: 15.9, src: "sfx/pop.mp3", volume: 0.13 },
+  { at: 17.1, src: "sfx/pop.mp3", volume: 0.13 },
+  { at: 18.0, src: "sfx/pop.mp3", volume: 0.15 },
+  { at: 19.15, src: "sfx/swoosh_transition.mp3", volume: 0.16 },
+  { at: 19.45, src: "sfx/pop.mp3", volume: 0.14 },
+  { at: 20.55, src: "sfx/pop.mp3", volume: 0.13 },
+  { at: 21.6, src: "sfx/pop.mp3", volume: 0.13 },
+  { at: 22.45, src: "sfx/pop.mp3", volume: 0.15 },
+  { at: 23.6, src: "sfx/riser-sweep-001.mp3", volume: 0.13 },
+  { at: 24.15, src: "sfx/swoosh_transition.mp3", volume: 0.16 },
+  { at: 24.45, src: "sfx/pop.mp3", volume: 0.14 },
+  { at: 25.1, src: "sfx/pop.mp3", volume: 0.15 },
+  { at: 26.7, src: "sfx/pop.mp3", volume: 0.16 },
+  { at: 27.45, src: "sfx/swoosh_transition.mp3", volume: 0.16 },
+  { at: 27.7, src: "sfx/pop.mp3", volume: 0.14 },
+  { at: 29.45, src: "sfx/mouse_click.mp3", volume: 0.14 },
+  { at: 30.85, src: "sfx/pop.mp3", volume: 0.17 },
+  { at: 31.4, src: "sfx/mouse_click.mp3", volume: 0.13 },
+  { at: 32.6, src: "sfx/swoosh_transition.mp3", volume: 0.16 },
+  { at: 32.85, src: "sfx/pop.mp3", volume: 0.14 },
+  { at: 34.0, src: "sfx/pop.mp3", volume: 0.15 },
+  { at: 35.0, src: "sfx/pop.mp3", volume: 0.15 },
+  { at: 36.0, src: "sfx/pop.mp3", volume: 0.18 },
+];

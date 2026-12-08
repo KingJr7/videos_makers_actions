@@ -1,0 +1,817 @@
+[
+  {
+    "index": 0,
+    "start": 96,
+    "end": 1285,
+    "nextStart": 1301,
+    "words": [
+      {
+        "text": "Tu",
+        "start": 96,
+        "end": 208
+      },
+      {
+        "text": "savais",
+        "start": 208,
+        "end": 417
+      },
+      {
+        "text": "qu'il",
+        "start": 497,
+        "end": 610
+      },
+      {
+        "text": "y",
+        "start": 610,
+        "end": 722
+      },
+      {
+        "text": "a",
+        "start": 722,
+        "end": 755
+      },
+      {
+        "text": "un",
+        "start": 755,
+        "end": 787
+      },
+      {
+        "text": "business",
+        "start": 787,
+        "end": 1285
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "start": 1301,
+    "end": 2265,
+    "nextStart": 2265,
+    "words": [
+      {
+        "text": "dont",
+        "start": 1301,
+        "end": 1461
+      },
+      {
+        "text": "personne",
+        "start": 1461,
+        "end": 1943
+      },
+      {
+        "text": "parle",
+        "start": 1943,
+        "end": 2265
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "start": 2265,
+    "end": 3726,
+    "nextStart": 3807,
+    "words": [
+      {
+        "text": "que",
+        "start": 2265,
+        "end": 2425
+      },
+      {
+        "text": "tu",
+        "start": 2425,
+        "end": 2505
+      },
+      {
+        "text": "peux",
+        "start": 2505,
+        "end": 2666
+      },
+      {
+        "text": "lancer",
+        "start": 2666,
+        "end": 2923
+      },
+      {
+        "text": "avec",
+        "start": 2923,
+        "end": 3228
+      },
+      {
+        "text": "2000",
+        "start": 3228,
+        "end": 3726
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "start": 3807,
+    "end": 4754,
+    "nextStart": 4754,
+    "words": [
+      {
+        "text": "et",
+        "start": 3807,
+        "end": 3871
+      },
+      {
+        "text": "qui",
+        "start": 3903,
+        "end": 4032
+      },
+      {
+        "text": "permet",
+        "start": 4032,
+        "end": 4273
+      },
+      {
+        "text": "de",
+        "start": 4305,
+        "end": 4433
+      },
+      {
+        "text": "générer",
+        "start": 4433,
+        "end": 4754
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "start": 4754,
+    "end": 5847,
+    "nextStart": 6457,
+    "words": [
+      {
+        "text": "du",
+        "start": 4754,
+        "end": 4867
+      },
+      {
+        "text": "revenu",
+        "start": 4867,
+        "end": 5236
+      },
+      {
+        "text": "depuis",
+        "start": 5236,
+        "end": 5429
+      },
+      {
+        "text": "son",
+        "start": 5429,
+        "end": 5558
+      },
+      {
+        "text": "téléphone?",
+        "start": 5558,
+        "end": 5847
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "start": 6457,
+    "end": 8112,
+    "nextStart": 8144,
+    "words": [
+      {
+        "text": "Ici,",
+        "start": 6457,
+        "end": 6650
+      },
+      {
+        "text": "on",
+        "start": 6698,
+        "end": 6762
+      },
+      {
+        "text": "parle",
+        "start": 6762,
+        "end": 6971
+      },
+      {
+        "text": "business",
+        "start": 6971,
+        "end": 7469
+      },
+      {
+        "text": "tous",
+        "start": 7485,
+        "end": 7582
+      },
+      {
+        "text": "les",
+        "start": 7598,
+        "end": 7726
+      },
+      {
+        "text": "jours",
+        "start": 7758,
+        "end": 8112
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "start": 8144,
+    "end": 9477,
+    "nextStart": 9574,
+    "words": [
+      {
+        "text": "et",
+        "start": 8144,
+        "end": 8208
+      },
+      {
+        "text": "on",
+        "start": 8224,
+        "end": 8289
+      },
+      {
+        "text": "partage",
+        "start": 8289,
+        "end": 8674
+      },
+      {
+        "text": "des",
+        "start": 8690,
+        "end": 8867
+      },
+      {
+        "text": "idées",
+        "start": 8867,
+        "end": 8995
+      },
+      {
+        "text": "de",
+        "start": 8995,
+        "end": 9060
+      },
+      {
+        "text": "business,",
+        "start": 9060,
+        "end": 9477
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "start": 9574,
+    "end": 11228,
+    "nextStart": 11582,
+    "words": [
+      {
+        "text": "donc",
+        "start": 9574,
+        "end": 9911
+      },
+      {
+        "text": "abonne-toi",
+        "start": 9911,
+        "end": 10377
+      },
+      {
+        "text": "pour",
+        "start": 10377,
+        "end": 10554
+      },
+      {
+        "text": "ne",
+        "start": 10554,
+        "end": 10698
+      },
+      {
+        "text": "rien",
+        "start": 10698,
+        "end": 10939
+      },
+      {
+        "text": "manquer.",
+        "start": 10939,
+        "end": 11228
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "start": 11582,
+    "end": 14136,
+    "nextStart": 14409,
+    "words": [
+      {
+        "text": "Le",
+        "start": 11582,
+        "end": 11855
+      },
+      {
+        "text": "business",
+        "start": 11871,
+        "end": 12770
+      },
+      {
+        "text": "s'appelle",
+        "start": 12802,
+        "end": 13284
+      },
+      {
+        "text": "LevelCash,",
+        "start": 13429,
+        "end": 14136
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "start": 14409,
+    "end": 15839,
+    "nextStart": 15839,
+    "words": [
+      {
+        "text": "une",
+        "start": 14409,
+        "end": 14473
+      },
+      {
+        "text": "plateforme",
+        "start": 14473,
+        "end": 14955
+      },
+      {
+        "text": "qui",
+        "start": 14955,
+        "end": 15116
+      },
+      {
+        "text": "permet",
+        "start": 15116,
+        "end": 15357
+      },
+      {
+        "text": "de",
+        "start": 15389,
+        "end": 15598
+      },
+      {
+        "text": "donner",
+        "start": 15598,
+        "end": 15839
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "start": 15839,
+    "end": 17075,
+    "nextStart": 17220,
+    "words": [
+      {
+        "text": "son",
+        "start": 15839,
+        "end": 16015
+      },
+      {
+        "text": "avis",
+        "start": 16015,
+        "end": 16240
+      },
+      {
+        "text": "sur",
+        "start": 16240,
+        "end": 16401
+      },
+      {
+        "text": "des",
+        "start": 16401,
+        "end": 16481
+      },
+      {
+        "text": "entreprises",
+        "start": 16578,
+        "end": 17075
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "start": 17220,
+    "end": 17734,
+    "nextStart": 18023,
+    "words": [
+      {
+        "text": "et",
+        "start": 17220,
+        "end": 17284
+      },
+      {
+        "text": "leurs",
+        "start": 17284,
+        "end": 17429
+      },
+      {
+        "text": "produits",
+        "start": 17445,
+        "end": 17734
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "start": 18023,
+    "end": 18939,
+    "nextStart": 19292,
+    "words": [
+      {
+        "text": "et",
+        "start": 18023,
+        "end": 18039
+      },
+      {
+        "text": "d'être",
+        "start": 18039,
+        "end": 18393
+      },
+      {
+        "text": "payé",
+        "start": 18409,
+        "end": 18650
+      },
+      {
+        "text": "pour",
+        "start": 18650,
+        "end": 18778
+      },
+      {
+        "text": "ça.",
+        "start": 18891,
+        "end": 18939
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "start": 19292,
+    "end": 20593,
+    "nextStart": 20593,
+    "words": [
+      {
+        "text": "La",
+        "start": 19292,
+        "end": 19405
+      },
+      {
+        "text": "plateforme",
+        "start": 19405,
+        "end": 19855
+      },
+      {
+        "text": "propose",
+        "start": 19855,
+        "end": 20192
+      },
+      {
+        "text": "également",
+        "start": 20192,
+        "end": 20593
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "start": 20593,
+    "end": 22425,
+    "nextStart": 22441,
+    "words": [
+      {
+        "text": "un",
+        "start": 20593,
+        "end": 20658
+      },
+      {
+        "text": "système",
+        "start": 20658,
+        "end": 20963
+      },
+      {
+        "text": "de",
+        "start": 21059,
+        "end": 21108
+      },
+      {
+        "text": "marketing",
+        "start": 21108,
+        "end": 21686
+      },
+      {
+        "text": "d'affiliation",
+        "start": 21702,
+        "end": 22425
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "start": 22441,
+    "end": 24063,
+    "nextStart": 24272,
+    "words": [
+      {
+        "text": "et",
+        "start": 22441,
+        "end": 22473
+      },
+      {
+        "text": "d'investissement",
+        "start": 22585,
+        "end": 23308
+      },
+      {
+        "text": "dans",
+        "start": 23308,
+        "end": 23389
+      },
+      {
+        "text": "des",
+        "start": 23389,
+        "end": 23565
+      },
+      {
+        "text": "entreprises,",
+        "start": 23565,
+        "end": 24063
+      }
+    ]
+  },
+  {
+    "index": 16,
+    "start": 24272,
+    "end": 25156,
+    "nextStart": 25156,
+    "words": [
+      {
+        "text": "ce",
+        "start": 24272,
+        "end": 24352
+      },
+      {
+        "text": "qui",
+        "start": 24352,
+        "end": 24513
+      },
+      {
+        "text": "permet",
+        "start": 24513,
+        "end": 24754
+      },
+      {
+        "text": "d'assurer",
+        "start": 24754,
+        "end": 25156
+      }
+    ]
+  },
+  {
+    "index": 17,
+    "start": 25156,
+    "end": 26842,
+    "nextStart": 26842,
+    "words": [
+      {
+        "text": "jusqu'à",
+        "start": 25156,
+        "end": 25477
+      },
+      {
+        "text": "5000",
+        "start": 25477,
+        "end": 26119
+      },
+      {
+        "text": "francs",
+        "start": 26119,
+        "end": 26360
+      },
+      {
+        "text": "de",
+        "start": 26360,
+        "end": 26521
+      },
+      {
+        "text": "revenus",
+        "start": 26521,
+        "end": 26842
+      }
+    ]
+  },
+  {
+    "index": 18,
+    "start": 26842,
+    "end": 27372,
+    "nextStart": 27646,
+    "words": [
+      {
+        "text": "par",
+        "start": 26842,
+        "end": 27083
+      },
+      {
+        "text": "jour.",
+        "start": 27083,
+        "end": 27372
+      }
+    ]
+  },
+  {
+    "index": 19,
+    "start": 27646,
+    "end": 29248,
+    "nextStart": 29506,
+    "words": [
+      {
+        "text": "Pour",
+        "start": 27646,
+        "end": 27791
+      },
+      {
+        "text": "tester",
+        "start": 27807,
+        "end": 28131
+      },
+      {
+        "text": "gratuitement",
+        "start": 28212,
+        "end": 28697
+      },
+      {
+        "text": "la",
+        "start": 28697,
+        "end": 28778
+      },
+      {
+        "text": "plateforme,",
+        "start": 28811,
+        "end": 29248
+      }
+    ]
+  },
+  {
+    "index": 20,
+    "start": 29506,
+    "end": 31027,
+    "nextStart": 31125,
+    "words": [
+      {
+        "text": "tapez",
+        "start": 29506,
+        "end": 29782
+      },
+      {
+        "text": "LevelCash",
+        "start": 29782,
+        "end": 30380
+      },
+      {
+        "text": "sur",
+        "start": 30413,
+        "end": 30607
+      },
+      {
+        "text": "Google,",
+        "start": 30607,
+        "end": 31027
+      }
+    ]
+  },
+  {
+    "index": 21,
+    "start": 31125,
+    "end": 32468,
+    "nextStart": 32743,
+    "words": [
+      {
+        "text": "puis",
+        "start": 31125,
+        "end": 31367
+      },
+      {
+        "text": "cliquez",
+        "start": 31367,
+        "end": 31691
+      },
+      {
+        "text": "sur",
+        "start": 31691,
+        "end": 31836
+      },
+      {
+        "text": "le",
+        "start": 31853,
+        "end": 31934
+      },
+      {
+        "text": "premier",
+        "start": 31934,
+        "end": 32338
+      },
+      {
+        "text": "lien.",
+        "start": 32338,
+        "end": 32468
+      }
+    ]
+  },
+  {
+    "index": 22,
+    "start": 32743,
+    "end": 33794,
+    "nextStart": 33794,
+    "words": [
+      {
+        "text": "Mettez",
+        "start": 32743,
+        "end": 33001
+      },
+      {
+        "text": "en",
+        "start": 33001,
+        "end": 33066
+      },
+      {
+        "text": "commentaire",
+        "start": 33066,
+        "end": 33503
+      },
+      {
+        "text": "le",
+        "start": 33552,
+        "end": 33665
+      },
+      {
+        "text": "nom",
+        "start": 33665,
+        "end": 33794
+      }
+    ]
+  },
+  {
+    "index": 23,
+    "start": 33794,
+    "end": 34959,
+    "nextStart": 35024,
+    "words": [
+      {
+        "text": "d'autres",
+        "start": 33794,
+        "end": 34166
+      },
+      {
+        "text": "business",
+        "start": 34166,
+        "end": 34587
+      },
+      {
+        "text": "que",
+        "start": 34636,
+        "end": 34717
+      },
+      {
+        "text": "l'on",
+        "start": 34717,
+        "end": 34846
+      },
+      {
+        "text": "peut",
+        "start": 34846,
+        "end": 34959
+      }
+    ]
+  },
+  {
+    "index": 24,
+    "start": 35024,
+    "end": 36027,
+    "nextStart": 36027,
+    "words": [
+      {
+        "text": "lancer",
+        "start": 35024,
+        "end": 35251
+      },
+      {
+        "text": "depuis",
+        "start": 35251,
+        "end": 35493
+      },
+      {
+        "text": "son",
+        "start": 35493,
+        "end": 35639
+      },
+      {
+        "text": "téléphone.",
+        "start": 35639,
+        "end": 36027
+      }
+    ]
+  }
+]
