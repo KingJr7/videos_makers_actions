@@ -1,0 +1,205 @@
+{
+  "slug": "voix7",
+  "audio": "levelcash/voix7_norm.wav",
+  "duration": 2442,
+  "fps": 30,
+  "scenes": {
+    "hook": {
+      "from": 0.0,
+      "to": 6.372
+    },
+    "intro": {
+      "from": 6.372,
+      "to": 16.788
+    },
+    "biz1": {
+      "from": 16.788,
+      "to": 37.657
+    },
+    "biz2": {
+      "from": 37.657,
+      "to": 57.359
+    },
+    "levelcash": {
+      "from": 57.359,
+      "to": 73.384
+    },
+    "cta": {
+      "from": 73.384,
+      "to": 79.165
+    },
+    "final": {
+      "from": 79.165,
+      "to": 81.398
+    }
+  },
+  "cues": {
+    "hookOpp": 5.392,
+    "introStudents": 8.538,
+    "introSub": 13.674,
+    "biz1Examples": 22.566,
+    "biz1Buy": 33.017,
+    "biz1Rent": 34.267,
+    "biz2Examples": 40.483,
+    "biz2Buy": 52.927,
+    "biz2Rent": 54.177,
+    "lcCapital": 59.174,
+    "lcAvis": 65.693,
+    "lcAffiliation": 67.234,
+    "lcAmount": 70.574,
+    "ctaType": 75.793,
+    "ctaResult": 78.282,
+    "finalQuestion": 80.61
+  },
+  "biz1": {
+    "label": "BUSINESS 01",
+    "title": "LOCATION DE TONNELLES.",
+    "object": "TONNELLES & BÂCHES",
+    "use": "ABRITER DU SOLEIL OU DE LA PLUIE",
+    "examples": [
+      "MARIAGES",
+      "ANNIVERSAIRES",
+      "MARCHÉS"
+    ],
+    "icon": "tent"
+  },
+  "biz2": {
+    "label": "BUSINESS 02",
+    "title": "LOCATION DE GLACIÈRES.",
+    "object": "GLACIÈRES",
+    "use": "GARDER LES BOISSONS AU FRAIS",
+    "examples": [
+      "COMMERÇANTS",
+      "ORGANISATEURS",
+      "CÉRÉMONIES"
+    ],
+    "icon": "cooler"
+  },
+  "sfx": [
+    {
+      "at": 0.12,
+      "src": "sfx/swoosh.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 0.55,
+      "src": "sfx/pop.mp3",
+      "volume": 0.14
+    },
+    {
+      "at": 5.39,
+      "src": "sfx/pop.mp3",
+      "volume": 0.14
+    },
+    {
+      "at": 6.37,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 8.54,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 13.67,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 16.79,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 22.57,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 33.02,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 34.27,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 37.66,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 40.48,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 52.93,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 54.18,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 57.36,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 59.17,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 65.69,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 67.23,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 70.57,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 73.38,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 75.79,
+      "src": "sfx/mouse_click.mp3",
+      "volume": 0.14
+    },
+    {
+      "at": 78.28,
+      "src": "sfx/pop.mp3",
+      "volume": 0.17
+    },
+    {
+      "at": 79.17,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 80.61,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 80.95,
+      "src": "sfx/pop.mp3",
+      "volume": 0.16
+    }
+  ]
+}

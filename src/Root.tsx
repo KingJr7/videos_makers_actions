@@ -12,6 +12,16 @@ import { LevelCashVoix5Video } from "./levelcash/voix5/Video";
 import { LC5_DURATION, LC5_FPS } from "./levelcash/voix5/timing";
 import { LevelCashVoix6Video } from "./levelcash/voix6/Video";
 import { LC6_DURATION, LC6_FPS } from "./levelcash/voix6/timing";
+import { LevelCashVoix7Video } from "./levelcash/voix7/Video";
+import { LC7_DURATION, LC7_FPS } from "./levelcash/voix7/timing";
+import { LevelCashVoix8Video } from "./levelcash/voix8/Video";
+import { LC8_DURATION, LC8_FPS } from "./levelcash/voix8/timing";
+import { LevelCashVoix9Video } from "./levelcash/voix9/Video";
+import { LC9_DURATION, LC9_FPS } from "./levelcash/voix9/timing";
+import { LevelCashVoix10Video } from "./levelcash/voix10/Video";
+import { LC10_DURATION, LC10_FPS } from "./levelcash/voix10/timing";
+import { LevelCashVoix11Video } from "./levelcash/voix11/Video";
+import { LC11_DURATION, LC11_FPS } from "./levelcash/voix11/timing";
 
 export const Root: React.FC = () => (
   <>
@@ -60,6 +70,46 @@ export const Root: React.FC = () => (
       component={LevelCashVoix6Video}
       durationInFrames={LC6_DURATION}
       fps={LC6_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="LevelCashVoix7"
+      component={LevelCashVoix7Video}
+      durationInFrames={LC7_DURATION}
+      fps={LC7_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="LevelCashVoix8"
+      component={LevelCashVoix8Video}
+      durationInFrames={LC8_DURATION}
+      fps={LC8_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="LevelCashVoix9"
+      component={LevelCashVoix9Video}
+      durationInFrames={LC9_DURATION}
+      fps={LC9_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="LevelCashVoix10"
+      component={LevelCashVoix10Video}
+      durationInFrames={LC10_DURATION}
+      fps={LC10_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="LevelCashVoix11"
+      component={LevelCashVoix11Video}
+      durationInFrames={LC11_DURATION}
+      fps={LC11_FPS}
       width={1080}
       height={1920}
     />

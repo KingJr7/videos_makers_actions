@@ -1,0 +1,205 @@
+{
+  "slug": "voix8",
+  "audio": "levelcash/voix8_norm.wav",
+  "duration": 2248,
+  "fps": 30,
+  "scenes": {
+    "hook": {
+      "from": 0.0,
+      "to": 6.123
+    },
+    "intro": {
+      "from": 6.123,
+      "to": 16.286
+    },
+    "biz1": {
+      "from": 16.286,
+      "to": 34.881
+    },
+    "biz2": {
+      "from": 34.881,
+      "to": 52.466
+    },
+    "levelcash": {
+      "from": 52.466,
+      "to": 67.522
+    },
+    "cta": {
+      "from": 67.522,
+      "to": 72.92
+    },
+    "final": {
+      "from": 72.92,
+      "to": 74.919
+    }
+  },
+  "cues": {
+    "hookOpp": 5.225,
+    "introStudents": 8.287,
+    "introSub": 13.417,
+    "biz1Examples": 20.534,
+    "biz1Buy": 30.409,
+    "biz1Rent": 31.659,
+    "biz2Examples": 37.382,
+    "biz2Buy": 47.882,
+    "biz2Rent": 49.132,
+    "lcCapital": 54.278,
+    "lcAvis": 60.545,
+    "lcAffiliation": 61.86,
+    "lcAmount": 65.024,
+    "ctaType": 69.778,
+    "ctaResult": 72.147,
+    "finalQuestion": 74.322
+  },
+  "biz1": {
+    "label": "BUSINESS 01",
+    "title": "LOCATION DE BROUETTES.",
+    "object": "BROUETTES",
+    "use": "QUELQUES HEURES OU QUELQUES JOURS",
+    "examples": [
+      "TRAVAUX",
+      "RÉNOVATION",
+      "NETTOYAGE"
+    ],
+    "icon": "wheelbarrow"
+  },
+  "biz2": {
+    "label": "BUSINESS 02",
+    "title": "LOCATION D’ÉCHELLES.",
+    "object": "ÉCHELLES",
+    "use": "POUR LES PETITS TRAVAUX",
+    "examples": [
+      "TOIT",
+      "PEINTURE",
+      "HAUTEUR"
+    ],
+    "icon": "ladder"
+  },
+  "sfx": [
+    {
+      "at": 0.12,
+      "src": "sfx/swoosh.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 0.55,
+      "src": "sfx/pop.mp3",
+      "volume": 0.14
+    },
+    {
+      "at": 5.22,
+      "src": "sfx/pop.mp3",
+      "volume": 0.14
+    },
+    {
+      "at": 6.12,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 8.29,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 13.42,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 16.29,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 20.53,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 30.41,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 31.66,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 34.88,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 37.38,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 47.88,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 49.13,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 52.47,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 54.28,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 60.55,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 61.86,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 65.02,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 67.52,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 69.78,
+      "src": "sfx/mouse_click.mp3",
+      "volume": 0.14
+    },
+    {
+      "at": 72.15,
+      "src": "sfx/pop.mp3",
+      "volume": 0.17
+    },
+    {
+      "at": 72.92,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 74.32,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 74.47,
+      "src": "sfx/pop.mp3",
+      "volume": 0.16
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "slug": "voix10",
+  "audio": "levelcash/voix10_norm.wav",
+  "duration": 2497,
+  "fps": 30,
+  "scenes": {
+    "hook": {
+      "from": 0.0,
+      "to": 6.368
+    },
+    "intro": {
+      "from": 6.368,
+      "to": 16.938
+    },
+    "biz1": {
+      "from": 16.938,
+      "to": 37.471
+    },
+    "biz2": {
+      "from": 37.471,
+      "to": 59.127
+    },
+    "levelcash": {
+      "from": 59.127,
+      "to": 75.284
+    },
+    "cta": {
+      "from": 75.284,
+      "to": 81.152
+    },
+    "final": {
+      "from": 81.152,
+      "to": 83.226
+    }
+  },
+  "cues": {
+    "hookOpp": 5.389,
+    "introStudents": 8.613,
+    "introSub": 13.666,
+    "biz1Examples": 20.938,
+    "biz1Buy": 32.674,
+    "biz1Rent": 33.924,
+    "biz2Examples": 40.053,
+    "biz2Buy": 52.566,
+    "biz2Rent": 53.816,
+    "lcCapital": 60.976,
+    "lcAvis": 67.584,
+    "lcAffiliation": 69.046,
+    "lcAmount": 72.342,
+    "ctaType": 77.695,
+    "ctaResult": 80.219,
+    "finalQuestion": 82.679
+  },
+  "biz1": {
+    "label": "BUSINESS 01",
+    "title": "LOCATION DE MARMITES.",
+    "object": "MARMITES & CUISINE",
+    "use": "CUISINER POUR BEAUCOUP DE MONDE",
+    "examples": [
+      "MARIAGES",
+      "CÉRÉMONIES",
+      "RÉCEPTIONS"
+    ],
+    "icon": "pot"
+  },
+  "biz2": {
+    "label": "BUSINESS 02",
+    "title": "LOCATION DE MATELAS.",
+    "object": "MATELAS",
+    "use": "HÉBERGER PENDANT QUELQUES JOURS",
+    "examples": [
+      "INVITÉS",
+      "CÉRÉMONIES",
+      "COUCHAGES"
+    ],
+    "icon": "mattress"
+  },
+  "sfx": [
+    {
+      "at": 0.12,
+      "src": "sfx/swoosh.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 0.55,
+      "src": "sfx/pop.mp3",
+      "volume": 0.14
+    },
+    {
+      "at": 5.39,
+      "src": "sfx/pop.mp3",
+      "volume": 0.14
+    },
+    {
+      "at": 6.37,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 8.61,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 13.67,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 16.94,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 20.94,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 32.67,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 33.92,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 37.47,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 40.05,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 52.57,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 53.82,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 59.13,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 60.98,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 67.58,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 69.05,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 72.34,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 75.28,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 77.69,
+      "src": "sfx/mouse_click.mp3",
+      "volume": 0.14
+    },
+    {
+      "at": 80.22,
+      "src": "sfx/pop.mp3",
+      "volume": 0.17
+    },
+    {
+      "at": 81.15,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 82.68,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 82.78,
+      "src": "sfx/pop.mp3",
+      "volume": 0.16
+    }
+  ]
+}

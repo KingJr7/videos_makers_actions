@@ -1,0 +1,205 @@
+{
+  "slug": "voix11",
+  "audio": "levelcash/voix11_norm.wav",
+  "duration": 2495,
+  "fps": 30,
+  "scenes": {
+    "hook": {
+      "from": 0.0,
+      "to": 6.93
+    },
+    "intro": {
+      "from": 6.93,
+      "to": 17.342
+    },
+    "biz1": {
+      "from": 17.342,
+      "to": 38.924
+    },
+    "biz2": {
+      "from": 38.924,
+      "to": 58.987
+    },
+    "levelcash": {
+      "from": 58.987,
+      "to": 75.131
+    },
+    "cta": {
+      "from": 75.131,
+      "to": 81.075
+    },
+    "final": {
+      "from": 81.075,
+      "to": 83.148
+    }
+  },
+  "cues": {
+    "hookOpp": 5.871,
+    "introStudents": 9.096,
+    "introSub": 14.31,
+    "biz1Examples": 20.567,
+    "biz1Buy": 33.242,
+    "biz1Rent": 34.492,
+    "biz2Examples": 43.113,
+    "biz2Buy": 54.268,
+    "biz2Rent": 55.518,
+    "lcCapital": 60.834,
+    "lcAvis": 67.597,
+    "lcAffiliation": 69.059,
+    "lcAmount": 72.32,
+    "ctaType": 77.621,
+    "ctaResult": 80.224,
+    "finalQuestion": 82.521
+  },
+  "biz1": {
+    "label": "BUSINESS 01",
+    "title": "GROUPES ÉLECTROGÈNES.",
+    "object": "GROUPES ÉLECTROGÈNES",
+    "use": "QUAND LE COURANT MANQUE",
+    "examples": [
+      "CÉRÉMONIES",
+      "EXTÉRIEUR",
+      "SECOURS"
+    ],
+    "icon": "generator"
+  },
+  "biz2": {
+    "label": "BUSINESS 02",
+    "title": "LOCATION DE PROJECTEURS.",
+    "object": "PROJECTEURS",
+    "use": "ÉCLAIRER TEMPORAIREMENT",
+    "examples": [
+      "SOIRÉE",
+      "CHANTIER",
+      "ÉCLAIRAGE"
+    ],
+    "icon": "spotlight"
+  },
+  "sfx": [
+    {
+      "at": 0.12,
+      "src": "sfx/swoosh.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 0.55,
+      "src": "sfx/pop.mp3",
+      "volume": 0.14
+    },
+    {
+      "at": 5.87,
+      "src": "sfx/pop.mp3",
+      "volume": 0.14
+    },
+    {
+      "at": 6.93,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 9.1,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 14.31,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 17.34,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 20.57,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 33.24,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 34.49,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 38.92,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 43.11,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 54.27,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 55.52,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 58.99,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 60.83,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 67.6,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 69.06,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 72.32,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 75.13,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 77.62,
+      "src": "sfx/mouse_click.mp3",
+      "volume": 0.14
+    },
+    {
+      "at": 80.22,
+      "src": "sfx/pop.mp3",
+      "volume": 0.17
+    },
+    {
+      "at": 81.08,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 82.52,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 82.7,
+      "src": "sfx/pop.mp3",
+      "volume": 0.16
+    }
+  ]
+}

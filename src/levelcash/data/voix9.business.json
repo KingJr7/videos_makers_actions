@@ -1,0 +1,205 @@
+{
+  "slug": "voix9",
+  "audio": "levelcash/voix9_norm.wav",
+  "duration": 2377,
+  "fps": 30,
+  "scenes": {
+    "hook": {
+      "from": 0.0,
+      "to": 6.447
+    },
+    "intro": {
+      "from": 6.447,
+      "to": 16.935
+    },
+    "biz1": {
+      "from": 16.935,
+      "to": 36.574
+    },
+    "biz2": {
+      "from": 36.574,
+      "to": 55.27
+    },
+    "levelcash": {
+      "from": 55.27,
+      "to": 71.371
+    },
+    "cta": {
+      "from": 71.371,
+      "to": 77.156
+    },
+    "final": {
+      "from": 77.156,
+      "to": 79.229
+    }
+  },
+  "cues": {
+    "hookOpp": 5.388,
+    "introStudents": 8.612,
+    "introSub": 13.824,
+    "biz1Examples": 19.758,
+    "biz1Buy": 31.463,
+    "biz1Rent": 32.713,
+    "biz2Examples": 40.074,
+    "biz2Buy": 48.846,
+    "biz2Rent": 50.096,
+    "lcCapital": 57.08,
+    "lcAvis": 63.914,
+    "lcAffiliation": 65.393,
+    "lcAmount": 68.719,
+    "ctaType": 73.781,
+    "ctaResult": 76.304,
+    "finalQuestion": 78.634
+  },
+  "biz1": {
+    "label": "BUSINESS 01",
+    "title": "LOCATION DE POMPE À EAU.",
+    "object": "POMPE À EAU",
+    "use": "UNE UTILISATION OCCASIONNELLE",
+    "examples": [
+      "ÉVACUATION",
+      "VIDER UNE CUVE",
+      "ARROSER"
+    ],
+    "icon": "pump"
+  },
+  "biz2": {
+    "label": "BUSINESS 02",
+    "title": "NETTOYEURS HAUTE PRESSION.",
+    "object": "HAUTE PRESSION",
+    "use": "UN GRAND NETTOYAGE",
+    "examples": [
+      "COUR",
+      "TERRASSE",
+      "FAÇADE"
+    ],
+    "icon": "pressure"
+  },
+  "sfx": [
+    {
+      "at": 0.12,
+      "src": "sfx/swoosh.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 0.55,
+      "src": "sfx/pop.mp3",
+      "volume": 0.14
+    },
+    {
+      "at": 5.39,
+      "src": "sfx/pop.mp3",
+      "volume": 0.14
+    },
+    {
+      "at": 6.45,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 8.61,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 13.82,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 16.93,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 19.76,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 31.46,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 32.71,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 36.57,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 40.07,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 48.85,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 50.1,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 55.27,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 57.08,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 63.91,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 65.39,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 68.72,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 71.37,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 73.78,
+      "src": "sfx/mouse_click.mp3",
+      "volume": 0.14
+    },
+    {
+      "at": 76.3,
+      "src": "sfx/pop.mp3",
+      "volume": 0.17
+    },
+    {
+      "at": 77.16,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 78.63,
+      "src": "sfx/pop.mp3",
+      "volume": 0.15
+    },
+    {
+      "at": 78.78,
+      "src": "sfx/pop.mp3",
+      "volume": 0.16
+    }
+  ]
+}

@@ -1,0 +1,1744 @@
+[
+  {
+    "index": 0,
+    "start": 16,
+    "end": 2421,
+    "nextStart": 2421,
+    "words": [
+      {
+        "text": "3",
+        "start": 16,
+        "end": 304
+      },
+      {
+        "text": "business",
+        "start": 304,
+        "end": 721
+      },
+      {
+        "text": "ennuyeux,",
+        "start": 753,
+        "end": 1186
+      },
+      {
+        "text": "mais",
+        "start": 1780,
+        "end": 1860
+      },
+      {
+        "text": "qui",
+        "start": 1860,
+        "end": 2020
+      },
+      {
+        "text": "rapportent",
+        "start": 2020,
+        "end": 2421
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "start": 2421,
+    "end": 2710,
+    "nextStart": 3399,
+    "words": [
+      {
+        "text": "le",
+        "start": 2421,
+        "end": 2501
+      },
+      {
+        "text": "plus.",
+        "start": 2501,
+        "end": 2710
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "start": 3399,
+    "end": 4666,
+    "nextStart": 4923,
+    "words": [
+      {
+        "text": "Et",
+        "start": 3399,
+        "end": 3464
+      },
+      {
+        "text": "vu",
+        "start": 3464,
+        "end": 3624
+      },
+      {
+        "text": "qu'ils",
+        "start": 3624,
+        "end": 3784
+      },
+      {
+        "text": "sont",
+        "start": 3784,
+        "end": 4025
+      },
+      {
+        "text": "vus",
+        "start": 4025,
+        "end": 4105
+      },
+      {
+        "text": "comme",
+        "start": 4105,
+        "end": 4249
+      },
+      {
+        "text": "ennuyeux,",
+        "start": 4282,
+        "end": 4666
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "start": 4923,
+    "end": 5901,
+    "nextStart": 6447,
+    "words": [
+      {
+        "text": "il",
+        "start": 4923,
+        "end": 5019
+      },
+      {
+        "text": "n'y",
+        "start": 5019,
+        "end": 5212
+      },
+      {
+        "text": "a",
+        "start": 5212,
+        "end": 5228
+      },
+      {
+        "text": "pas",
+        "start": 5228,
+        "end": 5340
+      },
+      {
+        "text": "de",
+        "start": 5340,
+        "end": 5388
+      },
+      {
+        "text": "concurrence.",
+        "start": 5388,
+        "end": 5901
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "start": 6447,
+    "end": 7874,
+    "nextStart": 7874,
+    "words": [
+      {
+        "text": "Et",
+        "start": 6447,
+        "end": 6463
+      },
+      {
+        "text": "le",
+        "start": 6463,
+        "end": 6543
+      },
+      {
+        "text": "troisième,",
+        "start": 6543,
+        "end": 7088
+      },
+      {
+        "text": "c'est",
+        "start": 7232,
+        "end": 7393
+      },
+      {
+        "text": "celui",
+        "start": 7393,
+        "end": 7601
+      },
+      {
+        "text": "que",
+        "start": 7633,
+        "end": 7746
+      },
+      {
+        "text": "je",
+        "start": 7746,
+        "end": 7874
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "start": 7874,
+    "end": 9670,
+    "nextStart": 9670,
+    "words": [
+      {
+        "text": "recommande",
+        "start": 7874,
+        "end": 8275
+      },
+      {
+        "text": "pour",
+        "start": 8275,
+        "end": 8435
+      },
+      {
+        "text": "les",
+        "start": 8435,
+        "end": 8612
+      },
+      {
+        "text": "étudiants",
+        "start": 8612,
+        "end": 9077
+      },
+      {
+        "text": "qui",
+        "start": 9077,
+        "end": 9237
+      },
+      {
+        "text": "veulent",
+        "start": 9237,
+        "end": 9397
+      },
+      {
+        "text": "gagner",
+        "start": 9397,
+        "end": 9670
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "start": 9670,
+    "end": 10889,
+    "nextStart": 11402,
+    "words": [
+      {
+        "text": "de",
+        "start": 9670,
+        "end": 9702
+      },
+      {
+        "text": "l'argent",
+        "start": 9702,
+        "end": 10039
+      },
+      {
+        "text": "depuis",
+        "start": 10119,
+        "end": 10440
+      },
+      {
+        "text": "leur",
+        "start": 10440,
+        "end": 10600
+      },
+      {
+        "text": "téléphone.",
+        "start": 10600,
+        "end": 10889
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "start": 11402,
+    "end": 12813,
+    "nextStart": 12813,
+    "words": [
+      {
+        "text": "Je",
+        "start": 11402,
+        "end": 11482
+      },
+      {
+        "text": "partage",
+        "start": 11482,
+        "end": 11835
+      },
+      {
+        "text": "chaque",
+        "start": 11835,
+        "end": 12204
+      },
+      {
+        "text": "jour",
+        "start": 12204,
+        "end": 12445
+      },
+      {
+        "text": "des",
+        "start": 12445,
+        "end": 12621
+      },
+      {
+        "text": "idées",
+        "start": 12621,
+        "end": 12765
+      },
+      {
+        "text": "de",
+        "start": 12765,
+        "end": 12813
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "start": 12813,
+    "end": 15091,
+    "nextStart": 15171,
+    "words": [
+      {
+        "text": "business,",
+        "start": 12813,
+        "end": 13230
+      },
+      {
+        "text": "donc",
+        "start": 13487,
+        "end": 13824
+      },
+      {
+        "text": "abonne-toi",
+        "start": 13824,
+        "end": 14289
+      },
+      {
+        "text": "pour",
+        "start": 14289,
+        "end": 14481
+      },
+      {
+        "text": "ne",
+        "start": 14481,
+        "end": 14658
+      },
+      {
+        "text": "pas",
+        "start": 14690,
+        "end": 14850
+      },
+      {
+        "text": "rater",
+        "start": 14850,
+        "end": 15091
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "start": 15171,
+    "end": 16278,
+    "nextStart": 16775,
+    "words": [
+      {
+        "text": "d'autres",
+        "start": 15171,
+        "end": 15588
+      },
+      {
+        "text": "idées",
+        "start": 15588,
+        "end": 15684
+      },
+      {
+        "text": "de",
+        "start": 15684,
+        "end": 15780
+      },
+      {
+        "text": "business.",
+        "start": 15780,
+        "end": 16278
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "start": 16775,
+    "end": 18779,
+    "nextStart": 18860,
+    "words": [
+      {
+        "text": "Le",
+        "start": 16775,
+        "end": 16935
+      },
+      {
+        "text": "premier",
+        "start": 16935,
+        "end": 17208
+      },
+      {
+        "text": "business,",
+        "start": 17208,
+        "end": 17641
+      },
+      {
+        "text": "c'est",
+        "start": 17817,
+        "end": 17978
+      },
+      {
+        "text": "la",
+        "start": 17978,
+        "end": 18122
+      },
+      {
+        "text": "location",
+        "start": 18122,
+        "end": 18635
+      },
+      {
+        "text": "de",
+        "start": 18635,
+        "end": 18779
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "start": 18860,
+    "end": 19229,
+    "nextStart": 19758,
+    "words": [
+      {
+        "text": "pompe",
+        "start": 18860,
+        "end": 19116
+      },
+      {
+        "text": "à",
+        "start": 19116,
+        "end": 19196
+      },
+      {
+        "text": "eau.",
+        "start": 19196,
+        "end": 19229
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "start": 19758,
+    "end": 21426,
+    "nextStart": 21426,
+    "words": [
+      {
+        "text": "Imagine",
+        "start": 19758,
+        "end": 20078
+      },
+      {
+        "text": "une",
+        "start": 20078,
+        "end": 20223
+      },
+      {
+        "text": "personne",
+        "start": 20223,
+        "end": 20704
+      },
+      {
+        "text": "qui",
+        "start": 20704,
+        "end": 20816
+      },
+      {
+        "text": "a",
+        "start": 20816,
+        "end": 20880
+      },
+      {
+        "text": "un",
+        "start": 20880,
+        "end": 20945
+      },
+      {
+        "text": "problème",
+        "start": 20945,
+        "end": 21426
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "start": 21426,
+    "end": 23687,
+    "nextStart": 23767,
+    "words": [
+      {
+        "text": "d'évacuation",
+        "start": 21426,
+        "end": 22147
+      },
+      {
+        "text": "d'eau,",
+        "start": 22147,
+        "end": 22276
+      },
+      {
+        "text": "qui",
+        "start": 22468,
+        "end": 22628
+      },
+      {
+        "text": "doit",
+        "start": 22628,
+        "end": 22789
+      },
+      {
+        "text": "vider",
+        "start": 22789,
+        "end": 23029
+      },
+      {
+        "text": "une",
+        "start": 23045,
+        "end": 23190
+      },
+      {
+        "text": "cuve",
+        "start": 23190,
+        "end": 23687
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "start": 23767,
+    "end": 25002,
+    "nextStart": 25291,
+    "words": [
+      {
+        "text": "ou",
+        "start": 23767,
+        "end": 23831
+      },
+      {
+        "text": "qui",
+        "start": 23831,
+        "end": 24008
+      },
+      {
+        "text": "a",
+        "start": 24008,
+        "end": 24072
+      },
+      {
+        "text": "besoin",
+        "start": 24072,
+        "end": 24344
+      },
+      {
+        "text": "d'arroser",
+        "start": 24344,
+        "end": 24649
+      },
+      {
+        "text": "un",
+        "start": 24649,
+        "end": 24794
+      },
+      {
+        "text": "terrain.",
+        "start": 24794,
+        "end": 25002
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "start": 25291,
+    "end": 26878,
+    "nextStart": 26975,
+    "words": [
+      {
+        "text": "Elle",
+        "start": 25291,
+        "end": 25419
+      },
+      {
+        "text": "a",
+        "start": 25419,
+        "end": 25435
+      },
+      {
+        "text": "besoin",
+        "start": 25467,
+        "end": 25756
+      },
+      {
+        "text": "d'une",
+        "start": 25756,
+        "end": 25900
+      },
+      {
+        "text": "pompe,",
+        "start": 25996,
+        "end": 26429
+      },
+      {
+        "text": "mais",
+        "start": 26558,
+        "end": 26606
+      },
+      {
+        "text": "n'a",
+        "start": 26654,
+        "end": 26878
+      }
+    ]
+  },
+  {
+    "index": 16,
+    "start": 26975,
+    "end": 28578,
+    "nextStart": 28578,
+    "words": [
+      {
+        "text": "aucune",
+        "start": 26975,
+        "end": 27360
+      },
+      {
+        "text": "raison",
+        "start": 27360,
+        "end": 27680
+      },
+      {
+        "text": "d'en",
+        "start": 27680,
+        "end": 27760
+      },
+      {
+        "text": "acheter",
+        "start": 27777,
+        "end": 28033
+      },
+      {
+        "text": "une",
+        "start": 28097,
+        "end": 28322
+      },
+      {
+        "text": "pour",
+        "start": 28322,
+        "end": 28498
+      },
+      {
+        "text": "une",
+        "start": 28498,
+        "end": 28578
+      }
+    ]
+  },
+  {
+    "index": 17,
+    "start": 28578,
+    "end": 30887,
+    "nextStart": 30887,
+    "words": [
+      {
+        "text": "utilisation",
+        "start": 28578,
+        "end": 29140
+      },
+      {
+        "text": "occasionnelle.",
+        "start": 29140,
+        "end": 29653
+      },
+      {
+        "text": "Vient",
+        "start": 30006,
+        "end": 30166
+      },
+      {
+        "text": "donc",
+        "start": 30166,
+        "end": 30486
+      },
+      {
+        "text": "la",
+        "start": 30486,
+        "end": 30566
+      },
+      {
+        "text": "louer",
+        "start": 30566,
+        "end": 30727
+      },
+      {
+        "text": "chez",
+        "start": 30727,
+        "end": 30887
+      }
+    ]
+  },
+  {
+    "index": 18,
+    "start": 30887,
+    "end": 32921,
+    "nextStart": 32921,
+    "words": [
+      {
+        "text": "toi.",
+        "start": 30887,
+        "end": 31015
+      },
+      {
+        "text": "Tu",
+        "start": 31367,
+        "end": 31463
+      },
+      {
+        "text": "investis",
+        "start": 31463,
+        "end": 31848
+      },
+      {
+        "text": "dans",
+        "start": 31848,
+        "end": 31896
+      },
+      {
+        "text": "quelques",
+        "start": 32008,
+        "end": 32329
+      },
+      {
+        "text": "pompes",
+        "start": 32329,
+        "end": 32793
+      },
+      {
+        "text": "et",
+        "start": 32905,
+        "end": 32921
+      }
+    ]
+  },
+  {
+    "index": 19,
+    "start": 32921,
+    "end": 34732,
+    "nextStart": 34908,
+    "words": [
+      {
+        "text": "tu",
+        "start": 32921,
+        "end": 33066
+      },
+      {
+        "text": "les",
+        "start": 33066,
+        "end": 33210
+      },
+      {
+        "text": "mets",
+        "start": 33210,
+        "end": 33306
+      },
+      {
+        "text": "à",
+        "start": 33306,
+        "end": 33370
+      },
+      {
+        "text": "disposition",
+        "start": 33370,
+        "end": 33931
+      },
+      {
+        "text": "des",
+        "start": 33931,
+        "end": 34091
+      },
+      {
+        "text": "particuliers",
+        "start": 34091,
+        "end": 34732
+      }
+    ]
+  },
+  {
+    "index": 20,
+    "start": 34908,
+    "end": 35741,
+    "nextStart": 36414,
+    "words": [
+      {
+        "text": "et",
+        "start": 34908,
+        "end": 34972
+      },
+      {
+        "text": "des",
+        "start": 34972,
+        "end": 35052
+      },
+      {
+        "text": "petits",
+        "start": 35052,
+        "end": 35212
+      },
+      {
+        "text": "professionnels.",
+        "start": 35212,
+        "end": 35741
+      }
+    ]
+  },
+  {
+    "index": 21,
+    "start": 36414,
+    "end": 38416,
+    "nextStart": 38416,
+    "words": [
+      {
+        "text": "Le",
+        "start": 36414,
+        "end": 36574
+      },
+      {
+        "text": "deuxième",
+        "start": 36574,
+        "end": 36862
+      },
+      {
+        "text": "business,",
+        "start": 36862,
+        "end": 37279
+      },
+      {
+        "text": "c'est",
+        "start": 37455,
+        "end": 37615
+      },
+      {
+        "text": "la",
+        "start": 37615,
+        "end": 37728
+      },
+      {
+        "text": "location",
+        "start": 37728,
+        "end": 38336
+      },
+      {
+        "text": "de",
+        "start": 38336,
+        "end": 38416
+      }
+    ]
+  },
+  {
+    "index": 22,
+    "start": 38416,
+    "end": 39586,
+    "nextStart": 40019,
+    "words": [
+      {
+        "text": "nettoyeurs",
+        "start": 38416,
+        "end": 39041
+      },
+      {
+        "text": "haute",
+        "start": 39153,
+        "end": 39298
+      },
+      {
+        "text": "pression.",
+        "start": 39298,
+        "end": 39586
+      }
+    ]
+  },
+  {
+    "index": 23,
+    "start": 40019,
+    "end": 41637,
+    "nextStart": 41637,
+    "words": [
+      {
+        "text": "Beaucoup",
+        "start": 40019,
+        "end": 40259
+      },
+      {
+        "text": "de",
+        "start": 40259,
+        "end": 40339
+      },
+      {
+        "text": "personnes",
+        "start": 40339,
+        "end": 40755
+      },
+      {
+        "text": "ont",
+        "start": 40755,
+        "end": 40852
+      },
+      {
+        "text": "besoin",
+        "start": 40852,
+        "end": 41140
+      },
+      {
+        "text": "de",
+        "start": 41140,
+        "end": 41236
+      },
+      {
+        "text": "nettoyer",
+        "start": 41236,
+        "end": 41637
+      }
+    ]
+  },
+  {
+    "index": 24,
+    "start": 41637,
+    "end": 43799,
+    "nextStart": 43799,
+    "words": [
+      {
+        "text": "une",
+        "start": 41637,
+        "end": 41717
+      },
+      {
+        "text": "cour,",
+        "start": 41781,
+        "end": 42149
+      },
+      {
+        "text": "une",
+        "start": 42358,
+        "end": 42422
+      },
+      {
+        "text": "terrasse,",
+        "start": 42422,
+        "end": 43030
+      },
+      {
+        "text": "une",
+        "start": 43078,
+        "end": 43223
+      },
+      {
+        "text": "voiture",
+        "start": 43223,
+        "end": 43783
+      },
+      {
+        "text": "ou",
+        "start": 43783,
+        "end": 43799
+      }
+    ]
+  },
+  {
+    "index": 25,
+    "start": 43799,
+    "end": 45321,
+    "nextStart": 45321,
+    "words": [
+      {
+        "text": "une",
+        "start": 43799,
+        "end": 43944
+      },
+      {
+        "text": "façade,",
+        "start": 43944,
+        "end": 44312
+      },
+      {
+        "text": "mais",
+        "start": 44584,
+        "end": 44648
+      },
+      {
+        "text": "ne",
+        "start": 44648,
+        "end": 44745
+      },
+      {
+        "text": "veulent",
+        "start": 44745,
+        "end": 44985
+      },
+      {
+        "text": "pas",
+        "start": 44985,
+        "end": 45081
+      },
+      {
+        "text": "acheter",
+        "start": 45081,
+        "end": 45321
+      }
+    ]
+  },
+  {
+    "index": 26,
+    "start": 45321,
+    "end": 47468,
+    "nextStart": 47468,
+    "words": [
+      {
+        "text": "une",
+        "start": 45321,
+        "end": 45417
+      },
+      {
+        "text": "machine",
+        "start": 45466,
+        "end": 45802
+      },
+      {
+        "text": "aussi",
+        "start": 45802,
+        "end": 46026
+      },
+      {
+        "text": "coûteuse",
+        "start": 46026,
+        "end": 46571
+      },
+      {
+        "text": "pour",
+        "start": 46587,
+        "end": 46731
+      },
+      {
+        "text": "une",
+        "start": 46747,
+        "end": 46843
+      },
+      {
+        "text": "utilisation",
+        "start": 46843,
+        "end": 47468
+      }
+    ]
+  },
+  {
+    "index": 27,
+    "start": 47468,
+    "end": 49871,
+    "nextStart": 49951,
+    "words": [
+      {
+        "text": "ponctuelle.",
+        "start": 47468,
+        "end": 47917
+      },
+      {
+        "text": "Donc,",
+        "start": 48269,
+        "end": 48622
+      },
+      {
+        "text": "tu",
+        "start": 48670,
+        "end": 48782
+      },
+      {
+        "text": "achètes",
+        "start": 48846,
+        "end": 49070
+      },
+      {
+        "text": "ton",
+        "start": 49070,
+        "end": 49230
+      },
+      {
+        "text": "matériel",
+        "start": 49230,
+        "end": 49807
+      },
+      {
+        "text": "une",
+        "start": 49807,
+        "end": 49871
+      }
+    ]
+  },
+  {
+    "index": 28,
+    "start": 49951,
+    "end": 51473,
+    "nextStart": 51473,
+    "words": [
+      {
+        "text": "fois",
+        "start": 49951,
+        "end": 50192
+      },
+      {
+        "text": "et",
+        "start": 50448,
+        "end": 50512
+      },
+      {
+        "text": "tu",
+        "start": 50512,
+        "end": 50672
+      },
+      {
+        "text": "le",
+        "start": 50672,
+        "end": 50752
+      },
+      {
+        "text": "loues",
+        "start": 50752,
+        "end": 50929
+      },
+      {
+        "text": "aux",
+        "start": 50929,
+        "end": 50993
+      },
+      {
+        "text": "personnes",
+        "start": 50993,
+        "end": 51473
+      }
+    ]
+  },
+  {
+    "index": 29,
+    "start": 51473,
+    "end": 52547,
+    "nextStart": 52547,
+    "words": [
+      {
+        "text": "qui",
+        "start": 51473,
+        "end": 51569
+      },
+      {
+        "text": "ont",
+        "start": 51569,
+        "end": 51633
+      },
+      {
+        "text": "besoin",
+        "start": 51633,
+        "end": 51874
+      },
+      {
+        "text": "de",
+        "start": 51874,
+        "end": 52034
+      },
+      {
+        "text": "faire",
+        "start": 52034,
+        "end": 52210
+      },
+      {
+        "text": "un",
+        "start": 52210,
+        "end": 52354
+      },
+      {
+        "text": "grand",
+        "start": 52354,
+        "end": 52547
+      }
+    ]
+  },
+  {
+    "index": 30,
+    "start": 52547,
+    "end": 54565,
+    "nextStart": 55094,
+    "words": [
+      {
+        "text": "nettoyage",
+        "start": 52547,
+        "end": 53139
+      },
+      {
+        "text": "sans",
+        "start": 53316,
+        "end": 53652
+      },
+      {
+        "text": "investir",
+        "start": 53652,
+        "end": 54005
+      },
+      {
+        "text": "dans",
+        "start": 54037,
+        "end": 54213
+      },
+      {
+        "text": "une",
+        "start": 54213,
+        "end": 54277
+      },
+      {
+        "text": "machine.",
+        "start": 54277,
+        "end": 54565
+      }
+    ]
+  },
+  {
+    "index": 31,
+    "start": 55094,
+    "end": 56840,
+    "nextStart": 56840,
+    "words": [
+      {
+        "text": "Et",
+        "start": 55094,
+        "end": 55126
+      },
+      {
+        "text": "le",
+        "start": 55158,
+        "end": 55238
+      },
+      {
+        "text": "troisième",
+        "start": 55270,
+        "end": 55623
+      },
+      {
+        "text": "business",
+        "start": 55687,
+        "end": 56103
+      },
+      {
+        "text": "qui",
+        "start": 56119,
+        "end": 56231
+      },
+      {
+        "text": "ne",
+        "start": 56231,
+        "end": 56360
+      },
+      {
+        "text": "nécessite",
+        "start": 56360,
+        "end": 56840
+      }
+    ]
+  },
+  {
+    "index": 32,
+    "start": 56840,
+    "end": 58602,
+    "nextStart": 58602,
+    "words": [
+      {
+        "text": "que",
+        "start": 56840,
+        "end": 57080
+      },
+      {
+        "text": "2000",
+        "start": 57080,
+        "end": 57353
+      },
+      {
+        "text": "francs",
+        "start": 57401,
+        "end": 57561
+      },
+      {
+        "text": "de",
+        "start": 57561,
+        "end": 57721
+      },
+      {
+        "text": "capital",
+        "start": 57721,
+        "end": 58170
+      },
+      {
+        "text": "et",
+        "start": 58378,
+        "end": 58442
+      },
+      {
+        "text": "un",
+        "start": 58538,
+        "end": 58602
+      }
+    ]
+  },
+  {
+    "index": 33,
+    "start": 58602,
+    "end": 60669,
+    "nextStart": 61006,
+    "words": [
+      {
+        "text": "téléphone",
+        "start": 58602,
+        "end": 59035
+      },
+      {
+        "text": "pour",
+        "start": 59083,
+        "end": 59243
+      },
+      {
+        "text": "démarrer,",
+        "start": 59243,
+        "end": 59516
+      },
+      {
+        "text": "c'est",
+        "start": 59884,
+        "end": 60044
+      },
+      {
+        "text": "LevelCash.",
+        "start": 60044,
+        "end": 60669
+      }
+    ]
+  },
+  {
+    "index": 34,
+    "start": 61006,
+    "end": 62677,
+    "nextStart": 62677,
+    "words": [
+      {
+        "text": "Une",
+        "start": 61006,
+        "end": 61182
+      },
+      {
+        "text": "application",
+        "start": 61182,
+        "end": 61809
+      },
+      {
+        "text": "qui",
+        "start": 61809,
+        "end": 61889
+      },
+      {
+        "text": "permet",
+        "start": 61970,
+        "end": 62211
+      },
+      {
+        "text": "de",
+        "start": 62211,
+        "end": 62291
+      },
+      {
+        "text": "gagner",
+        "start": 62372,
+        "end": 62645
+      },
+      {
+        "text": "de",
+        "start": 62645,
+        "end": 62677
+      }
+    ]
+  },
+  {
+    "index": 35,
+    "start": 62677,
+    "end": 64380,
+    "nextStart": 64380,
+    "words": [
+      {
+        "text": "l'argent",
+        "start": 62677,
+        "end": 63095
+      },
+      {
+        "text": "en",
+        "start": 63191,
+        "end": 63368
+      },
+      {
+        "text": "donnant",
+        "start": 63416,
+        "end": 63737
+      },
+      {
+        "text": "son",
+        "start": 63737,
+        "end": 63914
+      },
+      {
+        "text": "avis",
+        "start": 63914,
+        "end": 64139
+      },
+      {
+        "text": "sur",
+        "start": 64139,
+        "end": 64268
+      },
+      {
+        "text": "des",
+        "start": 64300,
+        "end": 64380
+      }
+    ]
+  },
+  {
+    "index": 36,
+    "start": 64380,
+    "end": 66871,
+    "nextStart": 66871,
+    "words": [
+      {
+        "text": "sujets.",
+        "start": 64380,
+        "end": 64670
+      },
+      {
+        "text": "Et",
+        "start": 64959,
+        "end": 65023
+      },
+      {
+        "text": "grâce",
+        "start": 65023,
+        "end": 65361
+      },
+      {
+        "text": "au",
+        "start": 65361,
+        "end": 65393
+      },
+      {
+        "text": "marketing",
+        "start": 65393,
+        "end": 65810
+      },
+      {
+        "text": "d'affiliation",
+        "start": 65859,
+        "end": 66550
+      },
+      {
+        "text": "présent",
+        "start": 66550,
+        "end": 66871
+      }
+    ]
+  },
+  {
+    "index": 37,
+    "start": 66871,
+    "end": 68687,
+    "nextStart": 68719,
+    "words": [
+      {
+        "text": "dans",
+        "start": 66871,
+        "end": 66935
+      },
+      {
+        "text": "l'application,",
+        "start": 66968,
+        "end": 67562
+      },
+      {
+        "text": "tu",
+        "start": 67755,
+        "end": 67916
+      },
+      {
+        "text": "peux",
+        "start": 67916,
+        "end": 67996
+      },
+      {
+        "text": "te",
+        "start": 67996,
+        "end": 68108
+      },
+      {
+        "text": "faire",
+        "start": 68157,
+        "end": 68398
+      },
+      {
+        "text": "jusqu'à",
+        "start": 68398,
+        "end": 68687
+      }
+    ]
+  },
+  {
+    "index": 38,
+    "start": 68719,
+    "end": 71097,
+    "nextStart": 71371,
+    "words": [
+      {
+        "text": "5000",
+        "start": 68719,
+        "end": 69346
+      },
+      {
+        "text": "francs",
+        "start": 69362,
+        "end": 69523
+      },
+      {
+        "text": "par",
+        "start": 69523,
+        "end": 69715
+      },
+      {
+        "text": "jour",
+        "start": 69764,
+        "end": 70117
+      },
+      {
+        "text": "depuis",
+        "start": 70165,
+        "end": 70487
+      },
+      {
+        "text": "ton",
+        "start": 70487,
+        "end": 70648
+      },
+      {
+        "text": "téléphone.",
+        "start": 70648,
+        "end": 71097
+      }
+    ]
+  },
+  {
+    "index": 39,
+    "start": 71371,
+    "end": 72576,
+    "nextStart": 72753,
+    "words": [
+      {
+        "text": "Pour",
+        "start": 71371,
+        "end": 71515
+      },
+      {
+        "text": "ceux",
+        "start": 71531,
+        "end": 71644
+      },
+      {
+        "text": "qui",
+        "start": 71692,
+        "end": 71805
+      },
+      {
+        "text": "veulent",
+        "start": 71805,
+        "end": 71949
+      },
+      {
+        "text": "en",
+        "start": 71949,
+        "end": 72013
+      },
+      {
+        "text": "savoir",
+        "start": 72013,
+        "end": 72335
+      },
+      {
+        "text": "plus,",
+        "start": 72335,
+        "end": 72576
+      }
+    ]
+  },
+  {
+    "index": 40,
+    "start": 72753,
+    "end": 74729,
+    "nextStart": 74826,
+    "words": [
+      {
+        "text": "il",
+        "start": 72753,
+        "end": 72865
+      },
+      {
+        "text": "vous",
+        "start": 72897,
+        "end": 72978
+      },
+      {
+        "text": "suffit",
+        "start": 72978,
+        "end": 73299
+      },
+      {
+        "text": "juste",
+        "start": 73299,
+        "end": 73701
+      },
+      {
+        "text": "de",
+        "start": 73701,
+        "end": 73781
+      },
+      {
+        "text": "taper",
+        "start": 73781,
+        "end": 74103
+      },
+      {
+        "text": "LevelCash",
+        "start": 74103,
+        "end": 74729
+      }
+    ]
+  },
+  {
+    "index": 41,
+    "start": 74826,
+    "end": 76304,
+    "nextStart": 76304,
+    "words": [
+      {
+        "text": "sur",
+        "start": 74826,
+        "end": 74954
+      },
+      {
+        "text": "Google,",
+        "start": 74954,
+        "end": 75372
+      },
+      {
+        "text": "puis",
+        "start": 75549,
+        "end": 75661
+      },
+      {
+        "text": "de",
+        "start": 75661,
+        "end": 75790
+      },
+      {
+        "text": "cliquer",
+        "start": 75790,
+        "end": 76063
+      },
+      {
+        "text": "sur",
+        "start": 76063,
+        "end": 76224
+      },
+      {
+        "text": "le",
+        "start": 76224,
+        "end": 76304
+      }
+    ]
+  },
+  {
+    "index": 42,
+    "start": 76304,
+    "end": 78200,
+    "nextStart": 78200,
+    "words": [
+      {
+        "text": "premier",
+        "start": 76304,
+        "end": 76626
+      },
+      {
+        "text": "lien.",
+        "start": 76626,
+        "end": 76722
+      },
+      {
+        "text": "Dis-moi",
+        "start": 77156,
+        "end": 77429
+      },
+      {
+        "text": "le",
+        "start": 77429,
+        "end": 77525
+      },
+      {
+        "text": "business",
+        "start": 77525,
+        "end": 77943
+      },
+      {
+        "text": "qui",
+        "start": 77959,
+        "end": 78040
+      },
+      {
+        "text": "t'a",
+        "start": 78040,
+        "end": 78200
+      }
+    ]
+  },
+  {
+    "index": 43,
+    "start": 78200,
+    "end": 78972,
+    "nextStart": 78972,
+    "words": [
+      {
+        "text": "le",
+        "start": 78200,
+        "end": 78329
+      },
+      {
+        "text": "plus",
+        "start": 78361,
+        "end": 78490
+      },
+      {
+        "text": "captivé.",
+        "start": 78634,
+        "end": 78972
+      }
+    ]
+  }
+]
