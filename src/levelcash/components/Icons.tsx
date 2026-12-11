@@ -218,3 +218,22 @@ export const SignalBars: React.FC<{
     <rect x="21" y="0" width="4" height="18" rx="1.2" fill={color} />
   </svg>
 );
+
+export const IconStar: React.FC<IconProps> = ({
+  size = 48,
+  color = "#06060F",
+}) => (
+  <Svg size={size} color={color} fill={color}>
+    <polygon points="24,4 28.5,16.5 42,17.5 32,26 35,40 24,33 13,40 16,26 6,17.5 19.5,16.5" />
+  </Svg>
+);
+
+export const IconArrowRight: React.FC<IconProps> = ({
+  size = 48,
+  color = "#06060F",
+}) => (
+  <Svg size={size} color={color}>
+    <path d="M10 24h30" />
+    <path d="M27 12l12 12-12 12" />
+  </Svg>
+);
