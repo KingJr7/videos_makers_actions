@@ -35,14 +35,12 @@ export const LCReveal: React.FC<{
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const s = spring({ frame: frame - at * fps, fps, config });
+  const s = spring({ frame: Math.max(0, frame - at * fps), fps, config });
   return (
     <div
       style={{
         opacity: s,
-        transform: `translate(${(1 - s) * fromX}px, ${(1 - s) * fromY}px) scale(${
-          fromScale + (1 - fromScale) * s
-        })`,
+        transform: `translate(${(1 - s) * fromX}px, ${(1 - s) * fromY}px) scale(${fromScale + (1 - fromScale) * s})`,
         ...style,
       }}
     >
@@ -59,19 +57,10 @@ export const LCMask: React.FC<{
 }> = ({ at, children, delay = 0, style }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const s = spring({
-    frame: frame - (at + delay) * fps,
-    fps,
-    config: { damping: 20, stiffness: 120, mass: 0.8 },
-  });
+  const s = spring({ frame: Math.max(0, frame - (at + delay) * fps), fps, config: { damping: 20, stiffness: 120, mass: 0.8 } });
   return (
     <div style={{ overflow: "hidden", paddingBottom: "0.08em", ...style }}>
-      <div
-        style={{
-          transform: `translateY(${(1 - s) * 112}%)`,
-          opacity: Math.min(1, s * 1.4),
-        }}
-      >
+      <div style={{ transform: `translateY(${(1 - s) * 112}%)`, opacity: Math.min(1, s * 1.4) }}>
         {children}
       </div>
     </div>
