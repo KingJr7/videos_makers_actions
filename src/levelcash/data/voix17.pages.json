@@ -1,0 +1,585 @@
+[
+  {
+    "index": 0,
+    "start": 96,
+    "end": 3237,
+    "nextStart": 3237,
+    "words": [
+      {
+        "text": "Voici",
+        "start": 96,
+        "end": 432
+      },
+      {
+        "text": "une",
+        "start": 432,
+        "end": 496
+      },
+      {
+        "text": "solution",
+        "start": 496,
+        "end": 977
+      },
+      {
+        "text": "pour",
+        "start": 1057,
+        "end": 1153
+      },
+      {
+        "text": "ceux",
+        "start": 1217,
+        "end": 1330
+      },
+      {
+        "text": "qui",
+        "start": 1378,
+        "end": 1458
+      },
+      {
+        "text": "veulent",
+        "start": 1458,
+        "end": 1602
+      },
+      {
+        "text": "investir",
+        "start": 1714,
+        "end": 2163
+      },
+      {
+        "text": "depuis",
+        "start": 2179,
+        "end": 2451
+      },
+      {
+        "text": "leur",
+        "start": 2451,
+        "end": 2564
+      },
+      {
+        "text": "téléphone",
+        "start": 2580,
+        "end": 3157
+      },
+      {
+        "text": "et",
+        "start": 3157,
+        "end": 3237
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "start": 3237,
+    "end": 6073,
+    "nextStart": 6923,
+    "words": [
+      {
+        "text": "à",
+        "start": 3237,
+        "end": 3269
+      },
+      {
+        "text": "partir",
+        "start": 3301,
+        "end": 3685
+      },
+      {
+        "text": "de",
+        "start": 3701,
+        "end": 3782
+      },
+      {
+        "text": "2000",
+        "start": 3862,
+        "end": 4326
+      },
+      {
+        "text": "pour",
+        "start": 4423,
+        "end": 4567
+      },
+      {
+        "text": "gagner",
+        "start": 4583,
+        "end": 4823
+      },
+      {
+        "text": "jusqu'à",
+        "start": 4823,
+        "end": 5144
+      },
+      {
+        "text": "5000",
+        "start": 5144,
+        "end": 5785
+      },
+      {
+        "text": "par",
+        "start": 5785,
+        "end": 6025
+      },
+      {
+        "text": "jour.",
+        "start": 6025,
+        "end": 6073
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "start": 6923,
+    "end": 9198,
+    "nextStart": 9471,
+    "words": [
+      {
+        "text": "Ici,",
+        "start": 6923,
+        "end": 7115
+      },
+      {
+        "text": "on",
+        "start": 7163,
+        "end": 7227
+      },
+      {
+        "text": "parle",
+        "start": 7227,
+        "end": 7467
+      },
+      {
+        "text": "de",
+        "start": 7467,
+        "end": 7515
+      },
+      {
+        "text": "business",
+        "start": 7515,
+        "end": 7932
+      },
+      {
+        "text": "et",
+        "start": 7964,
+        "end": 8028
+      },
+      {
+        "text": "d'investissement",
+        "start": 8028,
+        "end": 8749
+      },
+      {
+        "text": "tous",
+        "start": 8749,
+        "end": 8910
+      },
+      {
+        "text": "les",
+        "start": 8910,
+        "end": 9070
+      },
+      {
+        "text": "jours,",
+        "start": 9070,
+        "end": 9198
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "start": 9471,
+    "end": 10961,
+    "nextStart": 11394,
+    "words": [
+      {
+        "text": "donc",
+        "start": 9471,
+        "end": 9727
+      },
+      {
+        "text": "abonne-toi",
+        "start": 9727,
+        "end": 10192
+      },
+      {
+        "text": "pour",
+        "start": 10192,
+        "end": 10320
+      },
+      {
+        "text": "ne",
+        "start": 10320,
+        "end": 10464
+      },
+      {
+        "text": "rien",
+        "start": 10464,
+        "end": 10705
+      },
+      {
+        "text": "manquer.",
+        "start": 10705,
+        "end": 10961
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "start": 11394,
+    "end": 14903,
+    "nextStart": 15160,
+    "words": [
+      {
+        "text": "Pour",
+        "start": 11394,
+        "end": 11554
+      },
+      {
+        "text": "commencer",
+        "start": 11554,
+        "end": 11955
+      },
+      {
+        "text": "à",
+        "start": 11971,
+        "end": 12035
+      },
+      {
+        "text": "investir,",
+        "start": 12051,
+        "end": 12644
+      },
+      {
+        "text": "rendez-vous",
+        "start": 12756,
+        "end": 13076
+      },
+      {
+        "text": "sur",
+        "start": 13076,
+        "end": 13269
+      },
+      {
+        "text": "Google,",
+        "start": 13285,
+        "end": 13701
+      },
+      {
+        "text": "tapez",
+        "start": 13878,
+        "end": 14166
+      },
+      {
+        "text": "LevelCash,",
+        "start": 14358,
+        "end": 14903
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "start": 15160,
+    "end": 16330,
+    "nextStart": 16682,
+    "words": [
+      {
+        "text": "puis",
+        "start": 15160,
+        "end": 15320
+      },
+      {
+        "text": "cliquez",
+        "start": 15320,
+        "end": 15640
+      },
+      {
+        "text": "sur",
+        "start": 15640,
+        "end": 15785
+      },
+      {
+        "text": "le",
+        "start": 15817,
+        "end": 15961
+      },
+      {
+        "text": "premier",
+        "start": 15961,
+        "end": 16281
+      },
+      {
+        "text": "lien.",
+        "start": 16281,
+        "end": 16330
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "start": 16682,
+    "end": 19807,
+    "nextStart": 19807,
+    "words": [
+      {
+        "text": "C'est",
+        "start": 16682,
+        "end": 16858
+      },
+      {
+        "text": "une",
+        "start": 16858,
+        "end": 16906
+      },
+      {
+        "text": "plateforme",
+        "start": 16987,
+        "end": 17403
+      },
+      {
+        "text": "qui",
+        "start": 17403,
+        "end": 17515
+      },
+      {
+        "text": "vous",
+        "start": 17515,
+        "end": 17644
+      },
+      {
+        "text": "permet",
+        "start": 17644,
+        "end": 17884
+      },
+      {
+        "text": "d'investir",
+        "start": 17948,
+        "end": 18557
+      },
+      {
+        "text": "et",
+        "start": 18621,
+        "end": 18685
+      },
+      {
+        "text": "d'utiliser",
+        "start": 18685,
+        "end": 19166
+      },
+      {
+        "text": "votre",
+        "start": 19166,
+        "end": 19471
+      },
+      {
+        "text": "réseau",
+        "start": 19487,
+        "end": 19727
+      },
+      {
+        "text": "de",
+        "start": 19727,
+        "end": 19807
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "start": 19807,
+    "end": 21858,
+    "nextStart": 22067,
+    "words": [
+      {
+        "text": "contacts",
+        "start": 19807,
+        "end": 20160
+      },
+      {
+        "text": "WhatsApp",
+        "start": 20176,
+        "end": 20688
+      },
+      {
+        "text": "pour",
+        "start": 20688,
+        "end": 20913
+      },
+      {
+        "text": "augmenter",
+        "start": 21025,
+        "end": 21410
+      },
+      {
+        "text": "vos",
+        "start": 21490,
+        "end": 21570
+      },
+      {
+        "text": "revenus.",
+        "start": 21570,
+        "end": 21858
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "start": 22067,
+    "end": 24823,
+    "nextStart": 25256,
+    "words": [
+      {
+        "text": "Et",
+        "start": 22067,
+        "end": 22099
+      },
+      {
+        "text": "tout",
+        "start": 22211,
+        "end": 22371
+      },
+      {
+        "text": "ça",
+        "start": 22371,
+        "end": 22563
+      },
+      {
+        "text": "sans",
+        "start": 22563,
+        "end": 22932
+      },
+      {
+        "text": "nécessiter",
+        "start": 22932,
+        "end": 23413
+      },
+      {
+        "text": "de",
+        "start": 23413,
+        "end": 23573
+      },
+      {
+        "text": "compétences",
+        "start": 23573,
+        "end": 24230
+      },
+      {
+        "text": "ou",
+        "start": 24230,
+        "end": 24294
+      },
+      {
+        "text": "de",
+        "start": 24294,
+        "end": 24374
+      },
+      {
+        "text": "connaissances.",
+        "start": 24374,
+        "end": 24823
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "start": 25256,
+    "end": 28060,
+    "nextStart": 28140,
+    "words": [
+      {
+        "text": "Dites-moi",
+        "start": 25256,
+        "end": 25592
+      },
+      {
+        "text": "en",
+        "start": 25592,
+        "end": 25656
+      },
+      {
+        "text": "commentaire",
+        "start": 25656,
+        "end": 26057
+      },
+      {
+        "text": "si",
+        "start": 26057,
+        "end": 26169
+      },
+      {
+        "text": "vous",
+        "start": 26169,
+        "end": 26281
+      },
+      {
+        "text": "avez",
+        "start": 26313,
+        "end": 26458
+      },
+      {
+        "text": "déjà",
+        "start": 26538,
+        "end": 26778
+      },
+      {
+        "text": "pensé",
+        "start": 26778,
+        "end": 27051
+      },
+      {
+        "text": "à",
+        "start": 27051,
+        "end": 27195
+      },
+      {
+        "text": "investir",
+        "start": 27195,
+        "end": 27676
+      },
+      {
+        "text": "et",
+        "start": 27836,
+        "end": 27900
+      },
+      {
+        "text": "si",
+        "start": 27980,
+        "end": 28060
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "start": 28140,
+    "end": 29470,
+    "nextStart": 29470,
+    "words": [
+      {
+        "text": "vous",
+        "start": 28140,
+        "end": 28220
+      },
+      {
+        "text": "connaissez",
+        "start": 28220,
+        "end": 28541
+      },
+      {
+        "text": "d'autres",
+        "start": 28605,
+        "end": 28845
+      },
+      {
+        "text": "plateformes",
+        "start": 28894,
+        "end": 29262
+      },
+      {
+        "text": "du",
+        "start": 29262,
+        "end": 29374
+      },
+      {
+        "text": "genre.",
+        "start": 29374,
+        "end": 29470
+      }
+    ]
+  }
+]

@@ -1,0 +1,83 @@
+{
+  "slug": "voix16",
+  "audio": "levelcash/voix16_norm.wav",
+  "duration": 1080,
+  "fps": 30,
+  "sfx": [
+    {
+      "at": 0.15,
+      "src": "sfx/swoosh.mp3",
+      "volume": 0.14
+    },
+    {
+      "at": 2.5,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 8.53,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 9.5,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 14.04,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 15.0,
+      "src": "sfx/mouse_click.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 18.5,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 19.75,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 20.5,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 25.0,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 29.03,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 30.0,
+      "src": "sfx/riser-sweep-001.mp3",
+      "volume": 0.09
+    },
+    {
+      "at": 30.5,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 32.5,
+      "src": "sfx/pop.mp3",
+      "volume": 0.1
+    },
+    {
+      "at": 34.0,
+      "src": "sfx/pop.mp3",
+      "volume": 0.1
+    }
+  ]
+}
