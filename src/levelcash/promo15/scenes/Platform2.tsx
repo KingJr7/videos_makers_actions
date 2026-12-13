@@ -2,14 +2,82 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import { LC, LC_FONT } from "../../theme";
 import { LCMask, LCReveal } from "../../components/Motion";
-import { IconCash, IconSpark, IconCheck } from "../../components/Icons";
+import { IconCheck, IconSend, IconStar } from "../../components/Icons";
 import { LcLabel } from "../../components/Ui";
 
-export const ScenePlatform2: React.FC<{ from: number }> = ({ from }) => (
+const Person: React.FC<{ label: string; sub: string; accent?: boolean }> = ({
+  label,
+  sub,
+  accent = false,
+}) => (
+  <div
+    style={{
+      display: "flex",
+      flexDirection: "column",
+      alignItems: "center",
+      gap: 8,
+      width: 150,
+    }}
+  >
+    <div
+      style={{
+        width: 84,
+        height: 84,
+        borderRadius: "50%",
+        background: accent ? LC.green : LC.greenMist,
+        border: accent ? "2px solid rgba(31,138,59,0.35)" : "1.5px solid rgba(6,6,15,0.09)",
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
+        boxShadow: accent ? "0 18px 40px rgba(92,200,100,0.30)" : LC.shadowSoft,
+      }}
+    >
+      <IconCheck size={34} color={accent ? LC.ink : LC.greenDark} />
+    </div>
+    <div
+      style={{
+        fontSize: 18,
+        fontWeight: 800,
+        letterSpacing: "-0.02em",
+        color: LC.ink,
+      }}
+    >
+      {label}
+    </div>
+    <div
+      style={{
+        marginTop: -4,
+        fontSize: 13,
+        fontWeight: 600,
+        color: LC.muted,
+      }}
+    >
+      {sub}
+    </div>
+  </div>
+);
+
+export const SceneReferral: React.FC<{ from: number }> = ({ from }) => (
   <AbsoluteFill style={{ fontFamily: LC_FONT }}>
+    <div
+      style={{
+        position: "absolute",
+        right: -14,
+        top: 130,
+        fontSize: 400,
+        lineHeight: 0.8,
+        fontWeight: 800,
+        letterSpacing: "-0.09em",
+        color: LC.green,
+        opacity: 0.07,
+      }}
+    >
+      +
+    </div>
+
     <div style={{ position: "absolute", top: 218, left: 80 }}>
       <LcLabel at={from + 0.12} tone="green">
-        SYSTÈME MACHINES
+        BONUS
       </LcLabel>
     </div>
 
@@ -17,49 +85,64 @@ export const ScenePlatform2: React.FC<{ from: number }> = ({ from }) => (
       <LCMask at={from + 0.25}>
         <div
           style={{
-            fontSize: 64,
+            fontSize: 88,
             fontWeight: 800,
-            lineHeight: 0.98,
-            letterSpacing: "-0.05em",
+            lineHeight: 0.94,
+            letterSpacing: "-0.06em",
             color: LC.ink,
           }}
         >
-          L'APPLICATION PROPOSE
+          PARRAINAGE.
+        </div>
       </LCMask>
-      <LCMask at={from + 0.7}>
+      <LCMask at={from + 0.8}>
         <div
           style={{
-            marginTop: 4,
+            marginTop: 12,
+            fontSize: 38,
+            fontWeight: 700,
+            lineHeight: 1.16,
+            letterSpacing: "-0.03em",
+            color: LC.muted,
+          }}
+        >
+          Touche des commissions
+        </div>
+      </LCMask>
+      <LCMask at={from + 1.05}>
+        <div
+          style={{
+            marginTop: 2,
             display: "inline-block",
             background: LC.green,
             color: LC.ink,
-            borderRadius: 20,
-            padding: "2px 18px 9px",
-            fontSize: 58,
+            borderRadius: 18,
+            padding: "0 16px 5px",
+            fontSize: 34,
             fontWeight: 800,
-            lineHeight: 0.98,
-            letterSpacing: "-0.05em",
-            boxShadow: "0 20px 44px rgba(92,200,100,0.22)",
+            lineHeight: 1.1,
+            letterSpacing: "-0.03em",
           }}
         >
-          MACHINES INVEST
+          grâce à ton réseau WhatsApp.
         </div>
       </LCMask>
     </div>
 
     <LCReveal
-      at={from + 1.3}
+      at={from + 1.7}
       fromY={30}
       fromScale={0.98}
-      style={{ position: "absolute", top: 566, left: 70, width: 940 }}
+      style={{ position: "absolute", top: 636, left: 70, width: 940 }}
     >
       <div
         style={{
           boxSizing: "border-box",
           borderRadius: 34,
-          background: LC.ink,
-          padding: "30px 34px",
-          boxShadow: "0 40px 90px rgba(6,6,15,0.22)",
+          background: "rgba(255,255,255,0.94)",
+          border: "1px solid rgba(6,6,15,0.09)",
+          boxShadow: "0 32px 74px rgba(6,6,15,0.10)",
+          padding: "28px 26px",
         }}
       >
         <div
@@ -69,76 +152,88 @@ export const ScenePlatform2: React.FC<{ from: number }> = ({ from }) => (
             justifyContent: "space-between",
           }}
         >
+          <Person label="INVESTIS TON ARGENT" sub="tu invites" accent />
           <div
             style={{
-              fontSize: 11,
-              fontWeight: 800,
-              letterSpacing: "0.18em",
-              color: "rgba(255,255,255,0.48)",
+              display: "flex",
+              alignItems: "center",
+              gap: 0,
+              flex: 1,
+              padding: "0 10px",
+              paddingBottom: 44,
             }}
           >
-            INVESTIS TON ARGENT
+            <div style={{ flex: 1, height: 4, borderRadius: 4, background: LC.green, opacity: 0.35 }} />
+            <div
+              style={{
+                width: 42,
+                height: 42,
+                borderRadius: "50%",
+                background: LC.greenSoft,
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+                flexShrink: 0,
+              }}
+            >
+              <IconSend size={21} color={LC.greenDark} />
+            </div>
+            <div style={{ flex: 1, height: 4, borderRadius: 4, background: LC.green, opacity: 0.35 }} />
           </div>
+          <Person label="DANS DES ENTREPRISES" sub="ils rejoignent" />
+        </div>
+
+        <div
+          style={{
+            marginTop: 20,
+            borderRadius: 22,
+            background: LC.greenMist,
+            border: "1.5px dashed rgba(92,200,100,0.55)",
+            padding: "16px 20px",
+            display: "flex",
+            alignItems: "center",
+            gap: 14,
+          }}
+        >
           <div
             style={{
-              width: 54,
-              height: 54,
-              borderRadius: 16,
-              background: "rgba(92,200,100,0.16)",
+              width: 46,
+              height: 46,
+              borderRadius: 14,
+              background: LC.white,
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
+              boxShadow: LC.shadowSoft,
+              flexShrink: 0,
             }}
           >
-            <IconSpark size={30} color={LC.green} />
+            <IconStar size={24} color={LC.greenDark} />
+          </div>
+          <div style={{ flex: 1 }}>
+            <div
+              style={{
+                fontSize: 21,
+                fontWeight: 800,
+                letterSpacing: "-0.025em",
+                color: LC.ink,
+              }}
+            >
+              Chaque filleul = des commissions
+            </div>
+            <div
+              style={{
+                marginTop: 3,
+                fontSize: 15,
+                fontWeight: 600,
+                color: LC.muted,
+              }}
+            >
+              Plus tu invites, plus ton solde grimpe.
+            </div>
           </div>
         </div>
-        <div
-          style={{
-            marginTop: 14,
-            fontSize: 28,
-            fontWeight: 700,
-            color: LC.white,
-          }}
-        >
-          Dans des entreprises pour être rémunéré.
-        </div>
-        <LCReveal at={from + 2.0} fromY={12} style={{ marginTop: 18 }}>
-          <div
-            style={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: 10,
-              background: "rgba(92,200,100,0.16)",
-              border: "1px solid rgba(92,200,100,0.35)",
-              borderRadius: 100,
-              padding: "10px 18px",
-              fontSize: 16,
-              fontWeight: 700,
-              color: LC.green,
-            }}
-          >
-            <IconCheck size={18} color={LC.green} />
-            Ton capital travaille pour toi.
-          </div>
-        </LCReveal>
       </div>
     </LCReveal>
-
-    <div
-      style={{
-        position: "absolute",
-        right: -18,
-        top: 850,
-        fontSize: 300,
-        lineHeight: 0.8,
-        fontWeight: 800,
-        letterSpacing: "-0.09em",
-        color: LC.green,
-        opacity: 0.05,
-      }}
-    >
-      +
-    </div>
   </AbsoluteFill>
 );

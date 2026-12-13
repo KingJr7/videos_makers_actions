@@ -30,7 +30,7 @@
       "volume": 0.16
     },
     {
-      "at": 12.5,
+      "at": 13.0,
       "src": "sfx/pop.mp3",
       "volume": 0.12
     },
@@ -66,6 +66,11 @@
     },
     {
       "at": 30.5,
+      "src": "sfx/riser-sweep-001.mp3",
+      "volume": 0.09
+    },
+    {
+      "at": 31.0,
       "src": "sfx/pop.mp3",
       "volume": 0.12
     },
@@ -73,11 +78,6 @@
       "at": 32.5,
       "src": "sfx/pop.mp3",
       "volume": 0.1
-    },
-    {
-      "at": 32.0,
-      "src": "sfx/riser-sweep-001.mp3",
-      "volume": 0.09
     }
   ]
 }

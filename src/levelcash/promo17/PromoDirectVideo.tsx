@@ -8,27 +8,25 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-import { LC, LC_FONT } from "../theme";
+import { LC } from "../theme";
 import { LcBg } from "./scenes/LcBg";
-import { LcCaptions } from "../components/LcCaptions";
+import { LcCaptions, LcCaptionPage } from "../components/LcCaptions";
+import { LcChrome } from "../components/LcChrome";
 import { LcSfx } from "../components/LcSfx";
 import { SceneHook } from "./scenes/Hook";
 import { SceneSubscribe } from "./scenes/Subscribe";
-import { ScenePlatform } from "./scenes/Platform";
 import { SceneHowTo } from "./scenes/HowTo";
-import { SceneFinal } from "./scenes/Final";
-import type { LcCaptionPage } from "../components/LcCaptions";
 
-type PromoConfig = {
+import { ScenePlatform } from "./scenes/Platform";
+import { SceneFinal } from "./scenes/Final";
+
+export type PromoConfig = {
   slug: string;
   audio: string;
   duration: number;
   fps: number;
-  sfx: { at: number; src: string; volume: number }[];
+  sfx: { at: number; src: string; volume?: number }[];
 };
-
-const config = staticFile("levelcash/data/voix17.promo.json") as unknown as PromoConfig;
-const pages = staticFile("levelcash/data/voix17.pages.json") as unknown as LcCaptionPage[];
 
 const SCENES = {
   hook: { from: 0, to: 6.92 },
@@ -42,7 +40,7 @@ const SceneGate: React.FC<{
   fromFrame: number;
   toFrame: number;
   children: React.ReactNode;
-}> = ({ fromFrame, toFrame, children }) => {
+}> = ({ fromFrame, children }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const enter = spring({
@@ -51,14 +49,10 @@ const SceneGate: React.FC<{
     config: { damping: 26, stiffness: 150, mass: 0.7 },
     durationInFrames: 16,
   });
-  const exit = interpolate(frame, [toFrame - 8, toFrame], [1, 0], {
-    extrapolateLeft: "clamp",
-    extrapolateRight: "clamp",
-  });
   return (
     <AbsoluteFill
       style={{
-        opacity: Math.min(enter, exit),
+        opacity: enter,
         transform: `scale(${1.018 - 0.018 * enter})`,
       }}
     >
@@ -67,52 +61,58 @@ const SceneGate: React.FC<{
   );
 };
 
-export const PromoDirectVideo17: React.FC<{ config: PromoConfig; pages: LcCaptionPage[] }> = ({
-  config,
-  pages,
-}) => {
+export const PromoDirectVideo17: React.FC<{
+  config: PromoConfig;
+  pages: LcCaptionPage[];
+}> = ({ config, pages }) => {
   const frame = useCurrentFrame();
-  const { fps, durationInFrames } = useVideoConfig();
-  const t = frame / fps;
+  const t = frame / config.fps;
+  const s = SCENES;
 
   let scene: React.ReactNode = null;
-  let bounds = SCENES.hook;
-  if (t >= SCENES.hook.from && t < SCENES.hook.to) {
-    scene = <SceneHook from={SCENES.hook.from} />;
-    bounds = SCENES.hook;
-  } else if (t < SCENES.subscribe.to) {
-    scene = <SceneSubscribe from={SCENES.subscribe.from} />;
-    bounds = SCENES.subscribe;
-  } else if (t < SCENES.howto.to) {
-    scene = <SceneHowTo from={SCENES.howto.from} />;
-    bounds = SCENES.howto;
-  } else if (t < SCENES.platform.to) {
-    scene = <ScenePlatform from={SCENES.platform.from} />;
-    bounds = SCENES.platform;
+  let bounds = s.hook;
+    if (t >= s.hook.from && t < s.hook.to) {
+    scene = <SceneHook from={s.hook.from} />;
+    bounds = s.hook;
+  } else if (t < s.subscribe.to) {
+    scene = <SceneSubscribe from={s.subscribe.from} />;
+    bounds = s.subscribe;
+  } else if (t < s.howto.to) {
+    scene = <SceneHowTo from={s.howto.from} />;
+    bounds = s.howto;
+  } else if (t < s.platform.to) {
+    scene = <ScenePlatform from={s.platform.from} />;
+    bounds = s.platform;
   } else {
-    scene = <SceneFinal from={SCENES.final.from} />;
-    bounds = SCENES.final;
+    scene = <SceneFinal from={s.final.from} />;
+    bounds = s.final;
   }
 
-  const audioFile = staticFile(config.audio);
-
   return (
-    <>
-      <Audio src={audioFile} endFrame={durationInFrames} />
-      <LcSfx cues={config.sfx} fps={fps} />
+    <AbsoluteFill style={{ backgroundColor: LC.bg }}>
       <LcBg />
       <SceneGate
-        fromFrame={Math.round(bounds.from * fps)}
-        toFrame={Math.round(bounds.to * fps)}
+        fromFrame={Math.round(bounds.from * config.fps)}
+        toFrame={Math.round(bounds.to * config.fps)}
       >
         {scene}
       </SceneGate>
       <LcCaptions pages={pages} />
-    </>
+      <LcChrome duration={config.duration} />
+      <LcSfx cues={config.sfx} fps={config.fps} />
+      <Audio src={staticFile(config.audio)} volume={1} />
+      <Audio
+        loop
+        src={staticFile("sfx/bg_music.mp3")}
+        volume={(f) =>
+          interpolate(
+            f,
+            [0, 45, config.duration - 90, config.duration],
+            [0, 0.075, 0.075, 0],
+            { extrapolateLeft: "clamp", extrapolateRight: "clamp" },
+          )
+        }
+      />
+    </AbsoluteFill>
   );
 };
-
-export const PromoVideo17: React.FC<{
-  config: PromoConfig;
-  pages: LcCaptionPage[];
-}> = ({ config, pages }) => <PromoDirectVideo17 config={config} pages={pages} />;

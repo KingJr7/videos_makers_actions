@@ -1,0 +1,93 @@
+{
+  "slug": "voix14",
+  "audio": "levelcash/voix14_norm.wav",
+  "duration": 1153,
+  "fps": 30,
+  "sfx": [
+    {
+      "at": 0.15,
+      "src": "sfx/swoosh.mp3",
+      "volume": 0.14
+    },
+    {
+      "at": 2.55,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 6.29,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 8.39,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 11.88,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 13.3,
+      "src": "sfx/mouse_click.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 14.08,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 16.37,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 17.68,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 22.27,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 24.0,
+      "src": "sfx/pop.mp3",
+      "volume": 0.1
+    },
+    {
+      "at": 26.96,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 28.66,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 31.86,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 32.9,
+      "src": "sfx/riser-sweep-001.mp3",
+      "volume": 0.09
+    },
+    {
+      "at": 33.46,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 35.06,
+      "src": "sfx/pop.mp3",
+      "volume": 0.1
+    }
+  ]
+}

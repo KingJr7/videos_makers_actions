@@ -14,7 +14,7 @@ export const SceneCta: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const typed = Math.floor(
-    interpolate(frame, [13.4 * fps, 14.15 * fps], [0, 9], {
+    interpolate(frame, [13.15 * fps, 13.9 * fps], [0, 9], {
       extrapolateLeft: "clamp",
       extrapolateRight: "clamp",
     }),
@@ -45,7 +45,7 @@ export const SceneCta: React.FC = () => {
             RENDS-TOI SUR GOOGLE.
           </div>
         </LCMask>
-        <LCMask at={13.28}>
+        <LCMask at={13.02}>
           <div
             style={{
               marginTop: 18,
@@ -60,7 +60,7 @@ export const SceneCta: React.FC = () => {
             PUIS TAPE
           </div>
         </LCMask>
-        <LCMask at={13.42}>
+        <LCMask at={13.18}>
           <div
             style={{
               marginTop: 2,
@@ -82,7 +82,7 @@ export const SceneCta: React.FC = () => {
       </div>
 
       <LCReveal
-        at={13.35}
+        at={12.32}
         fromY={28}
         style={{ position: "absolute", top: 700, left: 78, width: 924 }}
       >

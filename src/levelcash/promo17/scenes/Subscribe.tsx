@@ -7,72 +7,12 @@ import { LcLabel } from "../../components/Ui";
 
 export const SceneSubscribe: React.FC<{ from: number }> = ({ from }) => (
   <AbsoluteFill style={{ fontFamily: LC_FONT }}>
-    <div style={{ position: "absolute", top: 218, left: 80 }}>
-      <LcLabel at={from + 0.1} tone="green">
-        ICI ON PARLE DE
-      </LcLabel>
-    </div>
+    <div style={{ position: "absolute", top: 218, left: 80 }}><LcLabel at={from + 0.1} tone="green"> ICI ON PARLE DE </LcLabel></div>
     <div style={{ position: "absolute", top: 310, left: 78, width: 930 }}>
-      <LCMask at={from + 0.2}>
-        <div
-          style={{
-            fontSize: 84,
-            fontWeight: 800,
-            lineHeight: 0.95,
-            letterSpacing: "-0.04em",
-            color: LC.ink,
-          }}
-        >
-          BUSINESS
-        </div>
-      </LCMask>
-      <LCMask at={from + 0.5}>
-        <div
-          style={{
-            marginTop: 4,
-            display: "inline-block",
-            background: LC.green,
-            color: LC.ink,
-            borderRadius: 20,
-            padding: "2px 18px 9px",
-            fontSize: 66,
-            fontWeight: 800,
-            lineHeight: 0.95,
-            letterSpacing: "-0.04em",
-            boxShadow: "0 20px 44px rgba(92,200,100,0.22)",
-          }}
-        >
-          & INVESTISSEMENT
-        </div>
-      </LCMask>
+      <LCMask at={from + 0.2}><div style={{ fontSize: 84, fontWeight: 800, lineHeight: 0.95, letterSpacing: "-0.04em", color: LC.ink }}> BUSINESS </div></LCMask>
+      <LCMask at={from + 0.5}><div style={{ marginTop: 4, display: "inline-block", background: LC.green, color: LC.ink, borderRadius: 20, padding: "2px 18px 9px", fontSize: 66, fontWeight: 800, lineHeight: 0.95, letterSpacing: "-0.04em", boxShadow: "0 20px 44px rgba(92,200,100,0.22)" }}> & INVESTISSEMENT </div></LCMask>
     </div>
-    <LCReveal at={from + 1.0} fromY={24} fromScale={0.98} style={{ position: "absolute", top: 570, left: 78 }}>
-      <div
-        style={{
-          fontSize: 36,
-          fontWeight: 600,
-          lineHeight: 1.1,
-          color: LC.muted,
-        }}
-      >
-        tous les jours, donc abonne-toi<br/>
-        pour ne rien manquer.
-      </div>
-    </LCReveal>
-    <div
-      style={{
-        position: "absolute",
-        right: 70,
-        top: 150,
-        fontSize: 300,
-        lineHeight: 0.8,
-        fontWeight: 800,
-        letterSpacing: "-0.09em",
-        color: LC.green,
-        opacity: 0.06,
-      }}
-    >
-      ABO
-    </div>
+    <LCReveal at={from + 1.0} fromY={24} fromScale={0.98} style={{ position: "absolute", top: 570, left: 78 }}><div style={{ fontSize: 36, fontWeight: 600, lineHeight: 1.1, color: LC.muted }}> tous les jours, donc abonne-toi<br/>pour ne rien manquer. </div></LCReveal>
+    <div style={{ position: "absolute", right: 70, top: 150, fontSize: 300, lineHeight: 0.8, fontWeight: 800, letterSpacing: "-0.09em", color: LC.green, opacity: 0.06 }}> ABO </div>
   </AbsoluteFill>
 );
