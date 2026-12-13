@@ -5,7 +5,7 @@ import { LCCounter, LCMask, LCReveal } from "../../components/Motion";
 import { IconCash, IconCheck, IconPhone } from "../../components/Icons";
 import { LcLabel } from "../../components/Ui";
 
-export const SceneInvest: React.FC<{ from: number }> = ({ from }) => (
+export const ScenePlatform1: React.FC<{ from: number }> = ({ from }) => (
   <AbsoluteFill style={{ fontFamily: LC_FONT }}>
     <div
       style={{

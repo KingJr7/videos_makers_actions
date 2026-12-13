@@ -9,7 +9,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import { LC } from "../theme";
-import { LcBg } from "./scenes/LcBg";
+import { LcBg } from "../components/LcBg";
 import { LcCaptions, LcCaptionPage } from "../components/LcCaptions";
 import { LcChrome } from "../components/LcChrome";
 import { LcSfx } from "../components/LcSfx";

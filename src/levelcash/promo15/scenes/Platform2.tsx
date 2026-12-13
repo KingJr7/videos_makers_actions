@@ -57,7 +57,7 @@ const Person: React.FC<{ label: string; sub: string; accent?: boolean }> = ({
   </div>
 );
 
-export const SceneReferral: React.FC<{ from: number }> = ({ from }) => (
+export const ScenePlatform2: React.FC<{ from: number }> = ({ from }) => (
   <AbsoluteFill style={{ fontFamily: LC_FONT }}>
     <div
       style={{
