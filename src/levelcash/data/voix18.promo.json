@@ -1,0 +1,22 @@
+{
+  "slug": "voix18",
+  "audio": "levelcash/voix18_norm.wav",
+  "duration": 966,
+  "fps": 30,
+  "sfx": [
+    { "at": 0.15, "src": "sfx/swoosh.mp3", "volume": 0.14 },
+    { "at": 2.4, "src": "sfx/pop.mp3", "volume": 0.14 },
+    { "at": 7.1, "src": "sfx/pop.mp3", "volume": 0.1 },
+    { "at": 9.0, "src": "sfx/swoosh_transition.mp3", "volume": 0.16 },
+    { "at": 10.0, "src": "sfx/pop.mp3", "volume": 0.12 },
+    { "at": 13.0, "src": "sfx/swoosh_transition.mp3", "volume": 0.16 },
+    { "at": 14.3, "src": "sfx/pop.mp3", "volume": 0.12 },
+    { "at": 16.7, "src": "sfx/mouse_click.mp3", "volume": 0.12 },
+    { "at": 19.0, "src": "sfx/mouse_click.mp3", "volume": 0.12 },
+    { "at": 20.5, "src": "sfx/swoosh_transition.mp3", "volume": 0.16 },
+    { "at": 21.0, "src": "sfx/pop.mp3", "volume": 0.12 },
+    { "at": 22.6, "src": "sfx/swoosh_transition.mp3", "volume": 0.16 },
+    { "at": 23.5, "src": "sfx/riser-sweep-001.mp3", "volume": 0.09 },
+    { "at": 28.4, "src": "sfx/pop.mp3", "volume": 0.12 }
+  ]
+}
