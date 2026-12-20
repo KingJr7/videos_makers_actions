@@ -1,0 +1,45 @@
+import React from "react";
+import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
+import { LC, LC_FONT } from "../../theme";
+import { LCMask, LCReveal } from "../../components/Motion";
+import { IconComment, IconSend, IconArrowRight } from "../../components/Icons";
+import { LcLabel } from "../../components/Ui";
+
+export const SceneFinal: React.FC<{ from: number }> = ({ from }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = frame / fps - from;
+  const typed = Math.max(0, Math.min(10, Math.floor((t - 1.2) * 10)));
+
+  return (
+    <AbsoluteFill style={{ fontFamily: LC_FONT }}>
+      <div style={{ position: "absolute", right: -18, top: 850, fontSize: 300, lineHeight: 0.8, fontWeight: 800, letterSpacing: "-0.09em", color: LC.green, opacity: 0.05 }}> ? </div>
+      <div style={{ position: "absolute", top: 218, left: 80 }}><LcLabel at={from + 0.1} tone="green"> POUR LES INTÉRESSÉS </LcLabel></div>
+      <div style={{ position: "absolute", top: 300, left: 78, width: 930 }}>
+        <LCMask at={from + 1.0}><div style={{ fontSize: 82, fontWeight: 800, lineHeight: 0.95, letterSpacing: "-0.05em", color: LC.ink }}> DIS-LE-MOI </div></LCMask>
+        <LCMask at={from + 1.1}><div style={{ marginTop: 6, display: "inline-block", background: LC.green, color: LC.ink, borderRadius: 20, padding: "2px 18px 9px", fontSize: 48, fontWeight: 800, lineHeight: 0.98, letterSpacing: "-0.04em", boxShadow: "0 20px 44px rgba(92,200,100,0.22)" }}> EN COMMENTAIRE </div></LCMask>
+      </div>
+
+      <LCReveal at={from + 1.1} fromY={24} fromScale={0.98} style={{ position: "absolute", top: 540, left: 70, width: 940 }}>
+        <div style={{ boxSizing: "border-box", borderRadius: 30, background: "rgba(255,255,255,0.94)", border: "1px solid rgba(6,6,15,0.09)", boxShadow: "0 26px 64px rgba(6,6,15,0.09)", padding: "24px 28px", display: "flex", alignItems: "center", gap: 16 }}>
+          <div style={{ width: 52, height: 52, borderRadius: 50, background: LC.greenSoft, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}><IconComment size={26} color={LC.greenDark} /></div>
+          <div style={{ flex: 1, fontSize: 28, fontWeight: 700, color: LC.ink, letterSpacing: "-0.02em" }}>
+            {typed > 0 ? "INTÉRESSÉ".slice(0, typed) : <span style={{ color: LC.faint, fontWeight: 600 }}>Ajouter un commentaire…</span>}
+            <span style={{ display: "inline-block", width: 3, height: 30, marginLeft: 4, verticalAlign: "middle", background: LC.green, opacity: Math.floor(t * 2) % 2 === 0 ? 1 : 0 }} />
+          </div>
+          <div style={{ width: 48, height: 48, borderRadius: 14, background: LC.green, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}><IconSend size={24} color={LC.ink} /></div>
+        </div>
+      </LCReveal>
+
+      <LCReveal at={from + 2.6} fromY={20} fromScale={0.98} style={{ position: "absolute", top: 700, left: 70, width: 940 }}>
+        <div style={{ boxSizing: "border-box", borderRadius: 30, background: "rgba(255,255,255,0.94)", border: "1px solid rgba(6,6,15,0.09)", boxShadow: "0 26px 64px rgba(6,6,15,0.09)", padding: "26px 32px", display: "flex", alignItems: "center", gap: 20 }}>
+          <div style={{ width: 66, height: 66, borderRadius: 20, background: LC.green, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}><IconArrowRight size={34} color={LC.ink} /></div>
+          <div style={{ flex: 1 }}>
+            <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: "0.18em", color: "rgba(6,6,15,0.4)" }}> RENDEZ-VOUS SUR </div>
+            <div style={{ marginTop: 4, fontSize: 28, fontWeight: 800, letterSpacing: "-0.03em", color: LC.ink }}> Google → LevelCash </div>
+          </div>
+        </div>
+      </LCReveal>
+    </AbsoluteFill>
+  );
+};
