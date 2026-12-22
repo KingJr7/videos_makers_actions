@@ -338,6 +338,7 @@ rm -rf out/test-* /tmp/qa_*.png out/*.zip
 | voix22 | 32.4s | 973 | 5 | 2000 → 5000/jour, lancement 2027 |
 | voix23 | 28.1s | 843 | 4 | 100k générés sans boutique ni produit |
 | voix24 | 42.8s | 1285 | 7 | Investir 2000, machines/bourse, réseau WhatsApp |
+| voix25 | 42.5s | 1276 | 7 | Téléphone qui ne rapporte rien, affiliation + WhatsApp, 2000 → 5000/jour |
 
 **Correctifs 2026-12-22** : `voix14` (audio `voix14_norm.wav` re-normalisé depuis `voix14.mp3`, `LC14_DURATION` 1511 → 1153) et `voix15` (`voix15.pages.json` régénéré depuis son transcript). Toolkit `scripts/` ajouté.
 
