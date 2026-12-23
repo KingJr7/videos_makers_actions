@@ -54,6 +54,8 @@ import { LevelCashVoix26Video } from "./levelcash/voix26/Video";
 import { LC26_DURATION, LC26_FPS } from "./levelcash/voix26/timing";
 import { LevelCashVoix27Video } from "./levelcash/voix27/Video";
 import { LC27_DURATION, LC27_FPS } from "./levelcash/voix27/timing";
+import { LevelCashVoix28Video } from "./levelcash/voix28/Video";
+import { LC28_DURATION, LC28_FPS } from "./levelcash/voix28/timing";
 
 export const Root: React.FC = () => (
   <>
@@ -270,6 +272,14 @@ export const Root: React.FC = () => (
       component={LevelCashVoix27Video}
       durationInFrames={LC27_DURATION}
       fps={LC27_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="LevelCashVoix28"
+      component={LevelCashVoix28Video}
+      durationInFrames={LC28_DURATION}
+      fps={LC28_FPS}
       width={1080}
       height={1920}
     />
