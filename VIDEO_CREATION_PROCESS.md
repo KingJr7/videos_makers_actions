@@ -340,6 +340,7 @@ rm -rf out/test-* /tmp/qa_*.png out/*.zip
 | voix24 | 42.8s | 1285 | 7 | Investir 2000, machines/bourse, réseau WhatsApp |
 | voix25 | 42.5s | 1276 | 7 | Téléphone qui ne rapporte rien, affiliation + WhatsApp, 2000 → 5000/jour |
 | voix26 | 87.3s | 2620 | 11 | 3 business ennuyeux : montage vidéo + location de chaises (veillées/cérémonies) + LevelCash |
+| voix27 | 59.1s | 1773 | 11 | Partie 2 (2 business) : mini encadreur IA (cours généré, exemples réutilisés) + LevelCash |
 
 **Correctifs 2026-12-22** : `voix14` (audio `voix14_norm.wav` re-normalisé depuis `voix14.mp3`, `LC14_DURATION` 1511 → 1153) et `voix15` (`voix15.pages.json` régénéré depuis son transcript). Toolkit `scripts/` ajouté.
 
