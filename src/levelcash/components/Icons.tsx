@@ -257,3 +257,26 @@ export const IconArrowRight: React.FC<IconProps> = ({
     <path d="M27 12l12 12-12 12" />
   </Svg>
 );
+
+export const IconSpeaker: React.FC<IconProps> = ({
+  size = 48,
+  color = "#06060F",
+}) => (
+  <Svg size={size} color={color}>
+    <rect x="11" y="5" width="26" height="38" rx="5" />
+    <circle cx="24" cy="15" r="3.5" />
+    <circle cx="24" cy="30" r="7" />
+  </Svg>
+);
+
+export const IconParasol: React.FC<IconProps> = ({
+  size = 48,
+  color = "#06060F",
+}) => (
+  <Svg size={size} color={color}>
+    <path d="M6 24a18 18 0 0 1 36 0Z" />
+    <path d="M24 6v36" />
+    <path d="M16 42h16" />
+    <path d="M15 24c2-9 5-15 9-18M33 24c-2-9-5-15-9-18" />
+  </Svg>
+);

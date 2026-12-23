@@ -56,6 +56,20 @@ import { LevelCashVoix27Video } from "./levelcash/voix27/Video";
 import { LC27_DURATION, LC27_FPS } from "./levelcash/voix27/timing";
 import { LevelCashVoix28Video } from "./levelcash/voix28/Video";
 import { LC28_DURATION, LC28_FPS } from "./levelcash/voix28/timing";
+import { LevelCashVoix29Video } from "./levelcash/voix29/Video";
+import { LC29_DURATION, LC29_FPS } from "./levelcash/voix29/timing";
+import { LevelCashVoix30Video } from "./levelcash/voix30/Video";
+import { LC30_DURATION, LC30_FPS } from "./levelcash/voix30/timing";
+import { LevelCashVoix31Video } from "./levelcash/voix31/Video";
+import { LC31_DURATION, LC31_FPS } from "./levelcash/voix31/timing";
+import { LevelCashVoix32Video } from "./levelcash/voix32/Video";
+import { LC32_DURATION, LC32_FPS } from "./levelcash/voix32/timing";
+import { LevelCashVoix33Video } from "./levelcash/voix33/Video";
+import { LC33_DURATION, LC33_FPS } from "./levelcash/voix33/timing";
+import { LevelCashVoix34Video } from "./levelcash/voix34/Video";
+import { LC34_DURATION, LC34_FPS } from "./levelcash/voix34/timing";
+import { LevelCashVoix35Video } from "./levelcash/voix35/Video";
+import { LC35_DURATION, LC35_FPS } from "./levelcash/voix35/timing";
 
 export const Root: React.FC = () => (
   <>
@@ -280,6 +294,62 @@ export const Root: React.FC = () => (
       component={LevelCashVoix28Video}
       durationInFrames={LC28_DURATION}
       fps={LC28_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="LevelCashVoix29"
+      component={LevelCashVoix29Video}
+      durationInFrames={LC29_DURATION}
+      fps={LC29_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="LevelCashVoix30"
+      component={LevelCashVoix30Video}
+      durationInFrames={LC30_DURATION}
+      fps={LC30_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="LevelCashVoix31"
+      component={LevelCashVoix31Video}
+      durationInFrames={LC31_DURATION}
+      fps={LC31_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="LevelCashVoix32"
+      component={LevelCashVoix32Video}
+      durationInFrames={LC32_DURATION}
+      fps={LC32_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="LevelCashVoix33"
+      component={LevelCashVoix33Video}
+      durationInFrames={LC33_DURATION}
+      fps={LC33_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="LevelCashVoix34"
+      component={LevelCashVoix34Video}
+      durationInFrames={LC34_DURATION}
+      fps={LC34_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="LevelCashVoix35"
+      component={LevelCashVoix35Video}
+      durationInFrames={LC35_DURATION}
+      fps={LC35_FPS}
       width={1080}
       height={1920}
     />
