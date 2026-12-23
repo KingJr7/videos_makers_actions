@@ -95,6 +95,26 @@ export const IconChair: React.FC<IconProps> = ({
   </Svg>
 );
 
+export const IconVideo: React.FC<IconProps> = ({
+  size = 48,
+  color = "#06060F",
+}) => (
+  <Svg size={size} color={color}>
+    <rect x="4" y="13" width="28" height="22" rx="6" />
+    <path d="M32 21l12-7v20l-12-7Z" />
+  </Svg>
+);
+
+export const IconMonitor: React.FC<IconProps> = ({
+  size = 48,
+  color = "#06060F",
+}) => (
+  <Svg size={size} color={color}>
+    <rect x="5" y="8" width="38" height="26" rx="5" />
+    <path d="M24 34v7M15 41h18" />
+  </Svg>
+);
+
 export const IconTools: React.FC<IconProps> = ({
   size = 48,
   color = "#06060F",

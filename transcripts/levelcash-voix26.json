@@ -1,0 +1,2026 @@
+{
+  "id": "2ce2e405-c813-4001-ba62-fea4325a551c",
+  "language_model": "assemblyai_default",
+  "acoustic_model": "assemblyai_default",
+  "language_code": "fr",
+  "speech_understanding": null,
+  "translated_texts": null,
+  "status": "completed",
+  "audio_url": "https://cdn.assemblyai.com/upload/f6cb4da7d70d1734f8769a92c516a4008a81c29f6248fdf1bb6ce2352b1c93f0/9b579130-c85a-4e5d-85b4-0464fe1d13ae",
+  "text": "3 business ennuyeux, mais qui rapportent le plus. Et vu qu'ils sont vus comme ennuyeux, il n'y a pas de concurrence. Et le troisième, pour les étudiants qui veulent gagner de l'argent depuis leur téléphone. Je partage chaque jour des idées de business, donc abonne-toi pour ne pas rater d'autres idées de business. Le premier business, c'est le montage vidéo pour particuliers. À première vue, ce business est vu comme ennuyeux. Passer des heures derrière un écran à couper des vidéos. Mais aujourd'hui, tout le monde filme ses mariages, ses dots, ses anniversaires et ses baptêmes avec son téléphone. Le problème, c'est que presque personne ne sait transformer ses vidéos en un vrai souvenir présentable. Donc, tu apprends à monter avec ton téléphone, tu factures chaque montage aux particuliers et tu peux commencer sans capital. Le deuxième business, c'est la location de chaises pour les veillées, les fêtes, les mariages et toutes les cérémonies. À première vue, ce business est vu comme ennuyeux. Mais dans chaque quartier, il y a toujours une famille qui organise une veillée, un mariage ou un baptême et qui doit asseoir 100 ou 200 personnes. Personne n'a envie d'acheter 100 chaises pour une seule cérémonie. Donc, tu commences avec quelques dizaines de chaises, puis tu les loues à la journée aux familles qui en ont besoin. Et le troisième business, qui ne nécessite que 2000 francs de capital et un téléphone pour démarrer, c'est LevelCash. LevelCash te permet de gagner jusqu'à 5000 francs par jour sans quitter ton téléphone. Pour commencer, t'as juste à taper LevelCash sur Google, puis cliquer sur le premier lien. Dis-moi le business qui t'a le plus captivé.",
+  "words": [
+    {
+      "text": "3",
+      "start": 16,
+      "end": 224,
+      "confidence": 0.97201645,
+      "speaker": null
+    },
+    {
+      "text": "business",
+      "start": 224,
+      "end": 802,
+      "confidence": 0.9985562,
+      "speaker": null
+    },
+    {
+      "text": "ennuyeux,",
+      "start": 834,
+      "end": 1187,
+      "confidence": 0.8494424,
+      "speaker": null
+    },
+    {
+      "text": "mais",
+      "start": 1379,
+      "end": 1540,
+      "confidence": 0.9996381,
+      "speaker": null
+    },
+    {
+      "text": "qui",
+      "start": 1540,
+      "end": 1700,
+      "confidence": 0.9998155,
+      "speaker": null
+    },
+    {
+      "text": "rapportent",
+      "start": 1700,
+      "end": 2037,
+      "confidence": 0.9995818,
+      "speaker": null
+    },
+    {
+      "text": "le",
+      "start": 2037,
+      "end": 2182,
+      "confidence": 0.9998276,
+      "speaker": null
+    },
+    {
+      "text": "plus.",
+      "start": 2182,
+      "end": 2455,
+      "confidence": 0.9845387,
+      "speaker": null
+    },
+    {
+      "text": "Et",
+      "start": 2920,
+      "end": 2984,
+      "confidence": 0.99913555,
+      "speaker": null
+    },
+    {
+      "text": "vu",
+      "start": 3225,
+      "end": 3385,
+      "confidence": 0.99733514,
+      "speaker": null
+    },
+    {
+      "text": "qu'ils",
+      "start": 3385,
+      "end": 3530,
+      "confidence": 0.99987966,
+      "speaker": null
+    },
+    {
+      "text": "sont",
+      "start": 3546,
+      "end": 3706,
+      "confidence": 0.99986255,
+      "speaker": null
+    },
+    {
+      "text": "vus",
+      "start": 3786,
+      "end": 3867,
+      "confidence": 0.9996541,
+      "speaker": null
+    },
+    {
+      "text": "comme",
+      "start": 3867,
+      "end": 4011,
+      "confidence": 0.9999647,
+      "speaker": null
+    },
+    {
+      "text": "ennuyeux,",
+      "start": 4043,
+      "end": 4428,
+      "confidence": 0.9997703,
+      "speaker": null
+    },
+    {
+      "text": "il",
+      "start": 4765,
+      "end": 4813,
+      "confidence": 0.9983247,
+      "speaker": null
+    },
+    {
+      "text": "n'y",
+      "start": 4813,
+      "end": 4974,
+      "confidence": 0.99912184,
+      "speaker": null
+    },
+    {
+      "text": "a",
+      "start": 4974,
+      "end": 5070,
+      "confidence": 0.99994814,
+      "speaker": null
+    },
+    {
+      "text": "pas",
+      "start": 5070,
+      "end": 5231,
+      "confidence": 0.999833,
+      "speaker": null
+    },
+    {
+      "text": "de",
+      "start": 5231,
+      "end": 5279,
+      "confidence": 0.99975055,
+      "speaker": null
+    },
+    {
+      "text": "concurrence.",
+      "start": 5311,
+      "end": 5824,
+      "confidence": 0.99734145,
+      "speaker": null
+    },
+    {
+      "text": "Et",
+      "start": 6450,
+      "end": 6466,
+      "confidence": 0.99816257,
+      "speaker": null
+    },
+    {
+      "text": "le",
+      "start": 6466,
+      "end": 6546,
+      "confidence": 0.99879223,
+      "speaker": null
+    },
+    {
+      "text": "troisième,",
+      "start": 6546,
+      "end": 7124,
+      "confidence": 0.900827,
+      "speaker": null
+    },
+    {
+      "text": "pour",
+      "start": 7236,
+      "end": 7429,
+      "confidence": 0.99960047,
+      "speaker": null
+    },
+    {
+      "text": "les",
+      "start": 7429,
+      "end": 7654,
+      "confidence": 0.9996642,
+      "speaker": null
+    },
+    {
+      "text": "étudiants",
+      "start": 7654,
+      "end": 8039,
+      "confidence": 0.99996775,
+      "speaker": null
+    },
+    {
+      "text": "qui",
+      "start": 8039,
+      "end": 8199,
+      "confidence": 0.9997409,
+      "speaker": null
+    },
+    {
+      "text": "veulent",
+      "start": 8199,
+      "end": 8360,
+      "confidence": 0.99995136,
+      "speaker": null
+    },
+    {
+      "text": "gagner",
+      "start": 8360,
+      "end": 8600,
+      "confidence": 0.99984294,
+      "speaker": null
+    },
+    {
+      "text": "de",
+      "start": 8600,
+      "end": 8632,
+      "confidence": 0.99994135,
+      "speaker": null
+    },
+    {
+      "text": "l'argent",
+      "start": 8632,
+      "end": 9001,
+      "confidence": 0.99997765,
+      "speaker": null
+    },
+    {
+      "text": "depuis",
+      "start": 9001,
+      "end": 9274,
+      "confidence": 0.99937445,
+      "speaker": null
+    },
+    {
+      "text": "leur",
+      "start": 9274,
+      "end": 9483,
+      "confidence": 0.99950063,
+      "speaker": null
+    },
+    {
+      "text": "téléphone.",
+      "start": 9483,
+      "end": 9852,
+      "confidence": 0.998958,
+      "speaker": null
+    },
+    {
+      "text": "Je",
+      "start": 10606,
+      "end": 10686,
+      "confidence": 0.99954647,
+      "speaker": null
+    },
+    {
+      "text": "partage",
+      "start": 10686,
+      "end": 11039,
+      "confidence": 0.9998647,
+      "speaker": null
+    },
+    {
+      "text": "chaque",
+      "start": 11168,
+      "end": 11489,
+      "confidence": 0.9995184,
+      "speaker": null
+    },
+    {
+      "text": "jour",
+      "start": 11489,
+      "end": 11729,
+      "confidence": 0.99991167,
+      "speaker": null
+    },
+    {
+      "text": "des",
+      "start": 11729,
+      "end": 11906,
+      "confidence": 0.999345,
+      "speaker": null
+    },
+    {
+      "text": "idées",
+      "start": 11906,
+      "end": 12050,
+      "confidence": 0.9998784,
+      "speaker": null
+    },
+    {
+      "text": "de",
+      "start": 12050,
+      "end": 12098,
+      "confidence": 0.9937168,
+      "speaker": null
+    },
+    {
+      "text": "business,",
+      "start": 12098,
+      "end": 12516,
+      "confidence": 0.93344223,
+      "speaker": null
+    },
+    {
+      "text": "donc",
+      "start": 12772,
+      "end": 13109,
+      "confidence": 0.9999131,
+      "speaker": null
+    },
+    {
+      "text": "abonne-toi",
+      "start": 13189,
+      "end": 13735,
+      "confidence": 0.9991708,
+      "speaker": null
+    },
+    {
+      "text": "pour",
+      "start": 13735,
+      "end": 13847,
+      "confidence": 0.9991842,
+      "speaker": null
+    },
+    {
+      "text": "ne",
+      "start": 13847,
+      "end": 14056,
+      "confidence": 0.9998454,
+      "speaker": null
+    },
+    {
+      "text": "pas",
+      "start": 14056,
+      "end": 14168,
+      "confidence": 0.99981695,
+      "speaker": null
+    },
+    {
+      "text": "rater",
+      "start": 14168,
+      "end": 14457,
+      "confidence": 0.9998959,
+      "speaker": null
+    },
+    {
+      "text": "d'autres",
+      "start": 14537,
+      "end": 14794,
+      "confidence": 0.99974227,
+      "speaker": null
+    },
+    {
+      "text": "idées",
+      "start": 14794,
+      "end": 14938,
+      "confidence": 0.99975145,
+      "speaker": null
+    },
+    {
+      "text": "de",
+      "start": 14938,
+      "end": 15051,
+      "confidence": 0.9948691,
+      "speaker": null
+    },
+    {
+      "text": "business.",
+      "start": 15067,
+      "end": 15484,
+      "confidence": 0.99622554,
+      "speaker": null
+    },
+    {
+      "text": "Le",
+      "start": 16383,
+      "end": 16463,
+      "confidence": 0.99783,
+      "speaker": null
+    },
+    {
+      "text": "premier",
+      "start": 16543,
+      "end": 16752,
+      "confidence": 0.99049765,
+      "speaker": null
+    },
+    {
+      "text": "business,",
+      "start": 16752,
+      "end": 17329,
+      "confidence": 0.99899113,
+      "speaker": null
+    },
+    {
+      "text": "c'est",
+      "start": 17426,
+      "end": 17586,
+      "confidence": 0.9999672,
+      "speaker": null
+    },
+    {
+      "text": "le",
+      "start": 17586,
+      "end": 17666,
+      "confidence": 0.99967134,
+      "speaker": null
+    },
+    {
+      "text": "montage",
+      "start": 17698,
+      "end": 18100,
+      "confidence": 0.9999732,
+      "speaker": null
+    },
+    {
+      "text": "vidéo",
+      "start": 18100,
+      "end": 18469,
+      "confidence": 0.9997639,
+      "speaker": null
+    },
+    {
+      "text": "pour",
+      "start": 18469,
+      "end": 18709,
+      "confidence": 0.9998785,
+      "speaker": null
+    },
+    {
+      "text": "particuliers.",
+      "start": 18709,
+      "end": 19159,
+      "confidence": 0.9938914,
+      "speaker": null
+    },
+    {
+      "text": "À",
+      "start": 19768,
+      "end": 19833,
+      "confidence": 0.99951565,
+      "speaker": null
+    },
+    {
+      "text": "première",
+      "start": 19833,
+      "end": 20218,
+      "confidence": 0.99994683,
+      "speaker": null
+    },
+    {
+      "text": "vue,",
+      "start": 20218,
+      "end": 20442,
+      "confidence": 0.99994695,
+      "speaker": null
+    },
+    {
+      "text": "ce",
+      "start": 20555,
+      "end": 20683,
+      "confidence": 0.99989045,
+      "speaker": null
+    },
+    {
+      "text": "business",
+      "start": 20683,
+      "end": 21100,
+      "confidence": 0.99997365,
+      "speaker": null
+    },
+    {
+      "text": "est",
+      "start": 21132,
+      "end": 21196,
+      "confidence": 0.99967515,
+      "speaker": null
+    },
+    {
+      "text": "vu",
+      "start": 21196,
+      "end": 21357,
+      "confidence": 0.9996394,
+      "speaker": null
+    },
+    {
+      "text": "comme",
+      "start": 21357,
+      "end": 21501,
+      "confidence": 0.9999771,
+      "speaker": null
+    },
+    {
+      "text": "ennuyeux.",
+      "start": 21694,
+      "end": 21967,
+      "confidence": 0.96115214,
+      "speaker": null
+    },
+    {
+      "text": "Passer",
+      "start": 22320,
+      "end": 22641,
+      "confidence": 0.99369794,
+      "speaker": null
+    },
+    {
+      "text": "des",
+      "start": 22641,
+      "end": 22881,
+      "confidence": 0.99992,
+      "speaker": null
+    },
+    {
+      "text": "heures",
+      "start": 23058,
+      "end": 23186,
+      "confidence": 0.9999403,
+      "speaker": null
+    },
+    {
+      "text": "derrière",
+      "start": 23282,
+      "end": 23619,
+      "confidence": 0.99975073,
+      "speaker": null
+    },
+    {
+      "text": "un",
+      "start": 23619,
+      "end": 23684,
+      "confidence": 0.9999435,
+      "speaker": null
+    },
+    {
+      "text": "écran",
+      "start": 23700,
+      "end": 24101,
+      "confidence": 0.99996656,
+      "speaker": null
+    },
+    {
+      "text": "à",
+      "start": 24101,
+      "end": 24165,
+      "confidence": 0.9969512,
+      "speaker": null
+    },
+    {
+      "text": "couper",
+      "start": 24245,
+      "end": 24566,
+      "confidence": 0.9999206,
+      "speaker": null
+    },
+    {
+      "text": "des",
+      "start": 24566,
+      "end": 24727,
+      "confidence": 0.9997756,
+      "speaker": null
+    },
+    {
+      "text": "vidéos.",
+      "start": 24727,
+      "end": 25015,
+      "confidence": 0.9887858,
+      "speaker": null
+    },
+    {
+      "text": "Mais",
+      "start": 25529,
+      "end": 25625,
+      "confidence": 0.9998572,
+      "speaker": null
+    },
+    {
+      "text": "aujourd'hui,",
+      "start": 25625,
+      "end": 26058,
+      "confidence": 0.9996062,
+      "speaker": null
+    },
+    {
+      "text": "tout",
+      "start": 26331,
+      "end": 26492,
+      "confidence": 0.99997866,
+      "speaker": null
+    },
+    {
+      "text": "le",
+      "start": 26492,
+      "end": 26572,
+      "confidence": 0.99996865,
+      "speaker": null
+    },
+    {
+      "text": "monde",
+      "start": 26572,
+      "end": 26813,
+      "confidence": 0.9999713,
+      "speaker": null
+    },
+    {
+      "text": "filme",
+      "start": 26813,
+      "end": 27134,
+      "confidence": 0.99981076,
+      "speaker": null
+    },
+    {
+      "text": "ses",
+      "start": 27134,
+      "end": 27294,
+      "confidence": 0.99902785,
+      "speaker": null
+    },
+    {
+      "text": "mariages,",
+      "start": 27294,
+      "end": 27888,
+      "confidence": 0.9997142,
+      "speaker": null
+    },
+    {
+      "text": "ses",
+      "start": 28016,
+      "end": 28337,
+      "confidence": 0.9997969,
+      "speaker": null
+    },
+    {
+      "text": "dots,",
+      "start": 28337,
+      "end": 28690,
+      "confidence": 0.9931126,
+      "speaker": null
+    },
+    {
+      "text": "ses",
+      "start": 28738,
+      "end": 28995,
+      "confidence": 0.99959475,
+      "speaker": null
+    },
+    {
+      "text": "anniversaires",
+      "start": 28995,
+      "end": 29557,
+      "confidence": 0.9999271,
+      "speaker": null
+    },
+    {
+      "text": "et",
+      "start": 29557,
+      "end": 29621,
+      "confidence": 0.9973137,
+      "speaker": null
+    },
+    {
+      "text": "ses",
+      "start": 29621,
+      "end": 29781,
+      "confidence": 0.9998704,
+      "speaker": null
+    },
+    {
+      "text": "baptêmes",
+      "start": 29781,
+      "end": 30086,
+      "confidence": 0.9999458,
+      "speaker": null
+    },
+    {
+      "text": "avec",
+      "start": 30359,
+      "end": 30583,
+      "confidence": 0.99583495,
+      "speaker": null
+    },
+    {
+      "text": "son",
+      "start": 30583,
+      "end": 30744,
+      "confidence": 0.9999511,
+      "speaker": null
+    },
+    {
+      "text": "téléphone.",
+      "start": 30744,
+      "end": 31033,
+      "confidence": 0.9972356,
+      "speaker": null
+    },
+    {
+      "text": "Le",
+      "start": 31466,
+      "end": 31578,
+      "confidence": 0.99674845,
+      "speaker": null
+    },
+    {
+      "text": "problème,",
+      "start": 31578,
+      "end": 32123,
+      "confidence": 0.9975946,
+      "speaker": null
+    },
+    {
+      "text": "c'est",
+      "start": 32187,
+      "end": 32348,
+      "confidence": 0.99997634,
+      "speaker": null
+    },
+    {
+      "text": "que",
+      "start": 32348,
+      "end": 32508,
+      "confidence": 0.99990785,
+      "speaker": null
+    },
+    {
+      "text": "presque",
+      "start": 32508,
+      "end": 32957,
+      "confidence": 0.9999077,
+      "speaker": null
+    },
+    {
+      "text": "personne",
+      "start": 32989,
+      "end": 33470,
+      "confidence": 0.99995625,
+      "speaker": null
+    },
+    {
+      "text": "ne",
+      "start": 33470,
+      "end": 33630,
+      "confidence": 0.9996325,
+      "speaker": null
+    },
+    {
+      "text": "sait",
+      "start": 33630,
+      "end": 33710,
+      "confidence": 0.99859077,
+      "speaker": null
+    },
+    {
+      "text": "transformer",
+      "start": 33743,
+      "end": 34272,
+      "confidence": 0.99962926,
+      "speaker": null
+    },
+    {
+      "text": "ses",
+      "start": 34272,
+      "end": 34432,
+      "confidence": 0.5345245,
+      "speaker": null
+    },
+    {
+      "text": "vidéos",
+      "start": 34432,
+      "end": 34913,
+      "confidence": 0.9999033,
+      "speaker": null
+    },
+    {
+      "text": "en",
+      "start": 35009,
+      "end": 35089,
+      "confidence": 0.99987555,
+      "speaker": null
+    },
+    {
+      "text": "un",
+      "start": 35089,
+      "end": 35234,
+      "confidence": 0.9988476,
+      "speaker": null
+    },
+    {
+      "text": "vrai",
+      "start": 35314,
+      "end": 35554,
+      "confidence": 0.9997516,
+      "speaker": null
+    },
+    {
+      "text": "souvenir",
+      "start": 35554,
+      "end": 36035,
+      "confidence": 0.9997938,
+      "speaker": null
+    },
+    {
+      "text": "présentable.",
+      "start": 36035,
+      "end": 36564,
+      "confidence": 0.9994709,
+      "speaker": null
+    },
+    {
+      "text": "Donc,",
+      "start": 36997,
+      "end": 37446,
+      "confidence": 0.92843634,
+      "speaker": null
+    },
+    {
+      "text": "tu",
+      "start": 37558,
+      "end": 37735,
+      "confidence": 0.9998683,
+      "speaker": null
+    },
+    {
+      "text": "apprends",
+      "start": 37735,
+      "end": 38055,
+      "confidence": 0.99994946,
+      "speaker": null
+    },
+    {
+      "text": "à",
+      "start": 38055,
+      "end": 38071,
+      "confidence": 0.99987566,
+      "speaker": null
+    },
+    {
+      "text": "monter",
+      "start": 38071,
+      "end": 38456,
+      "confidence": 0.9997966,
+      "speaker": null
+    },
+    {
+      "text": "avec",
+      "start": 38456,
+      "end": 38601,
+      "confidence": 0.9988318,
+      "speaker": null
+    },
+    {
+      "text": "ton",
+      "start": 38601,
+      "end": 38761,
+      "confidence": 0.999948,
+      "speaker": null
+    },
+    {
+      "text": "téléphone,",
+      "start": 38761,
+      "end": 39146,
+      "confidence": 0.9911665,
+      "speaker": null
+    },
+    {
+      "text": "tu",
+      "start": 39482,
+      "end": 39563,
+      "confidence": 0.9999683,
+      "speaker": null
+    },
+    {
+      "text": "factures",
+      "start": 39563,
+      "end": 40028,
+      "confidence": 0.99991876,
+      "speaker": null
+    },
+    {
+      "text": "chaque",
+      "start": 40044,
+      "end": 40364,
+      "confidence": 0.99996316,
+      "speaker": null
+    },
+    {
+      "text": "montage",
+      "start": 40364,
+      "end": 40701,
+      "confidence": 0.99997246,
+      "speaker": null
+    },
+    {
+      "text": "aux",
+      "start": 40701,
+      "end": 40765,
+      "confidence": 0.7313482,
+      "speaker": null
+    },
+    {
+      "text": "particuliers",
+      "start": 40765,
+      "end": 41406,
+      "confidence": 0.9998296,
+      "speaker": null
+    },
+    {
+      "text": "et",
+      "start": 41743,
+      "end": 41807,
+      "confidence": 0.61167175,
+      "speaker": null
+    },
+    {
+      "text": "tu",
+      "start": 41807,
+      "end": 41887,
+      "confidence": 0.999889,
+      "speaker": null
+    },
+    {
+      "text": "peux",
+      "start": 41887,
+      "end": 42000,
+      "confidence": 0.9999019,
+      "speaker": null
+    },
+    {
+      "text": "commencer",
+      "start": 42048,
+      "end": 42449,
+      "confidence": 0.99989957,
+      "speaker": null
+    },
+    {
+      "text": "sans",
+      "start": 42529,
+      "end": 42769,
+      "confidence": 0.9998067,
+      "speaker": null
+    },
+    {
+      "text": "capital.",
+      "start": 42769,
+      "end": 43058,
+      "confidence": 0.9990253,
+      "speaker": null
+    },
+    {
+      "text": "Le",
+      "start": 44052,
+      "end": 44132,
+      "confidence": 0.99866915,
+      "speaker": null
+    },
+    {
+      "text": "deuxième",
+      "start": 44132,
+      "end": 44421,
+      "confidence": 0.9144211,
+      "speaker": null
+    },
+    {
+      "text": "business,",
+      "start": 44421,
+      "end": 44837,
+      "confidence": 0.9990244,
+      "speaker": null
+    },
+    {
+      "text": "c'est",
+      "start": 45094,
+      "end": 45254,
+      "confidence": 0.99997,
+      "speaker": null
+    },
+    {
+      "text": "la",
+      "start": 45254,
+      "end": 45334,
+      "confidence": 0.9998901,
+      "speaker": null
+    },
+    {
+      "text": "location",
+      "start": 45334,
+      "end": 45815,
+      "confidence": 0.99998426,
+      "speaker": null
+    },
+    {
+      "text": "de",
+      "start": 45815,
+      "end": 45928,
+      "confidence": 0.99984694,
+      "speaker": null
+    },
+    {
+      "text": "chaises",
+      "start": 45928,
+      "end": 46296,
+      "confidence": 0.9998446,
+      "speaker": null
+    },
+    {
+      "text": "pour",
+      "start": 46296,
+      "end": 46457,
+      "confidence": 0.9998029,
+      "speaker": null
+    },
+    {
+      "text": "les",
+      "start": 46457,
+      "end": 46617,
+      "confidence": 0.9999403,
+      "speaker": null
+    },
+    {
+      "text": "veillées,",
+      "start": 46617,
+      "end": 46906,
+      "confidence": 0.9994271,
+      "speaker": null
+    },
+    {
+      "text": "les",
+      "start": 47178,
+      "end": 47339,
+      "confidence": 0.9998915,
+      "speaker": null
+    },
+    {
+      "text": "fêtes,",
+      "start": 47339,
+      "end": 47788,
+      "confidence": 0.9984,
+      "speaker": null
+    },
+    {
+      "text": "les",
+      "start": 47900,
+      "end": 47932,
+      "confidence": 0.99997306,
+      "speaker": null
+    },
+    {
+      "text": "mariages",
+      "start": 47932,
+      "end": 48541,
+      "confidence": 0.99997944,
+      "speaker": null
+    },
+    {
+      "text": "et",
+      "start": 48637,
+      "end": 48701,
+      "confidence": 0.99465156,
+      "speaker": null
+    },
+    {
+      "text": "toutes",
+      "start": 48782,
+      "end": 49022,
+      "confidence": 0.9998348,
+      "speaker": null
+    },
+    {
+      "text": "les",
+      "start": 49022,
+      "end": 49102,
+      "confidence": 0.9998658,
+      "speaker": null
+    },
+    {
+      "text": "cérémonies.",
+      "start": 49102,
+      "end": 49551,
+      "confidence": 0.99982965,
+      "speaker": null
+    },
+    {
+      "text": "À",
+      "start": 50080,
+      "end": 50096,
+      "confidence": 0.99962294,
+      "speaker": null
+    },
+    {
+      "text": "première",
+      "start": 50096,
+      "end": 50497,
+      "confidence": 0.99993384,
+      "speaker": null
+    },
+    {
+      "text": "vue,",
+      "start": 50497,
+      "end": 50625,
+      "confidence": 0.99991727,
+      "speaker": null
+    },
+    {
+      "text": "ce",
+      "start": 50866,
+      "end": 50994,
+      "confidence": 0.999887,
+      "speaker": null
+    },
+    {
+      "text": "business",
+      "start": 50994,
+      "end": 51411,
+      "confidence": 0.999959,
+      "speaker": null
+    },
+    {
+      "text": "est",
+      "start": 51443,
+      "end": 51587,
+      "confidence": 0.9995777,
+      "speaker": null
+    },
+    {
+      "text": "vu",
+      "start": 51587,
+      "end": 51668,
+      "confidence": 0.99928266,
+      "speaker": null
+    },
+    {
+      "text": "comme",
+      "start": 51668,
+      "end": 51892,
+      "confidence": 0.99997497,
+      "speaker": null
+    },
+    {
+      "text": "ennuyeux.",
+      "start": 52004,
+      "end": 52357,
+      "confidence": 0.9296191,
+      "speaker": null
+    },
+    {
+      "text": "Mais",
+      "start": 52790,
+      "end": 52950,
+      "confidence": 0.9997962,
+      "speaker": null
+    },
+    {
+      "text": "dans",
+      "start": 53030,
+      "end": 53191,
+      "confidence": 0.96410275,
+      "speaker": null
+    },
+    {
+      "text": "chaque",
+      "start": 53191,
+      "end": 53415,
+      "confidence": 0.99995637,
+      "speaker": null
+    },
+    {
+      "text": "quartier,",
+      "start": 53415,
+      "end": 53800,
+      "confidence": 0.9996527,
+      "speaker": null
+    },
+    {
+      "text": "il",
+      "start": 54089,
+      "end": 54169,
+      "confidence": 0.9999404,
+      "speaker": null
+    },
+    {
+      "text": "y",
+      "start": 54169,
+      "end": 54297,
+      "confidence": 0.9999571,
+      "speaker": null
+    },
+    {
+      "text": "a",
+      "start": 54297,
+      "end": 54393,
+      "confidence": 0.9999709,
+      "speaker": null
+    },
+    {
+      "text": "toujours",
+      "start": 54393,
+      "end": 54746,
+      "confidence": 0.9999794,
+      "speaker": null
+    },
+    {
+      "text": "une",
+      "start": 54810,
+      "end": 54874,
+      "confidence": 0.9999273,
+      "speaker": null
+    },
+    {
+      "text": "famille",
+      "start": 54874,
+      "end": 55275,
+      "confidence": 0.99994326,
+      "speaker": null
+    },
+    {
+      "text": "qui",
+      "start": 55275,
+      "end": 55451,
+      "confidence": 0.9999634,
+      "speaker": null
+    },
+    {
+      "text": "organise",
+      "start": 55451,
+      "end": 55852,
+      "confidence": 0.9999666,
+      "speaker": null
+    },
+    {
+      "text": "une",
+      "start": 55852,
+      "end": 55996,
+      "confidence": 0.9999218,
+      "speaker": null
+    },
+    {
+      "text": "veillée,",
+      "start": 55996,
+      "end": 56285,
+      "confidence": 0.9996318,
+      "speaker": null
+    },
+    {
+      "text": "un",
+      "start": 56654,
+      "end": 56670,
+      "confidence": 0.9998975,
+      "speaker": null
+    },
+    {
+      "text": "mariage",
+      "start": 56670,
+      "end": 57359,
+      "confidence": 0.9999596,
+      "speaker": null
+    },
+    {
+      "text": "ou",
+      "start": 57359,
+      "end": 57375,
+      "confidence": 0.9977664,
+      "speaker": null
+    },
+    {
+      "text": "un",
+      "start": 57375,
+      "end": 57439,
+      "confidence": 0.99996436,
+      "speaker": null
+    },
+    {
+      "text": "baptême",
+      "start": 57439,
+      "end": 57824,
+      "confidence": 0.9999681,
+      "speaker": null
+    },
+    {
+      "text": "et",
+      "start": 58177,
+      "end": 58241,
+      "confidence": 0.89827603,
+      "speaker": null
+    },
+    {
+      "text": "qui",
+      "start": 58241,
+      "end": 58401,
+      "confidence": 0.99996114,
+      "speaker": null
+    },
+    {
+      "text": "doit",
+      "start": 58401,
+      "end": 58578,
+      "confidence": 0.9998741,
+      "speaker": null
+    },
+    {
+      "text": "asseoir",
+      "start": 58578,
+      "end": 59027,
+      "confidence": 0.9998383,
+      "speaker": null
+    },
+    {
+      "text": "100",
+      "start": 59043,
+      "end": 59315,
+      "confidence": 0.9996113,
+      "speaker": null
+    },
+    {
+      "text": "ou",
+      "start": 59460,
+      "end": 59524,
+      "confidence": 0.9988967,
+      "speaker": null
+    },
+    {
+      "text": "200",
+      "start": 59604,
+      "end": 59925,
+      "confidence": 0.99990296,
+      "speaker": null
+    },
+    {
+      "text": "personnes.",
+      "start": 59925,
+      "end": 60213,
+      "confidence": 0.99818873,
+      "speaker": null
+    },
+    {
+      "text": "Personne",
+      "start": 60726,
+      "end": 61159,
+      "confidence": 0.98397624,
+      "speaker": null
+    },
+    {
+      "text": "n'a",
+      "start": 61159,
+      "end": 61384,
+      "confidence": 0.9998282,
+      "speaker": null
+    },
+    {
+      "text": "envie",
+      "start": 61384,
+      "end": 61528,
+      "confidence": 0.9999407,
+      "speaker": null
+    },
+    {
+      "text": "d'acheter",
+      "start": 61528,
+      "end": 61849,
+      "confidence": 0.99980605,
+      "speaker": null
+    },
+    {
+      "text": "100",
+      "start": 61929,
+      "end": 62169,
+      "confidence": 0.9997714,
+      "speaker": null
+    },
+    {
+      "text": "chaises",
+      "start": 62169,
+      "end": 62570,
+      "confidence": 0.99993414,
+      "speaker": null
+    },
+    {
+      "text": "pour",
+      "start": 62570,
+      "end": 62779,
+      "confidence": 0.9998573,
+      "speaker": null
+    },
+    {
+      "text": "une",
+      "start": 62907,
+      "end": 63051,
+      "confidence": 0.99482274,
+      "speaker": null
+    },
+    {
+      "text": "seule",
+      "start": 63051,
+      "end": 63195,
+      "confidence": 0.99990356,
+      "speaker": null
+    },
+    {
+      "text": "cérémonie.",
+      "start": 63292,
+      "end": 63725,
+      "confidence": 0.99372447,
+      "speaker": null
+    },
+    {
+      "text": "Donc,",
+      "start": 64174,
+      "end": 64623,
+      "confidence": 0.9900079,
+      "speaker": null
+    },
+    {
+      "text": "tu",
+      "start": 64735,
+      "end": 64895,
+      "confidence": 0.9998956,
+      "speaker": null
+    },
+    {
+      "text": "commences",
+      "start": 64895,
+      "end": 65232,
+      "confidence": 0.99988735,
+      "speaker": null
+    },
+    {
+      "text": "avec",
+      "start": 65232,
+      "end": 65456,
+      "confidence": 0.9998952,
+      "speaker": null
+    },
+    {
+      "text": "quelques",
+      "start": 65456,
+      "end": 65777,
+      "confidence": 0.99991965,
+      "speaker": null
+    },
+    {
+      "text": "dizaines",
+      "start": 65777,
+      "end": 66098,
+      "confidence": 0.9999382,
+      "speaker": null
+    },
+    {
+      "text": "de",
+      "start": 66098,
+      "end": 66178,
+      "confidence": 0.99983,
+      "speaker": null
+    },
+    {
+      "text": "chaises,",
+      "start": 66178,
+      "end": 66627,
+      "confidence": 0.9983948,
+      "speaker": null
+    },
+    {
+      "text": "puis",
+      "start": 66739,
+      "end": 66899,
+      "confidence": 0.9996817,
+      "speaker": null
+    },
+    {
+      "text": "tu",
+      "start": 66899,
+      "end": 67060,
+      "confidence": 0.9996408,
+      "speaker": null
+    },
+    {
+      "text": "les",
+      "start": 67060,
+      "end": 67220,
+      "confidence": 0.99992716,
+      "speaker": null
+    },
+    {
+      "text": "loues",
+      "start": 67220,
+      "end": 67396,
+      "confidence": 0.99960065,
+      "speaker": null
+    },
+    {
+      "text": "à",
+      "start": 67396,
+      "end": 67412,
+      "confidence": 0.99979323,
+      "speaker": null
+    },
+    {
+      "text": "la",
+      "start": 67412,
+      "end": 67541,
+      "confidence": 0.999949,
+      "speaker": null
+    },
+    {
+      "text": "journée",
+      "start": 67541,
+      "end": 67942,
+      "confidence": 0.9998385,
+      "speaker": null
+    },
+    {
+      "text": "aux",
+      "start": 68038,
+      "end": 68102,
+      "confidence": 0.9947541,
+      "speaker": null
+    },
+    {
+      "text": "familles",
+      "start": 68182,
+      "end": 68503,
+      "confidence": 0.9999597,
+      "speaker": null
+    },
+    {
+      "text": "qui",
+      "start": 68503,
+      "end": 68679,
+      "confidence": 0.9999231,
+      "speaker": null
+    },
+    {
+      "text": "en",
+      "start": 68679,
+      "end": 68759,
+      "confidence": 0.9999511,
+      "speaker": null
+    },
+    {
+      "text": "ont",
+      "start": 68759,
+      "end": 68856,
+      "confidence": 0.99997413,
+      "speaker": null
+    },
+    {
+      "text": "besoin.",
+      "start": 68856,
+      "end": 69112,
+      "confidence": 0.9991677,
+      "speaker": null
+    },
+    {
+      "text": "Et",
+      "start": 69882,
+      "end": 69946,
+      "confidence": 0.9987295,
+      "speaker": null
+    },
+    {
+      "text": "le",
+      "start": 69978,
+      "end": 70058,
+      "confidence": 0.999683,
+      "speaker": null
+    },
+    {
+      "text": "troisième",
+      "start": 70058,
+      "end": 70395,
+      "confidence": 0.90594536,
+      "speaker": null
+    },
+    {
+      "text": "business,",
+      "start": 70395,
+      "end": 70892,
+      "confidence": 0.97524387,
+      "speaker": null
+    },
+    {
+      "text": "qui",
+      "start": 71068,
+      "end": 71148,
+      "confidence": 0.9998497,
+      "speaker": null
+    },
+    {
+      "text": "ne",
+      "start": 71180,
+      "end": 71261,
+      "confidence": 0.99949014,
+      "speaker": null
+    },
+    {
+      "text": "nécessite",
+      "start": 71261,
+      "end": 71790,
+      "confidence": 0.99993277,
+      "speaker": null
+    },
+    {
+      "text": "que",
+      "start": 71790,
+      "end": 72030,
+      "confidence": 0.99993587,
+      "speaker": null
+    },
+    {
+      "text": "2000",
+      "start": 72030,
+      "end": 72351,
+      "confidence": 0.8795413,
+      "speaker": null
+    },
+    {
+      "text": "francs",
+      "start": 72351,
+      "end": 72511,
+      "confidence": 0.9956468,
+      "speaker": null
+    },
+    {
+      "text": "de",
+      "start": 72511,
+      "end": 72591,
+      "confidence": 0.99829453,
+      "speaker": null
+    },
+    {
+      "text": "capital",
+      "start": 72591,
+      "end": 73089,
+      "confidence": 0.9999082,
+      "speaker": null
+    },
+    {
+      "text": "et",
+      "start": 73089,
+      "end": 73169,
+      "confidence": 0.99967134,
+      "speaker": null
+    },
+    {
+      "text": "un",
+      "start": 73169,
+      "end": 73345,
+      "confidence": 0.998718,
+      "speaker": null
+    },
+    {
+      "text": "téléphone",
+      "start": 73393,
+      "end": 73874,
+      "confidence": 0.9997955,
+      "speaker": null
+    },
+    {
+      "text": "pour",
+      "start": 73874,
+      "end": 74019,
+      "confidence": 0.9993924,
+      "speaker": null
+    },
+    {
+      "text": "démarrer,",
+      "start": 74035,
+      "end": 74403,
+      "confidence": 0.9997305,
+      "speaker": null
+    },
+    {
+      "text": "c'est",
+      "start": 74676,
+      "end": 74916,
+      "confidence": 0.99996895,
+      "speaker": null
+    },
+    {
+      "text": "LevelCash.",
+      "start": 74916,
+      "end": 75381,
+      "confidence": 0.96894306,
+      "speaker": null
+    },
+    {
+      "text": "LevelCash",
+      "start": 76039,
+      "end": 76584,
+      "confidence": 0.9985766,
+      "speaker": null
+    },
+    {
+      "text": "te",
+      "start": 76632,
+      "end": 76760,
+      "confidence": 0.9992607,
+      "speaker": null
+    },
+    {
+      "text": "permet",
+      "start": 76760,
+      "end": 77001,
+      "confidence": 0.99995434,
+      "speaker": null
+    },
+    {
+      "text": "de",
+      "start": 77001,
+      "end": 77161,
+      "confidence": 0.9999268,
+      "speaker": null
+    },
+    {
+      "text": "gagner",
+      "start": 77161,
+      "end": 77402,
+      "confidence": 0.9999389,
+      "speaker": null
+    },
+    {
+      "text": "jusqu'à",
+      "start": 77402,
+      "end": 77722,
+      "confidence": 0.9998567,
+      "speaker": null
+    },
+    {
+      "text": "5000",
+      "start": 77722,
+      "end": 78268,
+      "confidence": 0.9970482,
+      "speaker": null
+    },
+    {
+      "text": "francs",
+      "start": 78284,
+      "end": 78524,
+      "confidence": 0.99988157,
+      "speaker": null
+    },
+    {
+      "text": "par",
+      "start": 78524,
+      "end": 78684,
+      "confidence": 0.99972504,
+      "speaker": null
+    },
+    {
+      "text": "jour",
+      "start": 78684,
+      "end": 78989,
+      "confidence": 0.9999701,
+      "speaker": null
+    },
+    {
+      "text": "sans",
+      "start": 79005,
+      "end": 79326,
+      "confidence": 0.9851248,
+      "speaker": null
+    },
+    {
+      "text": "quitter",
+      "start": 79326,
+      "end": 79566,
+      "confidence": 0.99992543,
+      "speaker": null
+    },
+    {
+      "text": "ton",
+      "start": 79566,
+      "end": 79727,
+      "confidence": 0.99994576,
+      "speaker": null
+    },
+    {
+      "text": "téléphone.",
+      "start": 79727,
+      "end": 80095,
+      "confidence": 0.99407196,
+      "speaker": null
+    },
+    {
+      "text": "Pour",
+      "start": 80609,
+      "end": 80753,
+      "confidence": 0.9997639,
+      "speaker": null
+    },
+    {
+      "text": "commencer,",
+      "start": 80769,
+      "end": 81218,
+      "confidence": 0.9997779,
+      "speaker": null
+    },
+    {
+      "text": "t'as",
+      "start": 81410,
+      "end": 81571,
+      "confidence": 0.9968775,
+      "speaker": null
+    },
+    {
+      "text": "juste",
+      "start": 81571,
+      "end": 81827,
+      "confidence": 0.9999714,
+      "speaker": null
+    },
+    {
+      "text": "à",
+      "start": 81827,
+      "end": 81891,
+      "confidence": 0.99978465,
+      "speaker": null
+    },
+    {
+      "text": "taper",
+      "start": 81891,
+      "end": 82196,
+      "confidence": 0.99993753,
+      "speaker": null
+    },
+    {
+      "text": "LevelCash",
+      "start": 82196,
+      "end": 82837,
+      "confidence": 0.99376935,
+      "speaker": null
+    },
+    {
+      "text": "sur",
+      "start": 82853,
+      "end": 82982,
+      "confidence": 0.99987054,
+      "speaker": null
+    },
+    {
+      "text": "Google,",
+      "start": 82982,
+      "end": 83399,
+      "confidence": 0.9565313,
+      "speaker": null
+    },
+    {
+      "text": "puis",
+      "start": 83575,
+      "end": 83735,
+      "confidence": 0.9998659,
+      "speaker": null
+    },
+    {
+      "text": "cliquer",
+      "start": 83735,
+      "end": 84056,
+      "confidence": 0.997601,
+      "speaker": null
+    },
+    {
+      "text": "sur",
+      "start": 84056,
+      "end": 84232,
+      "confidence": 0.99997175,
+      "speaker": null
+    },
+    {
+      "text": "le",
+      "start": 84232,
+      "end": 84296,
+      "confidence": 0.9998627,
+      "speaker": null
+    },
+    {
+      "text": "premier",
+      "start": 84296,
+      "end": 84617,
+      "confidence": 0.9980896,
+      "speaker": null
+    },
+    {
+      "text": "lien.",
+      "start": 84617,
+      "end": 84745,
+      "confidence": 0.99875396,
+      "speaker": null
+    },
+    {
+      "text": "Dis-moi",
+      "start": 85339,
+      "end": 85531,
+      "confidence": 0.9994136,
+      "speaker": null
+    },
+    {
+      "text": "le",
+      "start": 85531,
+      "end": 85627,
+      "confidence": 0.99297863,
+      "speaker": null
+    },
+    {
+      "text": "business",
+      "start": 85627,
+      "end": 86044,
+      "confidence": 0.99987805,
+      "speaker": null
+    },
+    {
+      "text": "qui",
+      "start": 86060,
+      "end": 86140,
+      "confidence": 0.9999249,
+      "speaker": null
+    },
+    {
+      "text": "t'a",
+      "start": 86140,
+      "end": 86221,
+      "confidence": 0.99988514,
+      "speaker": null
+    },
+    {
+      "text": "le",
+      "start": 86221,
+      "end": 86381,
+      "confidence": 0.9998865,
+      "speaker": null
+    },
+    {
+      "text": "plus",
+      "start": 86381,
+      "end": 86653,
+      "confidence": 0.99996376,
+      "speaker": null
+    },
+    {
+      "text": "captivé.",
+      "start": 86653,
+      "end": 87070,
+      "confidence": 0.95513356,
+      "speaker": null
+    }
+  ],
+  "utterances": null,
+  "confidence": 0.9909757,
+  "audio_duration": 88,
+  "punctuate": true,
+  "format_text": true,
+  "webhook_url": null,
+  "webhook_status_code": null,
+  "webhook_auth": false,
+  "webhook_auth_header_name": null,
+  "speed_boost": false,
+  "auto_highlights_result": null,
+  "auto_highlights": false,
+  "audio_start_from": null,
+  "audio_end_at": null,
+  "word_boost": [],
+  "boost_param": null,
+  "prompt": null,
+  "keyterms_prompt": [],
+  "filter_profanity": false,
+  "redact_pii": false,
+  "redact_pii_audio": false,
+  "redact_pii_audio_quality": null,
+  "redact_pii_audio_options": null,
+  "redact_pii_policies": null,
+  "redact_pii_sub": null,
+  "redact_static_entities": null,
+  "speaker_labels": false,
+  "speaker_options": null,
+  "content_safety": false,
+  "iab_categories": false,
+  "content_safety_labels": {
+    "status": "unavailable",
+    "results": [],
+    "summary": {}
+  },
+  "iab_categories_result": {
+    "status": "unavailable",
+    "results": [],
+    "summary": {}
+  },
+  "language_detection": false,
+  "language_detection_options": null,
+  "language_detection_results": null,
+  "language_confidence_threshold": null,
+  "language_confidence": null,
+  "custom_spelling": null,
+  "throttled": false,
+  "auto_chapters": false,
+  "summarization": false,
+  "summary_type": null,
+  "summary_model": null,
+  "custom_topics": false,
+  "topics": [],
+  "speech_threshold": null,
+  "speech_model": null,
+  "speech_models": [
+    "assemblyai-stt-3-7"
+  ],
+  "speech_model_used": "assemblyai-stt-3-7",
+  "temperature": null,
+  "remove_audio_tags": "all",
+  "chapters": null,
+  "disfluencies": true,
+  "entity_detection": false,
+  "sentiment_analysis": false,
+  "sentiment_analysis_results": null,
+  "entities": null,
+  "speakers_expected": null,
+  "summary": null,
+  "custom_topics_results": null,
+  "is_deleted": null,
+  "multichannel": null,
+  "project_id": 1914021,
+  "token_id": 1943551
+}
