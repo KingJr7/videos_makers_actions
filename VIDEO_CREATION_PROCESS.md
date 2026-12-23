@@ -342,6 +342,13 @@ rm -rf out/test-* /tmp/qa_*.png out/*.zip
 | voix26 | 87.3s | 2620 | 11 | 3 business ennuyeux : montage vidéo + location de chaises (veillées/cérémonies) + LevelCash |
 | voix27 | 59.1s | 1773 | 11 | Partie 2 (2 business) : mini encadreur IA (cours généré, exemples réutilisés) + LevelCash |
 | voix28 | 46.8s | 1403 | 8 | 100% LevelCash : 3 étapes (2000 FCFA → Google/LevelCash → sondages+missions+WhatsApp affiliation), Mobile Money |
+| voix29 | 43.2s | 1296 | 7 | 2000 francs dépensés en scroll → LevelCash, sondages/missions, affiliation WhatsApp, Mobile Money |
+| voix30 | 54.4s | 1632 | 9 | Partie 3 des business ennuyeux : location de baffles + LevelCash |
+| voix31 | 44.4s | 1332 | 7 | Capital de lancement surestimé → 2000 FCFA, LevelCash sans local ni stock |
+| voix32 | 45.7s | 1370 | 8 | Les 2 façons de gagner sur LevelCash : missions et affiliation WhatsApp |
+| voix33 | 43.3s | 1298 | 8 | Étudiants : missions, affiliation WhatsApp et retraits Mobile Money |
+| voix34 | 48.8s | 1464 | 9 | Location de parasols aux vendeurs + LevelCash |
+| voix35 | 41.7s | 1250 | 7 | 3 freins aux revenus du téléphone → capital, WhatsApp et LevelCash |
 
 **Correctifs 2026-12-22** : `voix14` (audio `voix14_norm.wav` re-normalisé depuis `voix14.mp3`, `LC14_DURATION` 1511 → 1153) et `voix15` (`voix15.pages.json` régénéré depuis son transcript). Toolkit `scripts/` ajouté.
 
