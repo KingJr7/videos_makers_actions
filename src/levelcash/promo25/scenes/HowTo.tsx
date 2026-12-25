@@ -1,40 +1,47 @@
 import React from "react";
 import { AbsoluteFill } from "remotion";
 import { LC, LC_FONT } from "../../theme";
-import { LCMask, LCReveal } from "../../components/Motion";
-import { IconSearch, IconArrowRight, IconPhone, IconCheck } from "../../components/Icons";
+import { LCCounter, LCMask, LCReveal } from "../../components/Motion";
+import { IconSearch, IconArrowRight, IconCash, IconCheck } from "../../components/Icons";
 import { LcLabel } from "../../components/Ui";
-
-const Step: React.FC<{ at: number; index: string; label: string; icon: React.ReactNode; active?: boolean }> = ({ at, index, label, icon, active = false }) => (
-  <LCReveal at={at} fromX={44} fromY={10} fromScale={0.98}>
-    <div style={{ display: "flex", alignItems: "center", gap: 16, borderRadius: 22, background: active ? LC.greenSoft : "rgba(6,6,15,0.04)", border: active ? "1.5px solid rgba(92,200,100,0.66)" : "1px solid rgba(6,6,15,0.08)", boxShadow: active ? "0 20px 46px rgba(92,200,100,0.16)" : "none", padding: "16px 22px" }}>
-      <div style={{ width: 50, height: 50, borderRadius: 14, background: active ? LC.green : LC.ink, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>{icon}</div>
-      <div style={{ flex: 1 }}>
-        <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: "0.16em", color: active ? LC.greenDark : "rgba(6,6,15,0.45)" }}> ÉTAPE {index} </div>
-        <div style={{ marginTop: 2, fontSize: 30, fontWeight: 800, letterSpacing: "-0.03em", color: LC.ink }}> {label} </div>
-      </div>
-    </div>
-  </LCReveal>
-);
 
 export const SceneHowTo: React.FC<{ from: number }> = ({ from }) => (
   <AbsoluteFill style={{ fontFamily: LC_FONT }}>
-    <div style={{ position: "absolute", right: 70, top: 150, fontSize: 300, lineHeight: 0.8, fontWeight: 800, letterSpacing: "-0.09em", color: LC.green, opacity: 0.06 }}> GO </div>
-    <div style={{ position: "absolute", top: 218, left: 80 }}><LcLabel at={from + 0.1} tone="green"> POUR COMMENCER </LcLabel></div>
-    <div style={{ position: "absolute", top: 300, left: 78, width: 930 }}>
-      <LCMask at={from + 0.35}><div style={{ fontSize: 78, fontWeight: 800, lineHeight: 0.96, letterSpacing: "-0.05em", color: LC.ink }}> GOOGLE </div></LCMask>
-      <LCMask at={from + 0.55}><div style={{ marginTop: 4, display: "inline-block", background: LC.green, color: LC.ink, borderRadius: 20, padding: "2px 18px 9px", fontSize: 62, fontWeight: 800, lineHeight: 0.96, letterSpacing: "-0.04em", boxShadow: "0 20px 44px rgba(92,200,100,0.22)" }}> TAPE LEVELCASH </div></LCMask>
+    <div style={{ position: "absolute", right: 40, top: 760, fontSize: 300, lineHeight: 0.8, fontWeight: 800, letterSpacing: "-0.09em", color: LC.green, opacity: 0.05 }}> GO </div>
+    <div style={{ position: "absolute", top: 218, left: 80 }}><LcLabel at={from + 0.05} tone="green"> POUR COMMENCER </LcLabel></div>
+
+    <LCReveal at={from + 0.25} fromY={22} fromScale={0.98} style={{ position: "absolute", top: 290, left: 70, width: 940 }}>
+      <div style={{ boxSizing: "border-box", borderRadius: 30, background: "linear-gradient(145deg, #06060F, #0E1119)", boxShadow: "0 32px 72px rgba(6,6,15,0.22)", padding: "22px 32px", color: LC.white, display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+        <div>
+          <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: "0.18em", color: "rgba(255,255,255,0.5)" }}> OBJECTIF </div>
+          <div style={{ marginTop: 4, display: "flex", alignItems: "baseline", gap: 10 }}>
+            <LCCounter at={from + 0.4} duration={1.0} to={5000} style={{ fontSize: 62, fontWeight: 800, lineHeight: 0.9, letterSpacing: "-0.05em", color: LC.white }} />
+            <span style={{ fontSize: 24, fontWeight: 800, color: LC.green }}> FCFA / JOUR </span>
+          </div>
+        </div>
+        <IconCash size={40} color={LC.green} />
+      </div>
+    </LCReveal>
+
+    <div style={{ position: "absolute", top: 460, left: 78, width: 930 }}>
+      <LCMask at={from + 2.55}><div style={{ fontSize: 68, fontWeight: 800, lineHeight: 0.96, letterSpacing: "-0.05em", color: LC.ink }}> GOOGLE </div></LCMask>
+      <LCMask at={from + 2.65}><div style={{ marginTop: 4, display: "inline-block", background: LC.green, color: LC.ink, borderRadius: 20, padding: "2px 18px 9px", fontSize: 56, fontWeight: 800, lineHeight: 0.96, letterSpacing: "-0.04em", boxShadow: "0 20px 44px rgba(92,200,100,0.22)" }}> TAPE LEVELCASH </div></LCMask>
     </div>
 
-    <div style={{ position: "absolute", top: 530, left: 70, width: 940, display: "flex", flexDirection: "column", gap: 12 }}>
-      <Step at={from + 1.9} index="01" label="VA SUR GOOGLE" icon={<IconPhone size={26} color={LC.ink} />} active />
-      <Step at={from + 4.2} index="02" label="CLIQUE LE PREMIER LIEN" icon={<IconArrowRight size={26} color={LC.green} />} />
-      <Step at={from + 5.6} index="03" label="CRÉE TON COMPTE" icon={<IconCheck size={26} color={LC.green} />} />
-    </div>
+    <LCReveal at={from + 4.75} fromX={40} fromY={10} fromScale={0.98} style={{ position: "absolute", top: 670, left: 70, width: 940 }}>
+      <div style={{ display: "flex", alignItems: "center", gap: 16, borderRadius: 24, background: LC.greenSoft, border: "1.5px solid rgba(92,200,100,0.66)", boxShadow: "0 22px 50px rgba(92,200,100,0.16)", padding: "18px 24px" }}>
+        <div style={{ width: 54, height: 54, borderRadius: 15, background: LC.green, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}><IconArrowRight size={28} color={LC.ink} /></div>
+        <div style={{ flex: 1 }}>
+          <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: "0.16em", color: LC.greenDark }}> PUIS </div>
+          <div style={{ marginTop: 2, fontSize: 30, fontWeight: 800, letterSpacing: "-0.03em", color: LC.ink }}> Clique sur le premier lien </div>
+        </div>
+        <IconCheck size={26} color={LC.greenDark} />
+      </div>
+    </LCReveal>
 
-    <LCReveal at={from + 0.9} fromY={16} fromScale={0.98} style={{ position: "absolute", top: 875, left: 78 }}>
+    <LCReveal at={from + 2.7} fromY={16} fromScale={0.98} style={{ position: "absolute", top: 810, left: 78 }}>
       <div style={{ display: "flex", alignItems: "center", gap: 10, fontSize: 26, fontWeight: 600, color: LC.muted }}>
-        <IconSearch size={26} color={LC.greenDark} /> C&apos;est très simple.
+        <IconSearch size={26} color={LC.greenDark} /> Rend-toi sur Google.
       </div>
     </LCReveal>
   </AbsoluteFill>
