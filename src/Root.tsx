@@ -74,6 +74,16 @@ import { LevelCashVoix36Video } from "./levelcash/voix36/Video";
 import { LC36_DURATION, LC36_FPS } from "./levelcash/voix36/timing";
 import { LevelCashVoix37Video } from "./levelcash/voix37/Video";
 import { LC37_DURATION, LC37_FPS } from "./levelcash/voix37/timing";
+import { LevelCashVoix38Video } from "./levelcash/voix38/Video";
+import { LC38_DURATION, LC38_FPS } from "./levelcash/voix38/timing";
+import { LevelCashVoix39Video } from "./levelcash/voix39/Video";
+import { LC39_DURATION, LC39_FPS } from "./levelcash/voix39/timing";
+import { LevelCashVoix40Video } from "./levelcash/voix40/Video";
+import { LC40_DURATION, LC40_FPS } from "./levelcash/voix40/timing";
+import { LevelCashVoix41Video } from "./levelcash/voix41/Video";
+import { LC41_DURATION, LC41_FPS } from "./levelcash/voix41/timing";
+import { LevelCashVoix42Video } from "./levelcash/voix42/Video";
+import { LC42_DURATION, LC42_FPS } from "./levelcash/voix42/timing";
 
 export const Root: React.FC = () => (
   <>
@@ -370,6 +380,46 @@ export const Root: React.FC = () => (
       component={LevelCashVoix37Video}
       durationInFrames={LC37_DURATION}
       fps={LC37_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="LevelCashVoix38"
+      component={LevelCashVoix38Video}
+      durationInFrames={LC38_DURATION}
+      fps={LC38_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="LevelCashVoix39"
+      component={LevelCashVoix39Video}
+      durationInFrames={LC39_DURATION}
+      fps={LC39_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="LevelCashVoix40"
+      component={LevelCashVoix40Video}
+      durationInFrames={LC40_DURATION}
+      fps={LC40_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="LevelCashVoix41"
+      component={LevelCashVoix41Video}
+      durationInFrames={LC41_DURATION}
+      fps={LC41_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="LevelCashVoix42"
+      component={LevelCashVoix42Video}
+      durationInFrames={LC42_DURATION}
+      fps={LC42_FPS}
       width={1080}
       height={1920}
     />
