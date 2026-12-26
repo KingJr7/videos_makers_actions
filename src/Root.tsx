@@ -72,9 +72,13 @@ import { LevelCashVoix35Video } from "./levelcash/voix35/Video";
 import { LC35_DURATION, LC35_FPS } from "./levelcash/voix35/timing";
 import { LevelCashVoix36Video } from "./levelcash/voix36/Video";
 import { LC36_DURATION, LC36_FPS } from "./levelcash/voix36/timing";
+import { LevelCashVoix37Video } from "./levelcash/voix37/Video";
+import { LC37_DURATION, LC37_FPS } from "./levelcash/voix37/timing";
+import { Test3D } from "./levelcash/story3d/Test3D";
 
 export const Root: React.FC = () => (
   <>
+    <Composition id="Test3D" component={Test3D} durationInFrames={60} fps={30} width={1080} height={1920} />
     <Composition
       id="TikTok"
       component={TikTokVideo}
@@ -360,6 +364,14 @@ export const Root: React.FC = () => (
       component={LevelCashVoix36Video}
       durationInFrames={LC36_DURATION}
       fps={LC36_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="LevelCashVoix37"
+      component={LevelCashVoix37Video}
+      durationInFrames={LC37_DURATION}
+      fps={LC37_FPS}
       width={1080}
       height={1920}
     />
