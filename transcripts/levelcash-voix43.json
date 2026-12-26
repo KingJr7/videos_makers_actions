@@ -1,0 +1,647 @@
+{
+  "id": "6252469d-cdcf-482e-a300-3db4110ef8dd",
+  "language_model": "assemblyai_default",
+  "acoustic_model": "assemblyai_default",
+  "language_code": "fr",
+  "speech_understanding": null,
+  "translated_texts": null,
+  "status": "completed",
+  "audio_url": "https://cdn.assemblyai.com/upload/3b18a7c308abcd1db12889d89cbe28132de5261a70f2573b9fe8e0d3bf44afd2/b39a0940-baab-49f5-85fb-703518175be7",
+  "text": "Des business qui rapportent beaucoup d'argent, partie 1. Rends-toi sur Google et tape LevelCash, puis clique sur le premier lien. Tu tomberas sur une plateforme de marketing digital qui te permet de gagner jusqu'à 5000 par jour depuis ton téléphone, depuis ton réseau WhatsApp, sans boutique et sans produit, avec seulement 2000 d'investissement. Et tu peux le faire tous les jours pour avoir de l'argent de côté. Dis-moi en commentaire si tu es intéressé et quel sera notre prochain business.",
+  "words": [
+    {
+      "text": "Des",
+      "start": 96,
+      "end": 224,
+      "confidence": 0.96505016,
+      "speaker": null
+    },
+    {
+      "text": "business",
+      "start": 224,
+      "end": 737,
+      "confidence": 0.9987607,
+      "speaker": null
+    },
+    {
+      "text": "qui",
+      "start": 737,
+      "end": 849,
+      "confidence": 0.9996145,
+      "speaker": null
+    },
+    {
+      "text": "rapportent",
+      "start": 849,
+      "end": 1378,
+      "confidence": 0.99964184,
+      "speaker": null
+    },
+    {
+      "text": "beaucoup",
+      "start": 1378,
+      "end": 1699,
+      "confidence": 0.9997353,
+      "speaker": null
+    },
+    {
+      "text": "d'argent,",
+      "start": 1699,
+      "end": 2148,
+      "confidence": 0.98573744,
+      "speaker": null
+    },
+    {
+      "text": "partie",
+      "start": 2340,
+      "end": 2741,
+      "confidence": 0.9988945,
+      "speaker": null
+    },
+    {
+      "text": "1.",
+      "start": 2837,
+      "end": 2901,
+      "confidence": 0.83544487,
+      "speaker": null
+    },
+    {
+      "text": "Rends-toi",
+      "start": 3783,
+      "end": 4055,
+      "confidence": 0.999722,
+      "speaker": null
+    },
+    {
+      "text": "sur",
+      "start": 4055,
+      "end": 4216,
+      "confidence": 0.9999621,
+      "speaker": null
+    },
+    {
+      "text": "Google",
+      "start": 4232,
+      "end": 4648,
+      "confidence": 0.99974054,
+      "speaker": null
+    },
+    {
+      "text": "et",
+      "start": 4761,
+      "end": 4825,
+      "confidence": 0.9991171,
+      "speaker": null
+    },
+    {
+      "text": "tape",
+      "start": 4825,
+      "end": 5081,
+      "confidence": 0.9999175,
+      "speaker": null
+    },
+    {
+      "text": "LevelCash,",
+      "start": 5306,
+      "end": 5851,
+      "confidence": 0.917736,
+      "speaker": null
+    },
+    {
+      "text": "puis",
+      "start": 6107,
+      "end": 6428,
+      "confidence": 0.9998772,
+      "speaker": null
+    },
+    {
+      "text": "clique",
+      "start": 6428,
+      "end": 6668,
+      "confidence": 0.99984443,
+      "speaker": null
+    },
+    {
+      "text": "sur",
+      "start": 6668,
+      "end": 6812,
+      "confidence": 0.99985075,
+      "speaker": null
+    },
+    {
+      "text": "le",
+      "start": 6828,
+      "end": 6909,
+      "confidence": 0.99970585,
+      "speaker": null
+    },
+    {
+      "text": "premier",
+      "start": 6909,
+      "end": 7229,
+      "confidence": 0.9953689,
+      "speaker": null
+    },
+    {
+      "text": "lien.",
+      "start": 7229,
+      "end": 7357,
+      "confidence": 0.9996956,
+      "speaker": null
+    },
+    {
+      "text": "Tu",
+      "start": 7790,
+      "end": 7870,
+      "confidence": 0.9998965,
+      "speaker": null
+    },
+    {
+      "text": "tomberas",
+      "start": 7870,
+      "end": 8191,
+      "confidence": 0.9993548,
+      "speaker": null
+    },
+    {
+      "text": "sur",
+      "start": 8191,
+      "end": 8367,
+      "confidence": 0.99996686,
+      "speaker": null
+    },
+    {
+      "text": "une",
+      "start": 8367,
+      "end": 8415,
+      "confidence": 0.99983966,
+      "speaker": null
+    },
+    {
+      "text": "plateforme",
+      "start": 8512,
+      "end": 8912,
+      "confidence": 0.9999211,
+      "speaker": null
+    },
+    {
+      "text": "de",
+      "start": 8912,
+      "end": 9025,
+      "confidence": 0.9999521,
+      "speaker": null
+    },
+    {
+      "text": "marketing",
+      "start": 9025,
+      "end": 9538,
+      "confidence": 0.99971086,
+      "speaker": null
+    },
+    {
+      "text": "digital",
+      "start": 9554,
+      "end": 10115,
+      "confidence": 0.9996973,
+      "speaker": null
+    },
+    {
+      "text": "qui",
+      "start": 10115,
+      "end": 10195,
+      "confidence": 0.9995912,
+      "speaker": null
+    },
+    {
+      "text": "te",
+      "start": 10195,
+      "end": 10355,
+      "confidence": 0.9999057,
+      "speaker": null
+    },
+    {
+      "text": "permet",
+      "start": 10355,
+      "end": 10596,
+      "confidence": 0.9999459,
+      "speaker": null
+    },
+    {
+      "text": "de",
+      "start": 10596,
+      "end": 10756,
+      "confidence": 0.9999461,
+      "speaker": null
+    },
+    {
+      "text": "gagner",
+      "start": 10756,
+      "end": 10996,
+      "confidence": 0.9998482,
+      "speaker": null
+    },
+    {
+      "text": "jusqu'à",
+      "start": 10996,
+      "end": 11285,
+      "confidence": 0.9999355,
+      "speaker": null
+    },
+    {
+      "text": "5000",
+      "start": 11349,
+      "end": 11974,
+      "confidence": 0.85323,
+      "speaker": null
+    },
+    {
+      "text": "par",
+      "start": 12038,
+      "end": 12231,
+      "confidence": 0.92135626,
+      "speaker": null
+    },
+    {
+      "text": "jour",
+      "start": 12231,
+      "end": 12471,
+      "confidence": 0.99995613,
+      "speaker": null
+    },
+    {
+      "text": "depuis",
+      "start": 12519,
+      "end": 12840,
+      "confidence": 0.9957029,
+      "speaker": null
+    },
+    {
+      "text": "ton",
+      "start": 12840,
+      "end": 13000,
+      "confidence": 0.999824,
+      "speaker": null
+    },
+    {
+      "text": "téléphone,",
+      "start": 13000,
+      "end": 13529,
+      "confidence": 0.9954249,
+      "speaker": null
+    },
+    {
+      "text": "depuis",
+      "start": 13641,
+      "end": 13882,
+      "confidence": 0.999121,
+      "speaker": null
+    },
+    {
+      "text": "ton",
+      "start": 13882,
+      "end": 14074,
+      "confidence": 0.9999094,
+      "speaker": null
+    },
+    {
+      "text": "réseau",
+      "start": 14074,
+      "end": 14251,
+      "confidence": 0.9991373,
+      "speaker": null
+    },
+    {
+      "text": "WhatsApp,",
+      "start": 14251,
+      "end": 14860,
+      "confidence": 0.9990458,
+      "speaker": null
+    },
+    {
+      "text": "sans",
+      "start": 15405,
+      "end": 15645,
+      "confidence": 0.99600875,
+      "speaker": null
+    },
+    {
+      "text": "boutique",
+      "start": 15645,
+      "end": 16222,
+      "confidence": 0.99981815,
+      "speaker": null
+    },
+    {
+      "text": "et",
+      "start": 16222,
+      "end": 16286,
+      "confidence": 0.99864537,
+      "speaker": null
+    },
+    {
+      "text": "sans",
+      "start": 16367,
+      "end": 16607,
+      "confidence": 0.99992776,
+      "speaker": null
+    },
+    {
+      "text": "produit,",
+      "start": 16607,
+      "end": 16896,
+      "confidence": 0.96507317,
+      "speaker": null
+    },
+    {
+      "text": "avec",
+      "start": 17104,
+      "end": 17280,
+      "confidence": 0.9996088,
+      "speaker": null
+    },
+    {
+      "text": "seulement",
+      "start": 17328,
+      "end": 17761,
+      "confidence": 0.9999567,
+      "speaker": null
+    },
+    {
+      "text": "2000",
+      "start": 17809,
+      "end": 18146,
+      "confidence": 0.9455804,
+      "speaker": null
+    },
+    {
+      "text": "d'investissement.",
+      "start": 18210,
+      "end": 18739,
+      "confidence": 0.99488556,
+      "speaker": null
+    },
+    {
+      "text": "Et",
+      "start": 19108,
+      "end": 19124,
+      "confidence": 0.9996712,
+      "speaker": null
+    },
+    {
+      "text": "tu",
+      "start": 19124,
+      "end": 19252,
+      "confidence": 0.9998766,
+      "speaker": null
+    },
+    {
+      "text": "peux",
+      "start": 19252,
+      "end": 19364,
+      "confidence": 0.99986994,
+      "speaker": null
+    },
+    {
+      "text": "le",
+      "start": 19364,
+      "end": 19412,
+      "confidence": 0.999933,
+      "speaker": null
+    },
+    {
+      "text": "faire",
+      "start": 19412,
+      "end": 19781,
+      "confidence": 0.99997175,
+      "speaker": null
+    },
+    {
+      "text": "tous",
+      "start": 19813,
+      "end": 19941,
+      "confidence": 0.9998796,
+      "speaker": null
+    },
+    {
+      "text": "les",
+      "start": 19973,
+      "end": 20134,
+      "confidence": 0.99994457,
+      "speaker": null
+    },
+    {
+      "text": "jours",
+      "start": 20134,
+      "end": 20342,
+      "confidence": 0.99996746,
+      "speaker": null
+    },
+    {
+      "text": "pour",
+      "start": 20374,
+      "end": 20518,
+      "confidence": 0.9997445,
+      "speaker": null
+    },
+    {
+      "text": "avoir",
+      "start": 20551,
+      "end": 20759,
+      "confidence": 0.9998254,
+      "speaker": null
+    },
+    {
+      "text": "de",
+      "start": 20759,
+      "end": 20887,
+      "confidence": 0.9999199,
+      "speaker": null
+    },
+    {
+      "text": "l'argent",
+      "start": 20887,
+      "end": 21176,
+      "confidence": 0.99993575,
+      "speaker": null
+    },
+    {
+      "text": "de",
+      "start": 21176,
+      "end": 21256,
+      "confidence": 0.99963737,
+      "speaker": null
+    },
+    {
+      "text": "côté.",
+      "start": 21256,
+      "end": 21544,
+      "confidence": 0.9932459,
+      "speaker": null
+    },
+    {
+      "text": "Dis-moi",
+      "start": 21977,
+      "end": 22298,
+      "confidence": 0.9997885,
+      "speaker": null
+    },
+    {
+      "text": "en",
+      "start": 22314,
+      "end": 22378,
+      "confidence": 0.9997681,
+      "speaker": null
+    },
+    {
+      "text": "commentaire",
+      "start": 22378,
+      "end": 22811,
+      "confidence": 0.99820185,
+      "speaker": null
+    },
+    {
+      "text": "si",
+      "start": 22811,
+      "end": 22939,
+      "confidence": 0.99976116,
+      "speaker": null
+    },
+    {
+      "text": "tu",
+      "start": 22939,
+      "end": 23083,
+      "confidence": 0.99942756,
+      "speaker": null
+    },
+    {
+      "text": "es",
+      "start": 23115,
+      "end": 23180,
+      "confidence": 0.9997265,
+      "speaker": null
+    },
+    {
+      "text": "intéressé",
+      "start": 23196,
+      "end": 23692,
+      "confidence": 0.9997871,
+      "speaker": null
+    },
+    {
+      "text": "et",
+      "start": 23837,
+      "end": 23981,
+      "confidence": 0.9956657,
+      "speaker": null
+    },
+    {
+      "text": "quel",
+      "start": 23981,
+      "end": 24141,
+      "confidence": 0.9969926,
+      "speaker": null
+    },
+    {
+      "text": "sera",
+      "start": 24141,
+      "end": 24462,
+      "confidence": 0.9998474,
+      "speaker": null
+    },
+    {
+      "text": "notre",
+      "start": 24462,
+      "end": 24686,
+      "confidence": 0.9999423,
+      "speaker": null
+    },
+    {
+      "text": "prochain",
+      "start": 24783,
+      "end": 25071,
+      "confidence": 0.9999256,
+      "speaker": null
+    },
+    {
+      "text": "business.",
+      "start": 25071,
+      "end": 25568,
+      "confidence": 0.99395347,
+      "speaker": null
+    }
+  ],
+  "utterances": null,
+  "confidence": 0.99159193,
+  "audio_duration": 26,
+  "punctuate": true,
+  "format_text": true,
+  "webhook_url": null,
+  "webhook_status_code": null,
+  "webhook_auth": false,
+  "webhook_auth_header_name": null,
+  "speed_boost": false,
+  "auto_highlights_result": null,
+  "auto_highlights": false,
+  "audio_start_from": null,
+  "audio_end_at": null,
+  "word_boost": [],
+  "boost_param": null,
+  "prompt": null,
+  "keyterms_prompt": [],
+  "filter_profanity": false,
+  "redact_pii": false,
+  "redact_pii_audio": false,
+  "redact_pii_audio_quality": null,
+  "redact_pii_audio_options": null,
+  "redact_pii_policies": null,
+  "redact_pii_sub": null,
+  "redact_static_entities": null,
+  "speaker_labels": false,
+  "speaker_options": null,
+  "content_safety": false,
+  "iab_categories": false,
+  "content_safety_labels": {
+    "status": "unavailable",
+    "results": [],
+    "summary": {}
+  },
+  "iab_categories_result": {
+    "status": "unavailable",
+    "results": [],
+    "summary": {}
+  },
+  "language_detection": false,
+  "language_detection_options": null,
+  "language_detection_results": null,
+  "language_confidence_threshold": null,
+  "language_confidence": null,
+  "custom_spelling": null,
+  "throttled": false,
+  "auto_chapters": false,
+  "summarization": false,
+  "summary_type": null,
+  "summary_model": null,
+  "custom_topics": false,
+  "topics": [],
+  "speech_threshold": null,
+  "speech_model": null,
+  "speech_models": [
+    "assemblyai-stt-3-7"
+  ],
+  "speech_model_used": "assemblyai-stt-3-7",
+  "temperature": null,
+  "remove_audio_tags": "all",
+  "chapters": null,
+  "disfluencies": true,
+  "entity_detection": false,
+  "sentiment_analysis": false,
+  "sentiment_analysis_results": null,
+  "entities": null,
+  "speakers_expected": null,
+  "summary": null,
+  "custom_topics_results": null,
+  "is_deleted": null,
+  "multichannel": null,
+  "project_id": 1914021,
+  "token_id": 1943551
+}
