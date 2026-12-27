@@ -349,9 +349,12 @@ rm -rf out/test-* /tmp/qa_*.png out/*.zip
 | voix33 | 43.3s | 1298 | 8 | Étudiants : missions, affiliation WhatsApp et retraits Mobile Money |
 | voix34 | 48.8s | 1464 | 9 | Location de parasols aux vendeurs + LevelCash |
 | voix35 | 41.7s | 1250 | 7 | 3 freins aux revenus du téléphone → capital, WhatsApp et LevelCash |
+| voix45 | 59.0s | 1769 | 11 | Partie 4 des business ennuyeux : location de thermos & balances + LevelCash |
+| voix46 | 55.8s | 1675 | 11 | Partie 4 : location de machines à coudre & défroissage vapeur + LevelCash |
+| voix47 | 56.5s | 1694 | 11 | Partie 4 : glaçons & batteries externes + LevelCash |
 
 **Correctifs 2026-12-22** : `voix14` (audio `voix14_norm.wav` re-normalisé depuis `voix14.mp3`, `LC14_DURATION` 1511 → 1153) et `voix15` (`voix15.pages.json` régénéré depuis son transcript). Toolkit `scripts/` ajouté.
 
 ---
 
-*Document généré le 2026-12-14, mis à jour le 2026-12-23. À mettre à jour à chaque évolution du pipeline.*
+*Document généré le 2026-12-14, mis à jour le 2026-12-27. À mettre à jour à chaque évolution du pipeline.*
