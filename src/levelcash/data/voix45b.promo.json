@@ -1,0 +1,278 @@
+{
+  "slug": "voix45b",
+  "audio": "levelcash/voix45b_norm.wav",
+  "duration": 1839,
+  "fps": 30,
+  "sfx": [
+    {
+      "at": 0.05,
+      "src": "sfx/swoosh.mp3",
+      "volume": 0.14
+    },
+    {
+      "at": 0.2,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 0.75,
+      "src": "sfx/riser-sweep-001.mp3",
+      "volume": 0.08
+    },
+    {
+      "at": 0.8,
+      "src": "sfx/pop.mp3",
+      "volume": 0.13
+    },
+    {
+      "at": 3.7,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 5.4,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 6.7,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 6.85,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 9.05,
+      "src": "sfx/riser-sweep-001.mp3",
+      "volume": 0.08
+    },
+    {
+      "at": 9.1,
+      "src": "sfx/pop.mp3",
+      "volume": 0.14
+    },
+    {
+      "at": 10.3,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 12.2,
+      "src": "sfx/pop.mp3",
+      "volume": 0.11
+    },
+    {
+      "at": 13.1,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 14.0,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 14.6,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 15.0,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 15.7,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 17.4,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 19.4,
+      "src": "sfx/pop.mp3",
+      "volume": 0.11
+    },
+    {
+      "at": 22.6,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 22.8,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 23.0,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 23.7,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 24.7,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 25.85,
+      "src": "sfx/pop.mp3",
+      "volume": 0.11
+    },
+    {
+      "at": 28.1,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 29.2,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 30.0,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 30.7,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 31.4,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 35.0,
+      "src": "sfx/pop.mp3",
+      "volume": 0.11
+    },
+    {
+      "at": 38.7,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 38.9,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 40.6,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 41.6,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 42.4,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 43.5,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 43.7,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 46.35,
+      "src": "sfx/riser-sweep-001.mp3",
+      "volume": 0.08
+    },
+    {
+      "at": 46.5,
+      "src": "sfx/pop.mp3",
+      "volume": 0.14
+    },
+    {
+      "at": 47.5,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 47.8,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 51.1,
+      "src": "sfx/pop.mp3",
+      "volume": 0.11
+    },
+    {
+      "at": 52.7,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 52.9,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 53.4,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 53.6,
+      "src": "sfx/pop.mp3",
+      "volume": 0.11
+    },
+    {
+      "at": 55.25,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 56.65,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 58.55,
+      "src": "sfx/swoosh_transition.mp3",
+      "volume": 0.16
+    },
+    {
+      "at": 58.75,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 59.0,
+      "src": "sfx/pop.mp3",
+      "volume": 0.12
+    },
+    {
+      "at": 59.5,
+      "src": "sfx/pop.mp3",
+      "volume": 0.11
+    },
+    {
+      "at": 59.9,
+      "src": "sfx/pop.mp3",
+      "volume": 0.11
+    }
+  ]
+}
