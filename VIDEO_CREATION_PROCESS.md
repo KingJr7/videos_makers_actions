@@ -352,6 +352,9 @@ rm -rf out/test-* /tmp/qa_*.png out/*.zip
 | voix45 | 59.0s | 1769 | 11 | Partie 4 des business ennuyeux : location de thermos & balances + LevelCash |
 | voix46 | 55.8s | 1675 | 11 | Partie 4 : location de machines à coudre & défroissage vapeur + LevelCash |
 | voix47 | 56.5s | 1694 | 11 | Partie 4 : glaçons & batteries externes + LevelCash |
+| voix48 | 64.6s | 1937 | 11 | Partie 4 : location de friteuses/réchauds & barbe à papa + LevelCash |
+| voix49 | 61.2s | 1836 | 11 | Partie 4 : lavage de tapis/matelas & motos à domicile + LevelCash |
+| voix50 | 63.7s | 1910 | 11 | Partie 4 : collecte de bouteilles vides & location de ventilateurs rechargeables + LevelCash |
 
 **Correctifs 2026-12-22** : `voix14` (audio `voix14_norm.wav` re-normalisé depuis `voix14.mp3`, `LC14_DURATION` 1511 → 1153) et `voix15` (`voix15.pages.json` régénéré depuis son transcript). Toolkit `scripts/` ajouté.
 
