@@ -98,6 +98,12 @@ import { LevelCashVoix45BVideo } from "./levelcash/voix45b/Video";
 import { LC45B_DURATION, LC45B_FPS } from "./levelcash/voix45b/timing";
 import { LevelCashVoix66Video } from "./levelcash/voix66/Video";
 import { LC66_DURATION, LC66_FPS } from "./levelcash/voix66/timing";
+import { LevelCashVoix48Video } from "./levelcash/voix48/Video";
+import { LC48_DURATION, LC48_FPS } from "./levelcash/voix48/timing";
+import { LevelCashVoix49Video } from "./levelcash/voix49/Video";
+import { LC49_DURATION, LC49_FPS } from "./levelcash/voix49/timing";
+import { LevelCashVoix50Video } from "./levelcash/voix50/Video";
+import { LC50_DURATION, LC50_FPS } from "./levelcash/voix50/timing";
 
 export const Root: React.FC = () => (
   <>
@@ -490,6 +496,30 @@ export const Root: React.FC = () => (
       component={LevelCashVoix66Video}
       durationInFrames={LC66_DURATION}
       fps={LC66_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="LevelCashVoix48"
+      component={LevelCashVoix48Video}
+      durationInFrames={LC48_DURATION}
+      fps={LC48_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="LevelCashVoix49"
+      component={LevelCashVoix49Video}
+      durationInFrames={LC49_DURATION}
+      fps={LC49_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="LevelCashVoix50"
+      component={LevelCashVoix50Video}
+      durationInFrames={LC50_DURATION}
+      fps={LC50_FPS}
       width={1080}
       height={1920}
     />

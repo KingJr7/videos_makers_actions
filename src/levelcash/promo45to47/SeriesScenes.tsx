@@ -18,7 +18,7 @@ import {
 } from "../components/Icons";
 import { LcLabel } from "../components/Ui";
 
-export type SeriesSlug = "voix45" | "voix46" | "voix47";
+export type SeriesSlug = "voix45" | "voix46" | "voix47" | "voix48" | "voix49" | "voix50";
 type ThreeLines = readonly [string, string, string];
 export type SeriesCopy = {
   hook: ThreeLines;
@@ -35,6 +35,7 @@ export type SeriesCopy = {
   capitalAt: number;
   levelRows: readonly [number, number, number];
   gainAt: number;
+  howToRows: readonly [number, number];
 };
 
 type SceneProps = { from: number; slug: SeriesSlug };
@@ -100,6 +101,7 @@ const SERIES = {
     capitalAt: 2.75,
     levelRows: [5.05, 7.2, 12.25],
     gainAt: 10.5,
+    howToRows: [0.65, 2.3],
   },
   voix46: {
     hook: ["2 BUSINESS OUBLIÉS", "ET LE 3E AVEC TON TÉLÉPHONE", "À TESTER PRÈS DE CHEZ TOI"],
@@ -116,6 +118,7 @@ const SERIES = {
     capitalAt: 2.7,
     levelRows: [5.0, 8.2, 11.7],
     gainAt: 10.5,
+    howToRows: [0.3, 2.35],
   },
   voix47: {
     hook: ["3 IDÉES SURPRENANTES", "À TESTER DANS TON QUARTIER", "LA DERNIÈRE AVEC TON TÉLÉPHONE"],
@@ -132,8 +135,80 @@ const SERIES = {
     capitalAt: 2.55,
     levelRows: [4.5, 6.6, 10.4],
     gainAt: 9.25,
+    howToRows: [0.3, 2.35],
+  },
+  voix48: {
+    hook: ["3 BUSINESS ENNUYEUX", "UTILES POUR LE QUARTIER", "LE 3E DEPUIS TON TÉLÉPHONE"],
+    firstIntro: ["LOCATION DE", "FRITEUSES & RÉCHAUDS", "POUR VENDEURS ET ÉVÉNEMENTS"],
+    firstDetail: ["BEIGNETS · BROCHETTES", "PETITS PLATS À SERVIR", "ÉQUIPEMENT PONCTUEL"],
+    firstSolution: ["UNE FRITEUSE", "UN RÉCHAUD ENTRETENU", "À PROPOSER AUTOUR DE TOI"],
+    secondIntro: ["LOCATION DE", "BARBE À PAPA", "MACHINE POUR ANNIVERSAIRES ET FÊTES"],
+    secondDetail: ["ANNIVERSAIRES", "FÊTES D'ÉCOLE", "UNE MACHINE QUI ATTIRE DU MONDE"],
+    secondSolution: ["UNE SEULE MACHINE", "SUCRE & BÂTONNETS", "TU FIXES TON TARIF LOCAL"],
+    firstDetailSub: "Un équipement ponctuel pour une fête ou un événement.",
+    secondDetailSub: "Pour les anniversaires, les écoles et les fêtes de quartier.",
+    finalQuestion: "FRITEUSE, BARBE À PAPA OU LEVELCASH ?",
+    answer: "LEVELCASH",
+    capitalAt: 3.0,
+    levelRows: [5.8, 7.7, 13.75],
+    gainAt: 11.15,
+    howToRows: [0.85, 2.55],
+  },
+  voix49: {
+    hook: ["2 SERVICES OUBLIÉS", "LE 3E AVEC TON TÉLÉPHONE", "À TESTER PRÈS DE CHEZ TOI"],
+    firstIntro: ["LAVAGE DE", "TAPIS & MATELAS", "RÉCUPÉRATION PUIS LIVRAISON"],
+    firstDetail: ["TAPIS OU MATELAS", "SOUVENT TACHÉS", "PERSONNE NE SAIT OÙ LES LAVER"],
+    firstSolution: ["TU LES RÉCUPÈRES", "TU LES LAVES", "TU SÈCHES PUIS TU LIVRES PROPRE"],
+    secondIntro: ["LAVAGE DE", "MOTOS À DOMICILE", "TU VIENS AVEC TON MATÉRIEL"],
+    secondDetail: ["LIVREURS · CLIENTS", "PAS TOUJOURS LE TEMPS", "TU VIENS AVEC TON MATÉRIEL"],
+    secondSolution: ["TU TE DÉPLACES", "SEAU, BROSSE, SAVON", "TU FIXES TON TARIF LOCAL"],
+    firstDetailSub: "Un service que beaucoup de familles cherchent autour d'elles.",
+    secondDetailSub: "Seau, brosse et savon : tu fixes ton tarif localement.",
+    finalQuestion: "LEQUEL TU TESTERAIS ?",
+    answer: "LE LAVAGE DE TAPIS",
+    capitalAt: 3.28,
+    levelRows: [5.35, 7.45, 13.1],
+    gainAt: 10.85,
+    howToRows: [1.0, 2.3],
+  },
+  voix50: {
+    hook: ["3 IDÉES INATTENDUES", "À ESSAYER AUTOUR DE TOI", "LA DERNIÈRE DEPUIS TON TÉLÉPHONE"],
+    firstIntro: ["COLLECTE DE", "BOUTEILLES VIDES", "TRIER PUIS REVENDRE AUX RECYCLEURS"],
+    firstDetail: ["BOUTIQUES · MAISONS", "BOUTEILLES USAGÉES", "RECYCLEURS PRÈS DE CHEZ TOI"],
+    firstSolution: ["QUELQUES SACS", "UN PETIT STOCKAGE", "TRIER PUIS REVENDRE"],
+    secondIntro: ["LOCATION DE", "VENTILATEURS", "RECHARGEABLES POUR LES COUPURES"],
+    secondDetail: ["FORTES CHALEURS", "COUPURES DE COURANT", "VENDEURS · ÉTUDIANTS · ÉVÉNEMENTS"],
+    secondSolution: ["DEUX OU TROIS", "APPAREILS CHARGÉS", "LOUER À LA JOURNÉE · CONDITIONS CLAIRES"],
+    firstDetailSub: "Commence petit et vérifie que des recycleurs en achètent.",
+    secondDetailSub: "Deux ou trois appareils chargés pour commencer.",
+    finalQuestion: "LAQUELLE EST LA PLUS SIMPLE ?",
+    answer: "LES BOUTEILLES",
+    capitalAt: 2.6,
+    levelRows: [4.7, 6.55, 11.1],
+    gainAt: 8.85,
+    howToRows: [0.95, 2.65],
   },
 } as const satisfies Record<SeriesSlug, SeriesCopy>;
+
+type IconComponent = React.ComponentType<{ size?: number; color?: string }>;
+
+const INTRO_ICONS: Record<SeriesSlug, readonly [IconComponent, IconComponent]> = {
+  voix45: [IconWallet, IconCash],
+  voix46: [IconTools, IconSpark],
+  voix47: [IconCash, IconBattery],
+  voix48: [IconTools, IconSpark],
+  voix49: [IconSpark, IconTools],
+  voix50: [IconSpark, IconBattery],
+};
+
+const DETAIL_ICONS: Record<SeriesSlug, readonly [IconComponent, IconComponent]> = {
+  voix45: [IconWallet, IconCash],
+  voix46: [IconTools, IconSpark],
+  voix47: [IconSpark, IconBattery],
+  voix48: [IconTools, IconSpark],
+  voix49: [IconSpark, IconTools],
+  voix50: [IconSpark, IconBattery],
+};
 
 const Watermark: React.FC<{ children: React.ReactNode; size?: number }> = ({ children, size = 260 }) => (
   <div
@@ -223,11 +298,8 @@ const businessHeading = (
 export const SeriesBusinessIntro: React.FC<SceneProps & { which: "firstIntro" | "secondIntro" }> = ({ from, slug, which }) => {
   const [line1, line2, line3] = businessHeading(slug, which);
   const index = which === "firstIntro" ? "01" : "02";
-  const icon = slug === "voix45"
-    ? (which === "firstIntro" ? <IconWallet size={30} color={LC.greenDark} /> : <IconCash size={30} color={LC.greenDark} />)
-    : slug === "voix46"
-      ? (which === "firstIntro" ? <IconTools size={30} color={LC.greenDark} /> : <IconSpark size={30} color={LC.greenDark} />)
-      : (which === "firstIntro" ? <IconCash size={30} color={LC.greenDark} /> : <IconBattery size={30} color={LC.greenDark} />);
+  const IntroIcon = INTRO_ICONS[slug][which === "firstIntro" ? 0 : 1];
+  const icon = <IntroIcon size={30} color={LC.greenDark} />;
   return (
     <AbsoluteFill style={{ fontFamily: LC_FONT }}>
       <Watermark>{index}</Watermark>
@@ -252,17 +324,8 @@ export const SeriesBusinessIntro: React.FC<SceneProps & { which: "firstIntro" | 
 export const SeriesBusinessDetail: React.FC<SceneProps & { which: "firstDetail" | "secondDetail" }> = ({ from, slug, which }) => {
   const [line1, line2, line3] = businessHeading(slug, which);
   const index = which === "firstDetail" ? "01" : "02";
-  const detailIcon = slug === "voix45" && which === "firstDetail"
-    ? <IconWallet size={26} color={LC.greenDark} />
-    : slug === "voix45"
-      ? <IconCash size={26} color={LC.greenDark} />
-      : slug === "voix46" && which === "firstDetail"
-        ? <IconTools size={26} color={LC.greenDark} />
-        : slug === "voix46"
-          ? <IconSpark size={26} color={LC.greenDark} />
-          : slug === "voix47" && which === "secondDetail"
-            ? <IconBattery size={26} color={LC.greenDark} />
-            : <IconSpark size={26} color={LC.greenDark} />;
+  const DetailIcon = DETAIL_ICONS[slug][which === "firstDetail" ? 0 : 1];
+  const detailIcon = <DetailIcon size={26} color={LC.greenDark} />;
   const detailSub = which === "firstDetail" ? SERIES[slug].firstDetailSub : SERIES[slug].secondDetailSub;
   return (
     <AbsoluteFill style={{ fontFamily: LC_FONT }}>
@@ -360,8 +423,7 @@ export const SeriesLevelCash: React.FC<SceneProps> = ({ from, slug }) => {
 };
 
 export const SeriesHowTo: React.FC<SceneProps> = ({ from, slug }) => {
-  const firstAt = slug === "voix45" ? 0.65 : 0.3;
-  const secondAt = slug === "voix45" ? 2.3 : 2.35;
+  const [firstAt, secondAt] = SERIES[slug].howToRows;
   return (
     <AbsoluteFill style={{ fontFamily: LC_FONT }}>
       <Watermark>GO</Watermark>
@@ -384,7 +446,14 @@ export const SeriesFinal: React.FC<SceneProps> = ({ from, slug }) => {
   const t = frame / fps - from;
   const answer = SERIES[slug].answer;
   const typed = Math.max(0, Math.min(answer.length, Math.floor((t - 0.45) * 17)));
-  const question = slug === "voix45" ? "THERMOS, BALANCE OU LEVELCASH ?" : slug === "voix46" ? "LEQUEL TU TESTERAIS ?" : "QUELLE IDÉE TE TENTE ?";
+  const question =
+    slug === "voix45"
+      ? "THERMOS, BALANCE OU LEVELCASH ?"
+      : slug === "voix46"
+        ? "LEQUEL TU TESTERAIS ?"
+        : slug === "voix47"
+          ? "QUELLE IDÉE TE TENTE ?"
+          : SERIES[slug].finalQuestion;
 
   return (
     <AbsoluteFill style={{ fontFamily: LC_FONT }}>
