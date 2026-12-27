@@ -1,0 +1,161 @@
+import React from "react";
+import {
+  AbsoluteFill,
+  Audio,
+  interpolate,
+  spring,
+  staticFile,
+  useCurrentFrame,
+  useVideoConfig,
+} from "remotion";
+import { LC } from "../theme";
+import { LcBg } from "../components/LcBg";
+import { LcCaptions, LcCaptionPage } from "../components/LcCaptions";
+import { LcChrome } from "../components/LcChrome";
+import { LcSfx } from "../components/LcSfx";
+import {
+  SeriesBusinessDetail,
+  SeriesBusinessIntro,
+  SeriesBusinessSolution,
+  type SeriesCopy,
+  SeriesFinal,
+  SeriesHook,
+  SeriesHowTo,
+  SeriesLevelCash,
+  type SeriesSlug,
+  SeriesSubscribe,
+} from "./SeriesScenes";
+
+export type SeriesPromoConfig = {
+  slug: SeriesSlug;
+  audio: string;
+  duration: number;
+  fps: number;
+  sfx: { at: number; src: string; volume?: number }[];
+};
+
+type SceneKey =
+  | "hook"
+  | "subscribe"
+  | "firstIntro"
+  | "firstDetail"
+  | "firstSolution"
+  | "secondIntro"
+  | "secondDetail"
+  | "secondSolution"
+  | "levelCash"
+  | "howTo"
+  | "final";
+
+type SceneRange = { from: number; to: number };
+type SceneMap = Record<SceneKey, SceneRange>;
+
+const SCENES: Record<SeriesSlug, SceneMap> = {
+  voix45: {
+    hook: { from: 0, to: 6.15 },
+    subscribe: { from: 6.15, to: 10.7 },
+    firstIntro: { from: 10.7, to: 15.35 },
+    firstDetail: { from: 15.35, to: 21.3 },
+    firstSolution: { from: 21.3, to: 25.85 },
+    secondIntro: { from: 25.85, to: 29.35 },
+    secondDetail: { from: 29.35, to: 34.15 },
+    secondSolution: { from: 34.15, to: 37.15 },
+    levelCash: { from: 37.15, to: 51.4 },
+    howTo: { from: 51.4, to: 55.3 },
+    final: { from: 55.3, to: 58.96 },
+  },
+  voix46: {
+    hook: { from: 0, to: 5.55 },
+    subscribe: { from: 5.55, to: 9.85 },
+    firstIntro: { from: 9.85, to: 13.5 },
+    firstDetail: { from: 13.5, to: 18.35 },
+    firstSolution: { from: 18.35, to: 22.65 },
+    secondIntro: { from: 22.65, to: 26.5 },
+    secondDetail: { from: 26.5, to: 31.55 },
+    secondSolution: { from: 31.55, to: 36.55 },
+    levelCash: { from: 36.55, to: 49.9 },
+    howTo: { from: 49.9, to: 53.65 },
+    final: { from: 53.65, to: 55.84 },
+  },
+  voix47: {
+    hook: { from: 0, to: 5.75 },
+    subscribe: { from: 5.75, to: 10.55 },
+    firstIntro: { from: 10.55, to: 13.55 },
+    firstDetail: { from: 13.55, to: 19.15 },
+    firstSolution: { from: 19.15, to: 22.95 },
+    secondIntro: { from: 22.95, to: 26.25 },
+    secondDetail: { from: 26.25, to: 31.4 },
+    secondSolution: { from: 31.4, to: 37.55 },
+    levelCash: { from: 37.55, to: 49.65 },
+    howTo: { from: 49.65, to: 53.75 },
+    final: { from: 53.75, to: 56.48 },
+  },
+};
+
+const getScene = (t: number, slug: SeriesSlug): { node: React.ReactNode; bounds: SceneRange } => {
+  const s = SCENES[slug];
+  const ordered: Array<{ key: SceneKey; node: React.ReactNode }> = [
+    { key: "hook", node: <SeriesHook from={s.hook.from} slug={slug} /> },
+    { key: "subscribe", node: <SeriesSubscribe from={s.subscribe.from} slug={slug} /> },
+    { key: "firstIntro", node: <SeriesBusinessIntro from={s.firstIntro.from} slug={slug} which="firstIntro" /> },
+    { key: "firstDetail", node: <SeriesBusinessDetail from={s.firstDetail.from} slug={slug} which="firstDetail" /> },
+    { key: "firstSolution", node: <SeriesBusinessSolution from={s.firstSolution.from} slug={slug} which="firstSolution" /> },
+    { key: "secondIntro", node: <SeriesBusinessIntro from={s.secondIntro.from} slug={slug} which="secondIntro" /> },
+    { key: "secondDetail", node: <SeriesBusinessDetail from={s.secondDetail.from} slug={slug} which="secondDetail" /> },
+    { key: "secondSolution", node: <SeriesBusinessSolution from={s.secondSolution.from} slug={slug} which="secondSolution" /> },
+    { key: "levelCash", node: <SeriesLevelCash from={s.levelCash.from} slug={slug} /> },
+    { key: "howTo", node: <SeriesHowTo from={s.howTo.from} slug={slug} /> },
+    { key: "final", node: <SeriesFinal from={s.final.from} slug={slug} /> },
+  ];
+  for (const item of ordered) {
+    if (t < s[item.key].to) return { node: item.node, bounds: s[item.key] };
+  }
+  return { node: ordered[ordered.length - 1].node, bounds: s.final };
+};
+
+const SceneGate: React.FC<{ fromFrame: number; children: React.ReactNode }> = ({
+  fromFrame,
+  children,
+}) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const enter = spring({
+    frame: frame - fromFrame,
+    fps,
+    config: { damping: 26, stiffness: 150, mass: 0.7 },
+    durationInFrames: 16,
+  });
+  return <AbsoluteFill style={{ opacity: enter, transform: `scale(${1.018 - 0.018 * enter})` }}>{children}</AbsoluteFill>;
+};
+
+export const PromoDirectSeries: React.FC<{
+  config: SeriesPromoConfig;
+  pages: LcCaptionPage[];
+}> = ({ config, pages }) => {
+  const frame = useCurrentFrame();
+  const t = frame / config.fps;
+  const { node: scene, bounds } = getScene(t, config.slug);
+
+  return (
+    <AbsoluteFill style={{ backgroundColor: LC.bg }}>
+      <LcBg />
+      <SceneGate fromFrame={Math.round(bounds.from * config.fps)}>{scene}</SceneGate>
+      <LcCaptions pages={pages} />
+      <LcChrome duration={config.duration} />
+      <LcSfx cues={config.sfx} fps={config.fps} />
+      <Audio src={staticFile(config.audio)} volume={1} />
+      <Audio
+        loop
+        src={staticFile("sfx/bg_music.mp3")}
+        volume={(f) =>
+          interpolate(
+            f,
+            [0, 45, config.duration - 90, config.duration],
+            [0, 0.075, 0.075, 0],
+            { extrapolateLeft: "clamp", extrapolateRight: "clamp" },
+          )
+        }
+      />
+    </AbsoluteFill>
+  );
+};
