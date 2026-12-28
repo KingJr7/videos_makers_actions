@@ -9,16 +9,18 @@ import {
   IconCash,
   IconCheck,
   IconComment,
+  IconMonitor,
   IconPhone,
   IconSend,
   IconSpark,
   IconTools,
+  IconVideo,
   IconWallet,
   LevelMark,
 } from "../components/Icons";
 import { LcLabel } from "../components/Ui";
 
-export type SeriesSlug = "voix45" | "voix46" | "voix47" | "voix48" | "voix49" | "voix50";
+export type SeriesSlug = "voix45" | "voix46" | "voix47" | "voix48" | "voix49" | "voix50" | "voix51";
 type ThreeLines = readonly [string, string, string];
 export type SeriesCopy = {
   hook: ThreeLines;
@@ -188,6 +190,23 @@ const SERIES = {
     gainAt: 8.85,
     howToRows: [0.95, 2.65],
   },
+  voix51: {
+    hook: ["3 BUSINESS ENNUYEUX", "À TESTER DANS TON QUARTIER", "LE 3E DEPUIS TON TÉLÉPHONE"],
+    firstIntro: ["OUVERTURE D'UNE", "SALLE DE JEUX", "CONSOLES · ÉCRAN · MANETTES"],
+    firstDetail: ["PRÈS D'UNE ÉCOLE", "JEUNES SANS CONSOLE", "TARIF CLAIR PAR PARTIE OU PAR TEMPS"],
+    firstSolution: ["DEUX CONSOLES", "ÉCRAN & MANETTES", "LOCAL SIMPLE PRÈS D'UNE ÉCOLE"],
+    secondIntro: ["LOCATION DE", "PERCEUSES & OUTILS", "POUR PETITS TRAVAUX ET RÉPARATIONS"],
+    secondDetail: ["ÉTAGÈRE À FIXER", "PETITE RÉPARATION", "PAS BESOIN D'ACHETER UNE PERCEUSE"],
+    secondSolution: ["UN OUTIL ENTRETENU", "MÈCHES & CAUTION", "LOCATION À LA JOURNÉE AUTOUR DE TOI"],
+    firstDetailSub: "Un local simple, près d'une école ou d'un quartier passant.",
+    secondDetailSub: "Un outil bien entretenu, des mèches et une caution.",
+    finalQuestion: "SALLE DE JEUX, PERCEUSE OU LEVELCASH ?",
+    answer: "LA SALLE DE JEUX",
+    capitalAt: 3.0,
+    levelRows: [5.65, 7.22, 13.43],
+    gainAt: 10.9,
+    howToRows: [1.0, 2.6],
+  },
 } as const satisfies Record<SeriesSlug, SeriesCopy>;
 
 type IconComponent = React.ComponentType<{ size?: number; color?: string }>;
@@ -199,6 +218,7 @@ const INTRO_ICONS: Record<SeriesSlug, readonly [IconComponent, IconComponent]> =
   voix48: [IconTools, IconSpark],
   voix49: [IconSpark, IconTools],
   voix50: [IconSpark, IconBattery],
+  voix51: [IconVideo, IconTools],
 };
 
 const DETAIL_ICONS: Record<SeriesSlug, readonly [IconComponent, IconComponent]> = {
@@ -208,6 +228,7 @@ const DETAIL_ICONS: Record<SeriesSlug, readonly [IconComponent, IconComponent]> 
   voix48: [IconTools, IconSpark],
   voix49: [IconSpark, IconTools],
   voix50: [IconSpark, IconBattery],
+  voix51: [IconMonitor, IconTools],
 };
 
 const Watermark: React.FC<{ children: React.ReactNode; size?: number }> = ({ children, size = 260 }) => (
