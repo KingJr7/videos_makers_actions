@@ -9,8 +9,10 @@ import {
   IconCash,
   IconCheck,
   IconComment,
+  IconCurtain,
   IconMonitor,
   IconPhone,
+  IconProjector,
   IconSend,
   IconSpark,
   IconTools,
@@ -20,7 +22,7 @@ import {
 } from "../components/Icons";
 import { LcLabel } from "../components/Ui";
 
-export type SeriesSlug = "voix45" | "voix46" | "voix47" | "voix48" | "voix49" | "voix50" | "voix51";
+export type SeriesSlug = "voix45" | "voix46" | "voix47" | "voix48" | "voix49" | "voix50" | "voix51" | "voix52";
 type ThreeLines = readonly [string, string, string];
 export type SeriesCopy = {
   hook: ThreeLines;
@@ -207,6 +209,23 @@ const SERIES = {
     gainAt: 10.9,
     howToRows: [1.0, 2.6],
   },
+  voix52: {
+    hook: ["2 LOCATIONS SIMPLES", "POUR CÉRÉMONIES & FÊTES", "LE 3E DEPUIS TON TÉLÉPHONE"],
+    firstIntro: ["LOCATION DE", "VIDÉOPROJECTEURS", "ÉCRANS POUR RÉUNIONS & CÉRÉMONIES"],
+    firstDetail: ["RÉUNIONS · ÉGLISES", "FORMATIONS · FÊTES", "BESOIN D'UN PROJECTEUR ET D'UN ÉCRAN"],
+    firstSolution: ["UN PROJECTEUR", "ÉCRAN & CÂBLES", "LIVRAISON, INSTALLATION & CAUTION"],
+    secondIntro: ["LOCATION DE", "NAPPES & RIDEAUX", "BÂCHES DÉCORATIVES POUR CÉRÉMONIES"],
+    secondDetail: ["MARIAGES · FÊTES", "DEUILS · CÉRÉMONIES", "DES TABLES ET UNE SALLE À HABILLER"],
+    secondSolution: ["NAPPES & RIDEAUX", "BÂCHES DÉCORATIVES", "QUELQUES COLORIS, CAUTION & LAVAGE"],
+    firstDetailSub: "Pour montrer images, vidéos ou documents pendant une réunion.",
+    secondDetailSub: "Nappes, rideaux et bâches dans deux ou trois coloris.",
+    finalQuestion: "PROJECTEUR, NAPPES OU LEVELCASH ?",
+    answer: "LES NAPPES",
+    capitalAt: 3.0,
+    levelRows: [5.73, 7.3, 13.67],
+    gainAt: 11.1,
+    howToRows: [1.0, 2.86],
+  },
 } as const satisfies Record<SeriesSlug, SeriesCopy>;
 
 type IconComponent = React.ComponentType<{ size?: number; color?: string }>;
@@ -219,6 +238,7 @@ const INTRO_ICONS: Record<SeriesSlug, readonly [IconComponent, IconComponent]> =
   voix49: [IconSpark, IconTools],
   voix50: [IconSpark, IconBattery],
   voix51: [IconVideo, IconTools],
+  voix52: [IconProjector, IconCurtain],
 };
 
 const DETAIL_ICONS: Record<SeriesSlug, readonly [IconComponent, IconComponent]> = {
@@ -229,6 +249,7 @@ const DETAIL_ICONS: Record<SeriesSlug, readonly [IconComponent, IconComponent]> 
   voix49: [IconSpark, IconTools],
   voix50: [IconSpark, IconBattery],
   voix51: [IconMonitor, IconTools],
+  voix52: [IconProjector, IconCurtain],
 };
 
 const Watermark: React.FC<{ children: React.ReactNode; size?: number }> = ({ children, size = 260 }) => (

@@ -142,6 +142,19 @@ const SCENES: Record<SeriesSlug, SceneMap> = {
     howTo: { from: 56.98, to: 60.84 },
     final: { from: 60.84, to: 64.57 },
   },
+  voix52: {
+    hook: { from: 0, to: 7.28 },
+    subscribe: { from: 7.28, to: 11.76 },
+    firstIntro: { from: 11.76, to: 15.65 },
+    firstDetail: { from: 15.65, to: 25.12 },
+    firstSolution: { from: 25.12, to: 34.66 },
+    secondIntro: { from: 34.66, to: 39.3 },
+    secondDetail: { from: 39.3, to: 45.31 },
+    secondSolution: { from: 45.31, to: 54.0 },
+    levelCash: { from: 54.0, to: 68.5 },
+    howTo: { from: 68.5, to: 72.77 },
+    final: { from: 72.77, to: 76.24 },
+  },
 };
 
 const getScene = (t: number, slug: SeriesSlug): { node: React.ReactNode; bounds: SceneRange } => {

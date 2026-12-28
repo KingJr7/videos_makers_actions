@@ -115,6 +115,30 @@ export const IconMonitor: React.FC<IconProps> = ({
   </Svg>
 );
 
+export const IconProjector: React.FC<IconProps> = ({
+  size = 48,
+  color = "#06060F",
+}) => (
+  <Svg size={size} color={color}>
+    <rect x="5" y="14" width="26" height="20" rx="5" />
+    <circle cx="18" cy="24" r="5" />
+    <path d="M31 19l11-6v22l-11-6Z" />
+    <path d="M13 34v6M25 34v6" />
+  </Svg>
+);
+
+export const IconCurtain: React.FC<IconProps> = ({
+  size = 48,
+  color = "#06060F",
+}) => (
+  <Svg size={size} color={color}>
+    <path d="M5 12h38" />
+    <path d="M9 12c0 11-1 21-3 30 5 2 9 3 13 1-2-10-2-20-1-31" />
+    <path d="M39 12c0 11 1 21 3 30-5 2-9 3-13 1 2-10 2-20 1-31" />
+    <path d="M18 12v24M30 12v24" />
+  </Svg>
+);
+
 export const IconTools: React.FC<IconProps> = ({
   size = 48,
   color = "#06060F",
