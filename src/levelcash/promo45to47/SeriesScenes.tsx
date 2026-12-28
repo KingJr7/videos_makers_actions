@@ -10,11 +10,13 @@ import {
   IconCheck,
   IconComment,
   IconCurtain,
+  IconGamepad,
   IconMonitor,
   IconPhone,
   IconProjector,
   IconSend,
   IconSpark,
+  IconSpeaker,
   IconTools,
   IconVideo,
   IconWallet,
@@ -22,7 +24,7 @@ import {
 } from "../components/Icons";
 import { LcLabel } from "../components/Ui";
 
-export type SeriesSlug = "voix45" | "voix46" | "voix47" | "voix48" | "voix49" | "voix50" | "voix51" | "voix52";
+export type SeriesSlug = "voix45" | "voix46" | "voix47" | "voix48" | "voix49" | "voix50" | "voix51" | "voix52" | "voix53";
 type ThreeLines = readonly [string, string, string];
 export type SeriesCopy = {
   hook: ThreeLines;
@@ -226,6 +228,23 @@ const SERIES = {
     gainAt: 11.1,
     howToRows: [1.0, 2.86],
   },
+  voix53: {
+    hook: ["2 IDÉES SANS LOCAL", "STREAMING & SONO", "LE 3E EST LE MEILLEUR"],
+    firstIntro: ["LOCATION DE", "COMPTES STREAMING", "PLUSIEURS PROFILS AU MOIS"],
+    firstDetail: ["ABONNEMENT", "MULTI-ÉCRANS", "PLUSIEURS PROFILS À LOUER AU MOIS"],
+    firstSolution: ["UN ABONNEMENT", "PLUSIEURS PROFILS", "PRIX CLAIR PAR PROFIL, PETITE MARGE"],
+    secondIntro: ["LOCATION DE", "SONO & CONSOLES", "PAS BESOIN DE LOCAL POUR LOUER"],
+    secondDetail: ["MARIAGES · SOIRÉES", "FÊTES D'ÉGLISE", "BESOIN D'UNE SONO ET D'UNE CONSOLE"],
+    secondSolution: ["SONO, BAFFLES", "MICROS & CONSOLE", "CAUTION, LIVRAISON & INSTALLATION"],
+    firstDetailSub: "Un abonnement multi-écrans, plusieurs profils loués au mois.",
+    secondDetailSub: "Pour anniversaires, mariages, soirées ou fêtes d'église.",
+    finalQuestion: "STREAMING, SONO OU LEVELCASH ?",
+    answer: "LEVELCASH",
+    capitalAt: 3.25,
+    levelRows: [10.48, 12.05, 17.58],
+    gainAt: 15.06,
+    howToRows: [1.23, 3.2],
+  },
 } as const satisfies Record<SeriesSlug, SeriesCopy>;
 
 type IconComponent = React.ComponentType<{ size?: number; color?: string }>;
@@ -239,6 +258,7 @@ const INTRO_ICONS: Record<SeriesSlug, readonly [IconComponent, IconComponent]> =
   voix50: [IconSpark, IconBattery],
   voix51: [IconVideo, IconTools],
   voix52: [IconProjector, IconCurtain],
+  voix53: [IconVideo, IconSpeaker],
 };
 
 const DETAIL_ICONS: Record<SeriesSlug, readonly [IconComponent, IconComponent]> = {
@@ -250,6 +270,7 @@ const DETAIL_ICONS: Record<SeriesSlug, readonly [IconComponent, IconComponent]> 
   voix50: [IconSpark, IconBattery],
   voix51: [IconMonitor, IconTools],
   voix52: [IconProjector, IconCurtain],
+  voix53: [IconMonitor, IconGamepad],
 };
 
 const Watermark: React.FC<{ children: React.ReactNode; size?: number }> = ({ children, size = 260 }) => (
