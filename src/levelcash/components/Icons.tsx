@@ -305,6 +305,26 @@ export const IconGamepad: React.FC<IconProps> = ({
   </Svg>
 );
 
+export const IconCart: React.FC<IconProps> = ({
+  size = 48,
+  color = "#06060F",
+}) => (
+  <Svg size={size} color={color}>
+    <path d="M5 9h6l5 22h22l4-15H14" />
+    <circle cx="19" cy="39" r="3" />
+    <circle cx="34" cy="39" r="3" />
+  </Svg>
+);
+
+export const IconCloud: React.FC<IconProps> = ({
+  size = 48,
+  color = "#06060F",
+}) => (
+  <Svg size={size} color={color}>
+    <path d="M35 38H18a14 14 0 1 1 13.42-18h3.58a9 9 0 1 1 0 18Z" />
+  </Svg>
+);
+
 export const IconParasol: React.FC<IconProps> = ({
   size = 48,
   color = "#06060F",

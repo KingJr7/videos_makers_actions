@@ -6,8 +6,10 @@ import {
   IconArrowRight,
   IconBattery,
   IconBolt,
+  IconCart,
   IconCash,
   IconCheck,
+  IconCloud,
   IconComment,
   IconCurtain,
   IconGamepad,
@@ -24,7 +26,7 @@ import {
 } from "../components/Icons";
 import { LcLabel } from "../components/Ui";
 
-export type SeriesSlug = "voix45" | "voix46" | "voix47" | "voix48" | "voix49" | "voix50" | "voix51" | "voix52" | "voix53";
+export type SeriesSlug = "voix45" | "voix46" | "voix47" | "voix48" | "voix49" | "voix50" | "voix51" | "voix52" | "voix53" | "voix54";
 type ThreeLines = readonly [string, string, string];
 export type SeriesCopy = {
   hook: ThreeLines;
@@ -245,6 +247,23 @@ const SERIES = {
     gainAt: 15.06,
     howToRows: [1.23, 3.2],
   },
+  voix54: {
+    hook: ["CAPITAL QUASI ZÉRO", "JUSTE TON TÉLÉPHONE", "LA 3E EST LE BEST DES BEST"],
+    firstIntro: ["VALIDEUR", "DE PANIERS", "0 FRANC DE CAPITAL, JUSTE TON TÉLÉPHONE"],
+    firstDetail: ["CLIENTS SANS CARTE", "SHEIN · AMAZON", "LE CLIENT CHOISIT LE SITE"],
+    firstSolution: ["TU VALIDES", "LE PANIER", "TU GARDES TA COMMISSION À CHAQUE PANIER"],
+    secondIntro: ["VENTE DE", "STOCKAGE APPLE", "0 FRANC DE CAPITAL, JUSTE TON TÉLÉPHONE"],
+    secondDetail: ["ESPACE PLEIN", "STOCKAGE APPLE", "BESOIN DE PLUS D'ESPACE"],
+    secondSolution: ["UN ABONNEMENT", "FAMILLE PARTAGÉ", "TU FIXES UN PRIX RAISONNABLE PAR CLIENT"],
+    firstDetailSub: "Il configure lui-même ses adresses de facturation et de livraison.",
+    secondDetailSub: "Apple permet d'augmenter l'espace en payant.",
+    finalQuestion: "VALIDEUR, STOCKAGE OU LEVELCASH ?",
+    answer: "LEVELCASH",
+    capitalAt: 3.82,
+    levelRows: [12.4, 13.98, 19.62],
+    gainAt: 17.14,
+    howToRows: [1.28, 3.22],
+  },
 } as const satisfies Record<SeriesSlug, SeriesCopy>;
 
 type IconComponent = React.ComponentType<{ size?: number; color?: string }>;
@@ -259,6 +278,7 @@ const INTRO_ICONS: Record<SeriesSlug, readonly [IconComponent, IconComponent]> =
   voix51: [IconVideo, IconTools],
   voix52: [IconProjector, IconCurtain],
   voix53: [IconVideo, IconSpeaker],
+  voix54: [IconCart, IconCloud],
 };
 
 const DETAIL_ICONS: Record<SeriesSlug, readonly [IconComponent, IconComponent]> = {
@@ -271,6 +291,7 @@ const DETAIL_ICONS: Record<SeriesSlug, readonly [IconComponent, IconComponent]> 
   voix51: [IconMonitor, IconTools],
   voix52: [IconProjector, IconCurtain],
   voix53: [IconMonitor, IconGamepad],
+  voix54: [IconPhone, IconCloud],
 };
 
 const Watermark: React.FC<{ children: React.ReactNode; size?: number }> = ({ children, size = 260 }) => (
@@ -318,7 +339,10 @@ export const SeriesHook: React.FC<SceneProps> = ({ from, slug }) => {
           <div style={{ flex: 1 }}>
             <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: "0.18em", color: "rgba(255,255,255,0.5)" }}>PAS BESOIN D&apos;UNE BOUTIQUE</div>
             <div style={{ marginTop: 4, fontSize: 29, fontWeight: 800, letterSpacing: "-0.03em", lineHeight: 1.05 }}>
-              <span>Deux idées locales. <span style={{ color: LC.green }}>Une en ligne.</span></span>
+              <span>
+                {slug === "voix54" ? "Deux idées à 0 franc. " : "Deux idées locales. "}
+                <span style={{ color: LC.green }}>{slug === "voix54" ? "Et LevelCash." : "Une en ligne."}</span>
+              </span>
             </div>
           </div>
         </div>
