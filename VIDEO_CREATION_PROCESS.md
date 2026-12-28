@@ -357,9 +357,10 @@ rm -rf out/test-* /tmp/qa_*.png out/*.zip
 | voix50 | 63.7s | 1910 | 11 | Partie 4 : collecte de bouteilles vides & location de ventilateurs rechargeables + LevelCash |
 | voix51 | 64.6s | 1937 | 11 | Partie 4 : salle de jeux vidéo & location de perceuses et petits outils + LevelCash |
 | voix52 | 76.2s | 2287 | 11 | Partie 4 : location de vidéoprojecteurs et d'écrans & location de nappes, rideaux et bâches décoratives + LevelCash |
+| voix53 | 78.3s | 2350 | 11 | Partie 4 : location de comptes de streaming & location de sono, baffles et consoles de jeux + LevelCash |
 
 **Correctifs 2026-12-22** : `voix14` (audio `voix14_norm.wav` re-normalisé depuis `voix14.mp3`, `LC14_DURATION` 1511 → 1153) et `voix15` (`voix15.pages.json` régénéré depuis son transcript). Toolkit `scripts/` ajouté.
 
 ---
 
-*Document généré le 2026-12-14, mis à jour le 2026-12-27. À mettre à jour à chaque évolution du pipeline.*
+*Document généré le 2026-12-14, mis à jour le 2026-12-28. À mettre à jour à chaque évolution du pipeline.*
